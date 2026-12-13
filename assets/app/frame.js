@@ -90,7 +90,9 @@
     }
     list = lighten(loaded);
     listRef = ref;
-    store.set("lastList", ref);
+    // 한 점짜리 재생목록(사진 상세 → 액자)은 '마지막 목록'으로 남기지 않는다.
+    // 남기면 다음에 액자모드를 열었을 때 그 사진 혼자만 다시 걸린다.
+    if (String(ref).indexOf("work:") !== 0) store.set("lastList", ref);
     buildOrder(startId);
     const u = new URL(location.href);
     u.searchParams.set("list", ref);
@@ -255,7 +257,7 @@
     if (pv) {
       const t = LA.musicById(pv.dataset.pv);
       if (previewId === t.id) { preview.pause(); previewId = null; }
-      else { preview.src = LA.BASE + t.src; preview.volume = 0.6; preview.play().catch(() => {}); previewId = t.id; }
+      else { preview.src = LA.musicSrc(t); preview.volume = 0.6; preview.play().catch(() => {}); previewId = t.id; }
       renderTracks(); return;
     }
     const rm = e.target.closest("[data-rm]");
@@ -297,7 +299,7 @@
       let ids = (m.builtin || []).slice();
       if (m.shuffle) ids.sort(() => Math.random() - 0.5);
       if (rec) ids = [rec].concat(ids.filter((x) => x !== rec));
-      return ids.map((id) => LA.musicById(id)).filter(Boolean).map((t) => ({ title: LA.musicShort(t.id), src: LA.BASE + t.src }));
+      return ids.map((id) => LA.musicById(id)).filter(Boolean).map((t) => ({ title: LA.musicShort(t.id), src: LA.musicSrc(t) }));
     }
     const q = (m.urls || []).map((u) => ({ title: u.title || u.src, src: u.src }));
     for (const l of await LA.localMusic.list()) q.push({ title: l.title, local: l.id });
@@ -760,7 +762,10 @@
     $("#lKick").textContent = P.classList.contains("portrait") ? n : "지금 걸린 작품";
     $("#lTitle").textContent = item.t;
     $("#lTitle").classList.toggle("long", (item.t || "").length > 26);
-    const museum = d ? (d.kind === "photo" ? "사진 · " + (d.source_label || "") : d.museum_name || item.m) : item.m;
+    // 사진은 출처 줄(credit)이 이미 "사진 …"으로 시작한다 — "사진 · 사진 · …"로 겹치지 않게 둘 중 하나만
+    const photoMuseum = d && d.kind === "photo"
+      ? (String(d.credit || "").indexOf("사진") === 0 ? d.source_label || "" : "사진 · " + (d.source_label || "")) : "";
+    const museum = d ? (d.kind === "photo" ? photoMuseum : d.museum_name || item.m) : item.m;
     const meta = [item.a, (d && d.year) || item.y, d && d.medium && String(d.medium).replace(/\s*\(.*\)$/, ""), d && d.dims, museum].filter(Boolean).map(String);
     $("#lMeta").textContent = [...new Set(meta)].join(" · ");
     const cap = d ? d.caption || (d.body && d.body[0] && String(d.body[0].p).split(/\n/)[0]) || "" : "";
@@ -1311,10 +1316,13 @@
     const sections = (d.body || []).map((b) => `<h4>${esc(b.h)}</h4><p>${esc(b.p)}</p>`).join("");
     const note = d.artist_note && d.artist_note.p ? `<div class="artist-note"><h4>작가에 대하여 · ${esc(item.a)}</h4><p>${esc(d.artist_note.p)}</p></div>` : "";
     const meta = [d.year || item.y, d.medium, d.dims, d.museum_name].filter(Boolean).map(esc).join(" · ");
+    // 사진은 정적 상세 페이지 대신 액자로 바로 열리므로 '작품 상세 보기'를 두지 않는다 (누르면 같은 화면으로 되돌아온다)
+    const detailLink = String(listRef).indexOf("work:") === 0 || d.kind === "photo" ? ""
+      : `<p style="margin-top:24px"><a class="btn btn-line btn-sm" href="${LA.workUrl(item.i, listRef)}">작품 상세 보기 ${icon("arrow")}</a></p>`;
     $("#infoBody").innerHTML = `<h3>${esc(item.t)}</h3>${d.title_en ? `<p class="faint">${esc(d.title_en)}</p>` : ""}${d.title_ko_ref ? `<p class="faint" title="공식 한글명이 아닌 기계 번역입니다">참고 번역(기계 번역) · ${esc(d.title_ko_ref)}</p>` : ""}
       <p class="muted" style="margin-top:6px">${esc(item.a || "")}</p><p class="faint small" style="margin-top:6px">${meta}</p>
       ${sections || (d.desc_en ? `<h4>MUSEUM NOTE</h4><p lang="en">${esc(d.desc_en)}</p>` : '<p class="faint" style="margin-top:20px">아직 이 작품만의 해설이 없습니다.</p>')}
-      ${note}<p style="margin-top:24px"><a class="btn btn-line btn-sm" href="${LA.workUrl(item.i, listRef)}">작품 상세 보기 ${icon("arrow")}</a></p>`;
+      ${note}${detailLink}`;
   }
   $("#btnInfo").addEventListener("click", () => { renderInfo(); openSheet("infoPanel"); });
   $("#btnSettings").addEventListener("click", () => { applySettings(); openSheet("settingsPanel"); });

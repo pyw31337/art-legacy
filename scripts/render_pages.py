@@ -64,6 +64,25 @@ def visit_block(d: dict) -> str:
             f'<div class="visit-links">{btns}</div></section>')
 
 
+def photo_frame_page(d: dict, site: str) -> str:
+    """사진 작품의 상세 주소(w/<작품ID>.html)를 액자모드로 넘기는 작은 페이지.
+
+    사진 3만 8천 장의 정적 상세 페이지가 배포본에서 166MB를 차지해 GitHub Pages 권장 한도(1GB)를
+    넘겼다. 사진은 해설·소장처·방문 안내가 없는 그림 한 장이라, 회화처럼 액자모드(frame.html)에서
+    보고 상세 페이지는 200바이트짜리 안내로 줄인다(2026-12-12 사용자 지시).
+    기존 주소는 그대로 살아 있고, 액자모드가 제목·작가·출처를 함께 보여 준다.
+    """
+    wid = str(d["id"])
+    ref = "work%3A" + wid                  # core.js 의 'work:<작품ID>' 한 점짜리 재생목록
+    frame_url = f"../frame.html?list={ref}&go=1"
+    frame_attr = frame_url.replace("&", "&amp;")
+    title, artist = d.get("title", ""), d.get("artist", "")
+    # 페이지는 넘기는 역할만 한다 — 그림·제목·작가·출처는 액자모드가 보여 준다.
+    # 3만 8천 장이 1KB만 늘어도 38MB 라, 제목과 이동 한 줄 말고는 아무것도 넣지 않는다(212B).
+    return (f"<!DOCTYPE html><meta charset=\"utf-8\"><title>{h(title)} · {h(artist)}</title>"
+            f"<meta http-equiv=\"refresh\" content=\"0;url={frame_attr}\">\n")
+
+
 def work_page(d: dict, theme_names: dict, site: str) -> str:
     title = d.get("title", "")
     artist = d.get("artist", "")
@@ -152,7 +171,7 @@ def work_page(d: dict, theme_names: dict, site: str) -> str:
 <meta property="og:image" content="{h(d.get('img', ''))}"><meta property="og:url" content="{h(url)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="../manifest.webmanifest"><link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
-<link rel="stylesheet" href="../assets/app/app.css"><link rel="stylesheet" href="../assets/app/work.css">
+<link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-tokens.css?v=1.0.0"><link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-base.css?v=1.0.0"><link rel="stylesheet" href="../assets/app/app.css?v=20261212a"><link rel="stylesheet" href="../assets/app/work.css?v=20261212a">
 <script type="application/ld+json">{ld_json}</script>
 </head>
 <body data-work-id="{h(d['id'])}">
