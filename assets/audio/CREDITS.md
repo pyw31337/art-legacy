@@ -1,5 +1,7 @@
 # 배경음악 출처·이용조건
 
+> 2026-12-13: mp3 16곡은 GitHub Pages 배포물에서 빼고 Cloudflare R2 전용 오디오 버킷(`letsart-audio`)으로 옮겼습니다. 공개 주소 `https://pub-4d8f51dec05a4fc08fe0790c76bb296b.r2.dev/bgm/v1/` 이고, 사이트는 `assets/app/core.js` 의 `R2_BGM` 상수로 불러옵니다. 이 폴더에는 출처 기록만 남깁니다.
+
 새로 넣은 곡은 모두 위키미디어 공용(Wikimedia Commons)에서 받은 **퍼블릭 도메인(PD) 또는 CC0** 녹음입니다. 라이선스는 2026-12-02 에 Commons API(extmetadata)로 확인했습니다. mp3(128kbps)로 변환만 했습니다.
 
 | 파일 | 원본 | 연주/올린 이 | 이용조건 |

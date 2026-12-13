@@ -189,6 +189,8 @@
   // 액자 화면 설정(보기 방식·간격 등)은 store "frame" 에 따로 있고 내보내기 파일에 함께 담긴다.
     // 배경음악 카드 커버: 저장소에 없는 assets/featured 대신 R2 에 있는 대표작 썸네일 (예전 경로는 404)
   const R2_FEATURED = "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/featured/thumbs/";
+  // 배경음악 16곡: GitHub Pages 배포에서 빼고 R2(전용 오디오 버킷 letsart-audio)에서 불러온다 (2026-12-13 이전)
+  const R2_BGM = "https://pub-4d8f51dec05a4fc08fe0790c76bb296b.r2.dev/bgm/v1/";
   const BUILTIN_MUSIC = [
     {
       id: "gymnopedie",
@@ -196,7 +198,7 @@
       composer: "에릭 사티 (Erik Satie, 1866~1925)",
       period: "근대 프랑스 아방가르드",
       story: "고대 스파르타의 나체 제전 짐노페디아에서 영감을 얻어 작곡된 신비롭고 고요한 피아노 명곡. 장식적 기교를 배제하고 담담하고 투명한 선율로 명화의 여백과 내면을 깊이 있게 음미하게 해줍니다.",
-      src: "assets/audio/bgm_gymnopedie.mp3",
+      src: R2_BGM + "bgm_gymnopedie.mp3",
       cover: R2_FEATURED + "art_starry_night.webp",
       mediaType: "lp"
     },
@@ -206,7 +208,7 @@
       composer: "클로드 드뷔시 (Claude Debussy, 1862~1918)",
       period: "프랑스 인상주의 음악",
       story: "폴 베를렌의 시 '달빛'에서 영감을 받아 작곡된 베르가마스크 모음곡 3악장. 물결 위에 부서지는 은빛 달빛처럼 영롱한 인상주의 화풍과 완벽한 공명을 이루는 불후의 피아노 서정시입니다.",
-      src: "assets/audio/bgm_clair_de_lune.mp3",
+      src: R2_BGM + "bgm_clair_de_lune.mp3",
       cover: R2_FEATURED + "art_mona_lisa.webp",
       mediaType: "cd"
     },
@@ -216,7 +218,7 @@
       composer: "요한 제바스티안 바흐 (J.S. Bach, 1685~1750)",
       period: "바로크 시대",
       story: "관현악 모음곡 3번 D장조 BWV 1068의 2악장 아리아. 바이올리니스트 아우구스트 빌헬미가 가장 낮은 G선 하나만으로 연주하도록 편곡하여 장엄하면서도 애절한 영혼의 울림을 전합니다.",
-      src: "assets/audio/bgm_bach_air.mp3",
+      src: R2_BGM + "bgm_bach_air.mp3",
       cover: R2_FEATURED + "paint_sargent_001.webp",
       mediaType: "lp"
     },
@@ -226,7 +228,7 @@
       composer: "프레데리크 쇼팽 (Frédéric Chopin, 1810~1849)",
       period: "낭만주의 음악",
       story: "피아노의 시인 쇼팽이 20세 무렵 작곡한 가장 사랑받는 야상곡. 밤의 우아함과 낭만적 서정, 부드럽게 흐르는 멜로디가 갤러리 감상의 몰입도를 극대화합니다.",
-      src: "assets/audio/bgm_chopin_nocturne.mp3",
+      src: R2_BGM + "bgm_chopin_nocturne.mp3",
       cover: R2_FEATURED + "art_klimt_the_kiss.webp",
       mediaType: "cd"
     },
@@ -236,7 +238,7 @@
       composer: "폴 데스몬드 & 짐 홀 (Paul Desmond & Jim Hall)",
       period: "쿨 재즈 / 보사노바",
       story: "라틴의 따뜻한 보사노바 리듬과 서정적인 알토 색소폰 멜로디가 어우러져 현대 미술과 갤러리 라운지의 여유로운 분위기를 자아내는 감각적인 곡입니다.",
-      src: "assets/audio/bgm_bossa_antigua.mp3",
+      src: R2_BGM + "bgm_bossa_antigua.mp3",
       cover: R2_FEATURED + "art_picasso_demoiselles.webp",
       mediaType: "lp"
     },
@@ -246,7 +248,7 @@
       composer: "앰비언트 컬렉티브 (Ambient Collective)",
       period: "모던 앰비언트 / 칠아웃",
       story: "미술관의 깊은 공간감과 고요한 발걸음을 연상시키는 절제된 어쿠스틱 사운드로, 온전히 작품의 조형적 디테일에 집중할 수 있도록 돕습니다.",
-      src: "assets/audio/bgm_backbay_lounge.mp3",
+      src: R2_BGM + "bgm_backbay_lounge.mp3",
       cover: R2_FEATURED + "sculpt_rodin_thinker.webp",
       mediaType: "cd"
     },    {
@@ -255,7 +257,7 @@
       composer: "요한 제바스티안 바흐 · 연주 키미코 이시자카",
       period: "바로크 시대",
       story: "잠 못 드는 백작을 위해 쓰였다는 전설이 있는 변주곡의 첫 곡. 한 음 한 음 또박또박 놓이는 아리아가 고요한 정물화와 실내화에 잘 어울립니다.",
-      src: "assets/audio/bgm_goldberg_aria.mp3",
+      src: R2_BGM + "bgm_goldberg_aria.mp3",
       cover: R2_FEATURED + "print_durer_melencolia.webp",
       mediaType: "lp",
       license: "CC0",
@@ -267,7 +269,7 @@
       composer: "에릭 사티 (Erik Satie, 1866~1925)",
       period: "근대 프랑스",
       story: "마디줄도 박자표도 없이 흘러가는 신비로운 선율. 꿈결 같은 상징주의 그림이나 초현실주의 작품 앞에서 시간을 느슨하게 만들어 줍니다.",
-      src: "assets/audio/bgm_gnossienne1.mp3",
+      src: R2_BGM + "bgm_gnossienne1.mp3",
       cover: R2_FEATURED + "art_dali_persistence_of_memory.webp",
       mediaType: "cd",
       license: "Public domain",
@@ -279,7 +281,7 @@
       composer: "로베르트 슈만 (Robert Schumann, 1810~1856)",
       period: "낭만주의 음악",
       story: "'꿈'이라는 뜻의 짧은 소품. 어린 시절을 돌아보는 따뜻한 선율이 가족과 일상을 그린 그림에 다정한 온기를 더합니다.",
-      src: "assets/audio/bgm_traumerei.mp3",
+      src: R2_BGM + "bgm_traumerei.mp3",
       cover: R2_FEATURED + "art_seurat_grande_jatte.webp",
       mediaType: "lp",
       license: "Public domain",
@@ -291,7 +293,7 @@
       composer: "루트비히 판 베토벤 (L. v. Beethoven, 1770~1827)",
       period: "고전·낭만주의",
       story: "잔잔히 반복되는 셋잇단음 위로 떠오르는 어두운 선율. 밤 풍경, 달빛, 고독한 인물화와 함께 깊은 몰입을 선사합니다.",
-      src: "assets/audio/bgm_moonlight.mp3",
+      src: R2_BGM + "bgm_moonlight.mp3",
       cover: R2_FEATURED + "art_munch_scream.webp",
       mediaType: "cd",
       license: "Public domain",
@@ -303,7 +305,7 @@
       composer: "에릭 사티 (Erik Satie, 1866~1925)",
       period: "근대 프랑스",
       story: "1번보다 더 낮고 느리게 가라앉는 세 번째 짐노페디. 여백이 많은 동양화나 미니멀한 현대 작품과 잘 어울립니다.",
-      src: "assets/audio/bgm_gymnopedie3.mp3",
+      src: R2_BGM + "bgm_gymnopedie3.mp3",
       cover: R2_FEATURED + "asian_jeongseon_inwang.webp",
       mediaType: "lp",
       license: "CC0",
@@ -315,7 +317,7 @@
       composer: "요한 제바스티안 바흐 (J.S. Bach, 1685~1750)",
       period: "바로크 시대",
       story: "첼로 한 대가 그려 내는 끝없이 이어지는 아르페지오. 조각과 건축 사진처럼 형태와 구조가 돋보이는 작품에 차분한 리듬을 줍니다.",
-      src: "assets/audio/bgm_bach_cello.mp3",
+      src: R2_BGM + "bgm_bach_cello.mp3",
       cover: R2_FEATURED + "sculpt_giacometti_walking_man.webp",
       mediaType: "cd",
       license: "CC0",
@@ -327,7 +329,7 @@
       composer: "에드바르 그리그 · 연주 Musopen 심포니",
       period: "낭만주의 음악",
       story: "플루트가 해 뜨는 장면을 그리는 관현악 소품. 아침 햇살이 비치는 풍경화와 하루를 여는 시간에 어울립니다.",
-      src: "assets/audio/bgm_grieg_morning.mp3",
+      src: R2_BGM + "bgm_grieg_morning.mp3",
       cover: R2_FEATURED + "photo_ansel_adams_tetons.webp",
       mediaType: "lp",
       license: "Public domain",
@@ -339,7 +341,7 @@
       composer: "프란츠 리스트 (Franz Liszt, 1811~1886)",
       period: "낭만주의 음악",
       story: "화려한 기교 대신 노래하듯 흐르는 위로의 선율. 인상주의 풍경과 물가의 그림 앞에서 마음을 편안하게 풀어 줍니다.",
-      src: "assets/audio/bgm_liszt_consolation.mp3",
+      src: R2_BGM + "bgm_liszt_consolation.mp3",
       cover: R2_FEATURED + "art_botticelli_venus.webp",
       mediaType: "cd",
       license: "Public domain",
@@ -351,7 +353,7 @@
       composer: "안토니오 비발디 · 연주 The Modena Chamber Orchestra",
       period: "바로크 시대",
       story: "창밖엔 눈비가 내리고 난롯가에 앉은 평화로운 장면을 그린 라르고. 겨울 풍경화와 실내 정경에 포근함을 더합니다.",
-      src: "assets/audio/bgm_vivaldi_winter.mp3",
+      src: R2_BGM + "bgm_vivaldi_winter.mp3",
       cover: R2_FEATURED + "art_velazquez_meninas.webp",
       mediaType: "lp",
       license: "Public Domain Mark",
@@ -363,7 +365,7 @@
       composer: "프레데리크 쇼팽 (Frédéric Chopin, 1810~1849)",
       period: "낭만주의 음악",
       story: "쇼팽이 10대에 쓴 야상곡. 낮게 출렁이는 왼손 위로 흐르는 애틋한 선율이 초상화와 밤의 그림에 잘 어울립니다.",
-      src: "assets/audio/bgm_chopin_op72.mp3",
+      src: R2_BGM + "bgm_chopin_op72.mp3",
       cover: R2_FEATURED + "art_klimt_the_kiss.webp",
       mediaType: "cd",
       license: "CC0",
