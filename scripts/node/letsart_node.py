@@ -234,14 +234,7 @@ def fetch(url: str) -> bytes:
             elif e.code >= 500:  # 서버 쪽 일시 장애 — 한 번 더
                 time.sleep(2 * (i + 1))
             else:
-                if e.code in (401, 403, 410):  # 한 호스트가 이 회차에 3번 차단하면 그 호스트는 이번에 건너뛴다
-                    f = _HOST_FAILS.get("deny:" + host, 0) + 1
-                    _HOST_FAILS["deny:" + host] = f
-                    if f >= 3 and not _HOST_DOWN.get(host):
-                        _HOST_DOWN[host] = f"HTTP {e.code} 차단"
-                        print(f"[materialize] 원본 호스트 {host} 가 {e.code} 로 막고 있어 이번 실행에서는 남은 작품을 건너뜁니다",
-                              file=sys.stderr)
-                break  # 401·403·404·410: 이 주소는 없다. 다시 시도해도 같다
+                break  # 401·403·404·410: 이 주소는 없다. 다시 시도해도 같다 (주소 하나하나의 문제는 '이미지 없음' 기록으로 정리)
         except (TimeoutError, socket.timeout) as e:
             last = e
             _note_host_down(host, e)  # 연결이 안 되면 재시도해도 같다 — 호스트 상태만 기록하고 바로 포기
