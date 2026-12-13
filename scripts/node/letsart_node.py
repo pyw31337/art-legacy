@@ -13,6 +13,8 @@
        - 담당: crc32(작품ID) % shards == 내 shard 인 작품 먼저, 여력이 남으면 다른 노드 몫 중
          steal_after_days 일 넘게 밀린 작품을 돕는다
        - 이미지 이름은 SHA-256. 같은 이미지는 외장하드·R2 어디에도 두 번 저장되지 않는다
+       - 원본 주소가 계속 안 되는 작품(403·404·죽은 호스트)은 '이미지 없음'으로 기록해 대기열에서 뺀다 — 30일 뒤 다시 시도
+       - 연결이 안 되는 원본 호스트는 3시간 기억해, 기관 몇 곳의 장애가 한 희차 몫(300점)을 다 잡아먹지 않게 한다
        - R2 무료 티어 상한(config/r2_budget.json)을 넘으면 외장하드에만 저장하고 사이트는 미술관 CDN 이미지를 쓴다
   4) audio: 음성 도슨트 MP3 생성 (scripts/enrich/generate_docent_audio.py)
   5) git push: 이 노드 폴더(data/catalog/<node>, data/state/<node>)만 커밋 → 다른 노드와 충돌하지 않음
@@ -169,6 +171,9 @@ def r2_allowance(cfg: dict) -> tuple[int | None, str]:
 _HOST_LOCK = __import__("threading").Lock()
 _HOST_LAST: dict[str, float] = {}
 _HOST_GAP = {"upload.wikimedia.org": 1.2}  # 위키미디어는 봇 요청 한도가 낮다(429) — 한 번에 하나씩, 1.2초 간격
+_HOST_FAILS: dict[str, int] = {}   # 이번 실행에서 호스트별 연속 실패 수
+_HOST_DOWN: dict[str, str] = {}    # 이번 실행에서 문을 닫은 호스트 → 남은 작품은 기다리지 않고 바로 건너뛴다
+_HOST_DOWN_AFTER = 2               # 같은 호스트가 2번 넘게 연결 자체가 안 되면 죽은 호스트로 본다 (한 회차를 다 잡아먹지 않게)
 
 
 def _throttle(url: str):
@@ -183,12 +188,28 @@ def _throttle(url: str):
         _HOST_LAST[host] = time.time()
 
 
+def _note_host_down(host: str, err) -> None:
+    """연결 자체가 안 되는 호스트를 이번 실행에서 닫는다 (원본이 죽은 유로피아나 기관 몇 곳이 300점을 다 잡아먹는 일 방지)."""
+    n = _HOST_FAILS.get(host, 0) + 1
+    _HOST_FAILS[host] = n
+    if n >= _HOST_DOWN_AFTER and not _HOST_DOWN.get(host):
+        _HOST_DOWN[host] = str(err)[:160]
+        print(f"[materialize] 원본 호스트 {host} 연결 실패가 {n}번 — 이번 실행에서는 이 호스트의 남은 작품을 기다리지 않고 건너뜁니다",
+              file=sys.stderr)
+
+
 def fetch(url: str) -> bytes:
     import re as _re
+    import socket
+    # 원본 주소에 공백이 그대로 들어 있는 경우가 있다(메트로폴리탄 'SF 11.126.2.jpg') → urllib 은 InvalidURL 로 거부한다
+    url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
     # 시카고 미술관(AIC) IIIF 는 공개 이미지 폭이 843px 까지 — 예전 기록의 1686px 주소는 403 이 난다
     m = _re.search(r"(artic\.edu/iiif/2/[^/]+/full/)(\d+),", url)
     if m and int(m.group(2)) > 843:
         url = url.replace(m.group(0), m.group(1) + "843,")
+    host = urllib.parse.urlparse(url).netloc
+    if _HOST_DOWN.get(host):
+        raise RuntimeError(f"다운로드 건너뜀 {url}: 원본 호스트 {host} 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다")
     headers = {"User-Agent": UA}
     if "artic.edu" in url:
         # AIC 는 User-Agent 에 주소(+https://…)가 든 요청을 403 으로 막는다 → 권장 헤더 AIC-User-Agent 로 출처를 밝힌다
@@ -198,8 +219,10 @@ def fetch(url: str) -> bytes:
     for i in range(3):
         try:
             _throttle(url)
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return r.read()
+            with urllib.request.urlopen(req, timeout=20) as r:
+                data = r.read()
+            _HOST_FAILS[host] = 0
+            return data
         except urllib.error.HTTPError as e:
             last = e
             if e.code == 429:  # 요청이 너무 많다 — 서버가 알려 준 시간(없으면 30초×횟수)만큼 쉰다
@@ -208,26 +231,68 @@ def fetch(url: str) -> bytes:
                 except ValueError:
                     wait = 30 * (i + 1)
                 time.sleep(wait)
-            else:
+            elif e.code >= 500:  # 서버 쪽 일시 장애 — 한 번 더
                 time.sleep(2 * (i + 1))
+            else:
+                if e.code in (401, 403, 410):  # 한 호스트가 이 회차에 3번 차단하면 그 호스트는 이번에 건너뛴다
+                    f = _HOST_FAILS.get("deny:" + host, 0) + 1
+                    _HOST_FAILS["deny:" + host] = f
+                    if f >= 3 and not _HOST_DOWN.get(host):
+                        _HOST_DOWN[host] = f"HTTP {e.code} 차단"
+                        print(f"[materialize] 원본 호스트 {host} 가 {e.code} 로 막고 있어 이번 실행에서는 남은 작품을 건너뜁니다",
+                              file=sys.stderr)
+                break  # 401·403·404·410: 이 주소는 없다. 다시 시도해도 같다
+        except (TimeoutError, socket.timeout) as e:
+            last = e
+            _note_host_down(host, e)  # 연결이 안 되면 재시도해도 같다 — 호스트 상태만 기록하고 바로 포기
+            break
+        except urllib.error.URLError as e:
+            last = e
+            _note_host_down(host, e)
+            reason = getattr(e, "reason", None)
+            if isinstance(reason, (TimeoutError, ConnectionError, socket.gaierror)):
+                break  # 연결 자체가 안 된다(응답 없음·DNS·연결 거부) — 재시도해도 같다
+            time.sleep(2 * (i + 1))
         except Exception as e:  # noqa: BLE001
             last = e
+            _note_host_down(host, e)
             time.sleep(2 * (i + 1))
     raise RuntimeError(f"다운로드 실패 {url}: {last}")
 
 
-def plan_queue(node: str, cat: dict, done: dict) -> tuple[list[str], int, int]:
+def _url_host(url: str) -> str:
+    return urllib.parse.urlparse(urllib.parse.quote(url or "", safe=":/?#[]@!$&'()*+,;=%~")).netloc
+
+
+def _down_hosts(node: str) -> dict:
+    """3시간 안에 응답이 없던 원본 호스트 → 남은 작품은 이번·다음 회차에서 건너뛰고 다른 작품을 처리한다."""
+    raw = catalog.load_json(catalog.state_dir(node) / "host_down.json", {}) or {}
+    now = datetime.now(timezone.utc).isoformat()
+    return {h: v for h, v in raw.items() if (v.get("until") or "") > now}
+
+
+def plan_queue(node: str, cat: dict, done: dict, missing: dict | None = None) -> tuple[list[str], int, int]:
     cfg = catalog.nodes_config()
     shards = int(cfg.get("shards", 1))
     me = (cfg.get("nodes") or {}).get(node, {})
     if me and me.get("active") is False:
         print(f"[materialize] {node} 는 config/nodes.json 에서 일시 중지(active: false) 상태라 이미지 처리를 하지 않습니다.")
         return [], 0, 0
+    # 원본 주소가 죽어 여러 번 실패한 작품은 대기열에서 뺀다 (30일 지난 기록은 아래 materialize 가 풀어 다시 시도)
+    if missing is None:
+        missing = catalog.load_json(catalog.state_dir(node) / "image_missing.json", {}) or {}
+    if missing:
+        print(f"[materialize] 원본 이미지가 없어진 {len(missing):,}점은 대기열에서 빼고 남은 작품을 처리합니다")
+    down = _down_hosts(node)
+    if down:
+        print(f"[materialize] 최근 3시간 안에 응답이 없던 원본 호스트 {len(down)}곳({', '.join(sorted(down)[:4])}…)의 작품은 이번에 건너뜁니다")
     my_shard = me.get("shard")
     steal_cut = (datetime.now(timezone.utc) - timedelta(days=int(cfg.get("steal_after_days", 2)))).isoformat()
     own, steal = [], []
     for wid, rec in cat.items():
-        if wid in done or not rec.get("remote_image_url"):
+        if wid in done or wid in missing or not rec.get("remote_image_url"):
+            continue
+        if down and _url_host(rec["remote_image_url"]) in down:
             continue
         if my_shard is None or catalog.shard_of(wid, shards) == my_shard:
             own.append(wid)
@@ -242,8 +307,17 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
     cfg = budget_cfg()
     cat = catalog.load_catalog()
     done = catalog.load_media()
-    queue, n_own, n_steal = plan_queue(node, cat, done)
     fail_path = catalog.state_dir(node) / "materialize_failed.json"
+    miss_path = catalog.state_dir(node) / "image_missing.json"
+    cnt_path = catalog.state_dir(node) / "materialize_fail_count.json"
+    missing = catalog.load_json(miss_path, {}) or {}
+    counts = catalog.load_json(cnt_path, {}) or {}
+    cut30 = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
+    released = {k: v for k, v in missing.items() if (v.get("at") or "") >= cut30}
+    if len(released) != len(missing):  # 오래 포기한 작품은 미술관이 고쳤을 수 있으니 다시 시도한다
+        print(f"[materialize] 30일 지난 '원본 없음' 기록 {len(missing) - len(released):,}점을 풀어 다시 시도합니다")
+        missing = released
+    queue, n_own, n_steal = plan_queue(node, cat, done, missing)
     failed = catalog.load_json(fail_path, {}) or {}
     cut = (datetime.now(timezone.utc) - timedelta(hours=6)).isoformat()
     failed = {k: v for k, v in failed.items() if v > cut}  # 6시간 지난 실패 기록은 지운다
@@ -328,6 +402,15 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
             except Exception as e:  # noqa: BLE001
                 stats["failed"] += 1
                 failed[wid] = catalog.now_iso()
+                why = str(e)[:200]
+                n = int((counts.get(wid) or {}).get("n") or 0) + 1
+                counts[wid] = {"n": n, "at": catalog.now_iso(), "why": why}
+                if n >= 3:  # 세 번(약 18시간) 다른 회차에서도 안 되면 원본이 없어진 것으로 보고 대기열에서 뺀다
+                    missing[wid] = {"url": (cat[wid].get("remote_image_url") or "")[:300], "why": why,
+                                    "at": catalog.now_iso(), "n": n}
+                    counts.pop(wid, None)
+                    failed.pop(wid, None)
+                    stats["gave_up"] = stats.get("gave_up", 0) + 1
                 print(f"  ✗ {wid}: {e}", file=sys.stderr)
                 continue
             sha, tsha = media.sha256(disp), media.sha256(thumb)
@@ -373,6 +456,19 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
     catalog.append_jsonl(ledger, rows)
     catalog.append_jsonl(vault_ledger, rows)
     catalog.save_json(fail_path, failed)
+    catalog.save_json(miss_path, missing)
+    catalog.save_json(cnt_path, counts)
+    if _HOST_DOWN:  # 다음 회차에서도 같은 호스트를 다시 기다리지 않게 3시간 기억한다
+        down_path = catalog.state_dir(node) / "host_down.json"
+        until = (datetime.now(timezone.utc) + timedelta(hours=3)).isoformat()
+        kept = {h: v for h, v in _down_hosts(node).items()}
+        for h, why in _HOST_DOWN.items():
+            kept[h] = {"why": why, "at": catalog.now_iso(), "until": until}
+        catalog.save_json(down_path, kept)
+        stats["hosts_down"] = len(_HOST_DOWN)
+    if stats.get("gave_up"):
+        print(f"[materialize] 원본 주소가 계속 안 되는 {stats['gave_up']}점을 대기열에서 뺐습니다 (누적 {len(missing):,}점)")
+    stats["missing_total"] = len(missing)
 
     # R2 여유가 없을 때 '외장하드에만' 기록된 미술관 CDN 기관 작품: 여유가 생기면 썸네일만 채워 올린다 (원화는 미술관 주소)
     if cdn_sources and not ephemeral and allowance is not None and allowance > 0:
@@ -425,6 +521,8 @@ def cmd_status(node: str, vault_arg: str | None):
         print(f"R2 예산     : {r2_allowance(budget_cfg())[1]}")
     print(f"카탈로그    : {len(cat):,}점 · 이미지 저장 완료 {len(done):,}점 (R2 {sum(1 for d in done.values() if d.get('r2')):,})")
     print(f"밀린 작업   : 내 담당 {n_own:,} · 도울 수 있는 작업 {n_steal:,}")
+    miss = catalog.load_json(catalog.state_dir(node) / "image_missing.json", {}) or {}
+    print(f"이미지 없음 : {len(miss):,}점(30일 뒤 다시 시도) · 응답 없는 원본 호스트 {len(_down_hosts(node))}곳")
     print(f"노드 원장   : {', '.join(catalog.all_nodes_on_disk()) or '-'}")
 
 
