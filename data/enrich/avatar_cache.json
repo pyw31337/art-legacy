@@ -125,6 +125,12 @@
     "bytes": 6938,
     "at": "2026-12-10"
   },
+  "a-2292582fcc": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/%EC%B1%84%EC%9A%A9%EC%8B%A0.jpg/330px-%EC%B1%84%EC%9A%A9%EC%8B%A0.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b75cf375f1bb5c0b3367079b9f4f0b1174d1b7f65e1fc6478be47b8e1f4af594.webp",
+    "bytes": 5082,
+    "at": "2026-12-13"
+  },
   "a-241-person": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fiip-thumb.smk.dk%2Fiiif%2Fjp2%2Fkms1019.tif.jp2%2Ffull%2Ffull%2F0%2Fnative.jpg&type=IMAGE",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6a0dfbd90e522109331d3edcba08b3ab17b0432db1efd2997599b89f78b17398.webp",
@@ -424,6 +430,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/25c1404ebfc0e8e34ec79882f67efdf0d81163fab09c6b717c8051ff3cca7cca.webp",
     "bytes": 25786,
     "at": "2026-12-11"
+  },
+  "a-a5ee30f713": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/%EC%9D%B4%ED%95%9C%EC%B2%A0_%EC%B4%88%EC%83%81.jpg/330px-%EC%9D%B4%ED%95%9C%EC%B2%A0_%EC%B4%88%EC%83%81.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9410f31d6e4472a5431b7020963a05cafbf487734a0976056edc06f8bf7bb97f.webp",
+    "bytes": 13534,
+    "at": "2026-12-13"
   },
   "a-a91e87a5a5": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Self-portrait_van_Loo.jpg/330px-Self-portrait_van_Loo.jpg",
@@ -953,8 +965,9 @@
   },
   "a-agostino-carracci": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Carracci_Self-portrait.jpg/330px-Carracci_Self-portrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d3c5319e9f067fa1eb0ce39523ecb0c7b9f198b68d0e4b20e7302f4f10e8811f.webp",
+    "bytes": 8202,
+    "at": "2026-12-13"
   },
   "a-agostino-masucci": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Agostino_Masucci_-_Sj%C3%A4lvportr%C3%A4tt_-_NMH_3063-1863_-_Nationalmuseum_Stockholm%2C_Sweden_%28cropped%29.jpg/330px-Agostino_Masucci_-_Sj%C3%A4lvportr%C3%A4tt_-_NMH_3063-1863_-_Nationalmuseum_Stockholm%2C_Sweden_%28cropped%29.jpg",
@@ -988,8 +1001,9 @@
   },
   "a-albert-anker": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Albert_Anker.jpg/330px-Albert_Anker.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9bdf4fa77b3017086ed4521d8a1ca78901c4a9e8ecd519e67d08050ba4ce3561.webp",
+    "bytes": 10798,
+    "at": "2026-12-13"
   },
   "a-albert-baertsoen": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cluysenaar_Baertsoen.jpg/330px-Cluysenaar_Baertsoen.jpg",
@@ -1047,8 +1061,9 @@
   },
   "a-albert-gottschalk": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Albert_Gottschalk_by_Georg_E._Hansen.jpg/330px-Albert_Gottschalk_by_Georg_E._Hansen.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/70d53c50e97124d87120b28d4295b8a9a727a482b766527be7308dee730d61f4.webp",
+    "bytes": 5604,
+    "at": "2026-12-13"
   },
   "a-albert-joseph-moore": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Albert_Joseph_Moore.jpg/330px-Albert_Joseph_Moore.jpg",
@@ -1148,8 +1163,9 @@
   },
   "a-aleksey-antropov": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Antropov_Self.jpg/330px-Antropov_Self.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9264a9edbe94d6bfc568ee8fb896086486d541218c8f78ddc73cb1ab386466a5.webp",
+    "bytes": 6144,
+    "at": "2026-12-13"
   },
   "a-alessandro-allori": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Self-portrait_by_Alessandro_Allori.jpg/330px-Self-portrait_by_Alessandro_Allori.jpg",
@@ -1291,8 +1307,9 @@
   },
   "a-alexandre-jacovleff": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Alexandr_Yakovlev_%28self-portrait%2C_1917%2C_GTG%29.jpg/330px-Alexandr_Yakovlev_%28self-portrait%2C_1917%2C_GTG%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/45f788afd716e8693a6c9e9e989ed292de9026e07027bc4bca42525b6057d7f8.webp",
+    "bytes": 13038,
+    "at": "2026-12-13"
   },
   "a-alexandre-jean-dubois-drahonet": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Alexandre-Jean_Dubois-Drahonet_-_G%C3%A9n%C3%A9ral_Gaspard_Gourgaud_%281783-1852%29%2C_Baron_de_l%E2%80%99Empire.jpg/1280px-Alexandre-Jean_Dubois-Drahonet_-_G%C3%A9n%C3%A9ral_Gaspard_Gourgaud_%281783-1852%29%2C_Baron_de_l%E2%80%99Empire.jpg",
@@ -1350,8 +1367,9 @@
   },
   "a-alfred-de-dreux": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Alfred_Dedreux.jpg/330px-Alfred_Dedreux.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5310dcadf25290e5a0effab427bac4067577892b4348bac64a42e75a41ac430b.webp",
+    "bytes": 19358,
+    "at": "2026-12-13"
   },
   "a-alfred-dedreux": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Alfred_Dedreux.jpg/330px-Alfred_Dedreux.jpg",
@@ -1487,8 +1505,9 @@
   },
   "a-alma-del-banco": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/MalschuleR%C3%B6ver1897_cropped_Alma_del_Blanco.jpg/330px-MalschuleR%C3%B6ver1897_cropped_Alma_del_Blanco.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a8b08e09c48ceca55d7778f582f019dd8fccad494b5216d9905725a81995307d.webp",
+    "bytes": 4884,
+    "at": "2026-12-13"
   },
   "a-alonso-cano": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Alonso_Cano.jpg/330px-Alonso_Cano.jpg",
@@ -1898,8 +1917,9 @@
   },
   "a-andrei-rublev": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Andrei_Rublev_%28miniature%2C_16_c%29_detail.jpg/330px-Andrei_Rublev_%28miniature%2C_16_c%29_detail.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/52fac7b5c58d9c82e9a721fbe0c0692f1540157bbad0ddf4e9e7e6acb306fea6.webp",
+    "bytes": 18194,
+    "at": "2026-12-13"
   },
   "a-andrej-papkov": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Frepozitorij.muo.hr%2Fapi%2F%3Fsemantic%3Dresource%26id%3D72977&type=IMAGE",
@@ -1951,8 +1971,9 @@
   },
   "a-andries-both": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/HUA-31811-Portret_van_Andries_Both_geboren_Utrecht_1606_12_kunstschilder_te_Utrecht_overleden_Veneti%C3%AB_1642_Borstbeeld_rechts_in_ovaal.jpg/330px-HUA-31811-Portret_van_Andries_Both_geboren_Utrecht_1606_12_kunstschilder_te_Utrecht_overleden_Veneti%C3%AB_1642_Borstbeeld_rechts_in_ovaal.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d6dc8026da4f7db6e007b616f4f66dcd51315110752add9cd78563c6ee9c00f7.webp",
+    "bytes": 8096,
+    "at": "2026-12-13"
   },
   "a-andrija-mutnjakovic": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Frepozitorij.muo.hr%2Fapi%2F%3Fsemantic%3Dresource%26id%3D171319&type=IMAGE",
@@ -1992,8 +2013,9 @@
   },
   "a-anna-bilinska-bohdanowicz": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Self-portrait_by_Anna_Bili%C5%84ska-Bohdanowiczowa%2C_1887.jpg/330px-Self-portrait_by_Anna_Bili%C5%84ska-Bohdanowiczowa%2C_1887.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8133b404d95007459250e5e6dfa5c94d95216a965ba06f98eaf2fa5035bb538b.webp",
+    "bytes": 7990,
+    "at": "2026-12-13"
   },
   "a-anna-boch": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Anna_Boch_in_Her_Studio_1893.jpg/330px-Anna_Boch_in_Her_Studio_1893.jpg",
@@ -2367,8 +2389,9 @@
   },
   "a-anton-melbye": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Anton_Melbye_1818-1875_by_Budtz_M%C3%BCller_%26_Co._1868.jpg/330px-Anton_Melbye_1818-1875_by_Budtz_M%C3%BCller_%26_Co._1868.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c62db19bc6a2d12c878442cdbb5f193b63d6b9eaef9ee123841ce4f132db6310.webp",
+    "bytes": 4822,
+    "at": "2026-12-13"
   },
   "a-anton-raphael-mengs": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Mengs%2C_Selbstbildnis.jpg/330px-Mengs%2C_Selbstbildnis.jpg",
@@ -2823,8 +2846,9 @@
   },
   "a-august-eiebakke": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Wilhelm_Wetlesen_-_August_Eiebakke_-_Oslo_Museum_-_OB.01826.jpg/330px-Wilhelm_Wetlesen_-_August_Eiebakke_-_Oslo_Museum_-_OB.01826.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/51ca74fcd5615f915d3f6ae9b9a436f0342081542467d8ac38ef2da32c042646.webp",
+    "bytes": 13162,
+    "at": "2026-12-13"
   },
   "a-august-jerndorff": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/August_Jerndorff_%28Riise_pgoto%3D.jpg/330px-August_Jerndorff_%28Riise_pgoto%3D.jpg",
@@ -3012,6 +3036,12 @@
     "bytes": 5660,
     "at": "2026-12-01"
   },
+  "a-balthasar-anton-dunker": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Freudenberger%2C_Dunker.jpg/330px-Freudenberger%2C_Dunker.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7db32b77a2e1f975eebb5c3b615de68349fe78445044e84a4c68580d0d3c008f.webp",
+    "bytes": 14264,
+    "at": "2026-12-13"
+  },
   "a-balthasar-beschey": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Balthasar_Beschey_-_Self-Portrait.jpg/330px-Balthasar_Beschey_-_Self-Portrait.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/02500567002c6bf577d9db02fea8f1ba2120dced9c62d5bc80265cf2c90523e5.webp",
@@ -3145,8 +3175,9 @@
   },
   "a-bartolo-di-fredi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Fredi%2C_Bartolo_di_-_%27Presentation_of_Mary_in_the_Temple%2C_ca._1360%2C_Tempra_%26_Gilding_on_wood%2C_29_x_43_cm.jpg/330px-Fredi%2C_Bartolo_di_-_%27Presentation_of_Mary_in_the_Temple%2C_ca._1360%2C_Tempra_%26_Gilding_on_wood%2C_29_x_43_cm.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/300d7a52f2bbcf223c3460c90eb5844fd49a27b53bbdd06c77eda824efeee2c3.webp",
+    "bytes": 17218,
+    "at": "2026-12-13"
   },
   "a-bartolome-bermejo": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Bartolom%C3%A9_Bermejo_-_Retablo_della_vergine_di_Montserrat.jpg/330px-Bartolom%C3%A9_Bermejo_-_Retablo_della_vergine_di_Montserrat.jpg",
@@ -3251,10 +3282,10 @@
     "at": "2026-12-12"
   },
   "a-battista-angolo-del-moro": {
-    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835912.jpg",
-    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f8d6f9d577b9db9a5e75b0f8c255c99a21ac84fd55e4773859b1fb884dd3613e.webp",
-    "bytes": 18612,
-    "at": "2026-12-12"
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Maestro_zbm_Pandora.jpg/1280px-Maestro_zbm_Pandora.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b717bbd4448af842ab0df428f34b0847f9b7082bc8c9bdc6d153c9690f4965e2.webp",
+    "bytes": 12506,
+    "at": "2026-12-13"
   },
   "a-battista-dossi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%27Venus_and_Cupid%27%2C_oil_on_canvas_painting_by_Battista_Dossi_%28Battista_de%27_Luteri%29%2C_c._1540%2C_Philadelphia_Museum_of_Art.jpg/1280px-%27Venus_and_Cupid%27%2C_oil_on_canvas_painting_by_Battista_Dossi_%28Battista_de%27_Luteri%29%2C_c._1540%2C_Philadelphia_Museum_of_Art.jpg",
@@ -3406,6 +3437,12 @@
     "bytes": 12112,
     "at": "2026-12-10"
   },
+  "a-bernard-ii-van-risenburgh": {
+    "src": "https://images.metmuseum.org/CRDImages/es/web-large/204249.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4e2ecc011cbf16f0b4e208bb6b02c101e5bbdf3597617b5df81a8686b737eaa9.webp",
+    "bytes": 12504,
+    "at": "2026-12-13"
+  },
   "a-bernard-palissy": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Bernard_Palissy_self-portrait.jpg/330px-Bernard_Palissy_self-portrait.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ff5472abd7151ea8703b39e63632bf31c0744f1fa2be0dd323aaa4b2d3297383.webp",
@@ -3552,8 +3589,9 @@
   },
   "a-bertha-wegmann": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Bertha_Wegmann_by_Georg_E._Hansen_cropped.jpg/330px-Bertha_Wegmann_by_Georg_E._Hansen_cropped.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/856472b9f3e3041e8586d031eaf05e3df93e989f878a2357ff31169a9af081e9.webp",
+    "bytes": 5876,
+    "at": "2026-12-13"
   },
   "a-berthe-morisot": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Morisot_berthe_photo.jpg/330px-Morisot_berthe_photo.jpg",
@@ -3655,6 +3693,12 @@
     "bytes": 8552,
     "at": "2026-12-10"
   },
+  "a-bolton-brown": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Bolton_Coit_Brown_%281864%E2%80%931936%29.png/330px-Bolton_Coit_Brown_%281864%E2%80%931936%29.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/0baf269aadf9cd134988348c04bfbb8fb46f31d53e325c9986a9025a600020e2.webp",
+    "bytes": 5448,
+    "at": "2026-12-13"
+  },
   "a-bonanat-zaortiga-the-elder": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Bonanat_Zaortiga_-_Saint_Lawrence_-_Google_Art_Project.jpg/500px-Bonanat_Zaortiga_-_Saint_Lawrence_-_Google_Art_Project.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/fbe233e97e70fa906cdb500ff69c1e28045bef6b598174ab9e5230330cb765bc.webp",
@@ -3663,8 +3707,9 @@
   },
   "a-bonaventura-peeters-the-elder": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Wenceslas_Hollar_-_Bonaventure_Peeters_%28State_2%29.jpg/330px-Wenceslas_Hollar_-_Bonaventure_Peeters_%28State_2%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e79044aacb045e8a3883399ed0ac5d150e027c85e16859ed9ca6ba7c19fb4aa5.webp",
+    "bytes": 21728,
+    "at": "2026-12-13"
   },
   "a-bonaventure-de-bar": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Bonaventure_de_Bar_-_F%C3%AAte_Champ%C3%AAtre_-_Walters_37413.jpg",
@@ -4002,13 +4047,15 @@
   },
   "a-carl-gustaf-hellqvist": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/CG_Hellqvist_och_maka_detail.jpg/330px-CG_Hellqvist_och_maka_detail.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f34f5002eb85cebde724092707b6ceaa81526235df7390151b0fa7a1919a9a4e.webp",
+    "bytes": 10146,
+    "at": "2026-12-13"
   },
   "a-carl-gustaf-pilo": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Carl_Gustaf_Pilo.jpg/330px-Carl_Gustaf_Pilo.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9645b7513d0a71f770e5426886047908aa5b7707617caf1e769f178d3c39f5f9.webp",
+    "bytes": 9428,
+    "at": "2026-12-13"
   },
   "a-carl-gustav-carus": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Carl_Gustav_Carus_Portrait.JPG/330px-Carl_Gustav_Carus_Portrait.JPG",
@@ -4102,8 +4149,9 @@
   },
   "a-carl-wilhelmson": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Carl_Wilhelm_Wilhelmson_-_from_Svenskt_Portr%C3%A4ttgalleri_XX.png/330px-Carl_Wilhelm_Wilhelmson_-_from_Svenskt_Portr%C3%A4ttgalleri_XX.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7c2bcc366a925ac1302b9d8bfea2aebfd21831a4dc61e70ac6b3fd980ff062be.webp",
+    "bytes": 8512,
+    "at": "2026-12-13"
   },
   "a-carle-vernet": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Carle_Vernet_by_Robert_Lefevre.jpg/330px-Carle_Vernet_by_Robert_Lefevre.jpg",
@@ -4545,8 +4593,9 @@
   },
   "a-charles-landseer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/-Charles_Landseer-_MET_DP-386-175.jpg/330px--Charles_Landseer-_MET_DP-386-175.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/917e65428fba6b926f1a147300236ccc439ab7d6f56225d129f5c9cb56583d9b.webp",
+    "bytes": 4044,
+    "at": "2026-12-13"
   },
   "a-charles-laval": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/WLANL_-_artanonymous_-_Zelfportret_%281%29.jpg/330px-WLANL_-_artanonymous_-_Zelfportret_%281%29.jpg",
@@ -4665,6 +4714,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/74348e007edba54cf84bd97e5c65859ce51cc8b866114dd2b0a8883559a24cff.webp",
     "bytes": 13334,
     "at": "2026-12-10"
+  },
+  "a-charles-turner": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Charles_Turner_1774-1857.jpg/330px-Charles_Turner_1774-1857.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/dab1411d94cee67bd2ef71d5bfb716a722f8a5405dc49894654b2369c845e553.webp",
+    "bytes": 12380,
+    "at": "2026-12-13"
   },
   "a-charles-victor-hugo-with-auguste-vacquerie": {
     "src": "https://api.nga.gov/iiif/cc3843de-e723-4001-b934-b0d08e572ec1/full/!600,600/0/default.jpg",
@@ -4905,8 +4960,9 @@
   },
   "a-christine-lvmand": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Christine_L%C3%B8vmand_by_Hallager.jpg/330px-Christine_L%C3%B8vmand_by_Hallager.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8e1c0f0ec9cdafb5cf78e746cbc9c93c09990b5f97656dc3bb6289ef2587194c.webp",
+    "bytes": 6736,
+    "at": "2026-12-13"
   },
   "a-christoffel-pierson": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Christoffel_Pierson_door_Arnoud_van_Halen.jpg/330px-Christoffel_Pierson_door_Arnoud_van_Halen.jpg",
@@ -4952,8 +5008,9 @@
   },
   "a-christopher-paudi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Christoph_Paudi%C3%9F_-_Selbstbildnis_mit_Gamsbart_-_5607_-_Bavarian_State_Painting_Collections.jpg/330px-Christoph_Paudi%C3%9F_-_Selbstbildnis_mit_Gamsbart_-_5607_-_Bavarian_State_Painting_Collections.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5957eb39c5f2032362d697ec7c01cba8fac4d7460fcbc7e3ed2a81caec9ba613.webp",
+    "bytes": 3470,
+    "at": "2026-12-13"
   },
   "a-cigoli": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Ludovico_Cardi_9.jpg/330px-Ludovico_Cardi_9.jpg",
@@ -5431,8 +5488,9 @@
   },
   "a-cornelius-hoeyer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Cornelius_H%C3%B8yer_by_Augustin_Ritt.jpg/330px-Cornelius_H%C3%B8yer_by_Augustin_Ritt.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/feb7e1a52afe6629c792bb05fd0c6309ba49b49b19103359dbb090ab6eecda7c.webp",
+    "bytes": 7852,
+    "at": "2026-12-13"
   },
   "a-cornelius-van-poelenburgh": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Coenraet_Waumans_-_Portrait_of_Cornelis_van_Poelenburch.jpg/330px-Coenraet_Waumans_-_Portrait_of_Cornelis_van_Poelenburch.jpg",
@@ -5590,13 +5648,15 @@
   },
   "a-daniel-ridgway-knight": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Daniel_ridgway_knight_photo_of_artist_c1908.jpg/330px-Daniel_ridgway_knight_photo_of_artist_c1908.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/363f302398170c9c61421db8b6ab3bbaf5a60f38c23fb8eec981bed002f5c64e.webp",
+    "bytes": 12534,
+    "at": "2026-12-13"
   },
   "a-daniel-schultz": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Schultz_Self-portrait.jpg/330px-Schultz_Self-portrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4a77fcf8a6c6c6fbd1d0ea45b4092d7d08672b40e9906aacf902b94f3dca997d.webp",
+    "bytes": 7824,
+    "at": "2026-12-13"
   },
   "a-daniel-seghers": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Daniel_Seghers_%281590-1661%29.jpg/330px-Daniel_Seghers_%281590-1661%29.jpg",
@@ -6164,6 +6224,12 @@
     "bytes": 25420,
     "at": "2026-12-03"
   },
+  "a-dukker-g-j": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fimages.memorix.nl%2Frce%2Fthumb%2Ffullsize%2Fd829c1f7-a21e-e5cc-4830-eba3159c5852.jpg&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1c7a582f73c9768433b29dda3a9f981ad9a3741ea445cbccb9672840103cd5bd.webp",
+    "bytes": 10450,
+    "at": "2026-12-13"
+  },
   "a-duncan-phyfe": {
     "src": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-20198-002.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/58ca8b9eeb453111920184fd3f7b12ca59b24774de3352ccf1b6e6e05ade27c5.webp",
@@ -6189,8 +6255,9 @@
   },
   "a-e-irving-couse": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Eanger_Irving_Couse.jpg/330px-Eanger_Irving_Couse.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a014bc09938eee14a38a9e676f4cdb453ac7b932dc40bd079e28349a32e76f2a.webp",
+    "bytes": 8136,
+    "at": "2026-12-13"
   },
   "a-e-phillips-fox": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/E._Phillips_Fox.jpg/330px-E._Phillips_Fox.jpg",
@@ -6373,8 +6440,9 @@
   },
   "a-eduard-hildebrandt": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Eduard_Hildebrandt_1859_Adolf_Neumann.png/330px-Eduard_Hildebrandt_1859_Adolf_Neumann.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3f324f5d7dfe5d6ad839901e77a0d19af5316a6ae7b4eb4b3847ebb6cfaacf68.webp",
+    "bytes": 12544,
+    "at": "2026-12-13"
   },
   "a-eduard-magnus": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Magnus_Selbstbildnis_1827.jpg/330px-Magnus_Selbstbildnis_1827.jpg",
@@ -6701,8 +6769,9 @@
   },
   "a-elias-brenner": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Elias_Brenner.jpg/330px-Elias_Brenner.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8dc90af7912426c34791c1395d2e71436712328a8e0e99ce06703d9c3ca98052.webp",
+    "bytes": 17684,
+    "at": "2026-12-13"
   },
   "a-elias-martin": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Elias_Martin-1849.jpg/330px-Elias_Martin-1849.jpg",
@@ -6778,8 +6847,9 @@
   },
   "a-elise-arnberg": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Elisabeth_%28Elise%29_Z%C3%A9naide_Arnberg_-_from_Svenskt_Portr%C3%A4ttgalleri_XX.png/330px-Elisabeth_%28Elise%29_Z%C3%A9naide_Arnberg_-_from_Svenskt_Portr%C3%A4ttgalleri_XX.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/469760df6a513236d52c14ee66bbdd1b3936025970328ea6858c8ee03ee2dd32.webp",
+    "bytes": 8830,
+    "at": "2026-12-13"
   },
   "a-eliza-goodridge": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Elizabeth_Goodridge_c1870.jpg/330px-Elizabeth_Goodridge_c1870.jpg",
@@ -6903,8 +6973,9 @@
   },
   "a-emile-wauters": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Emile_Wauters_-_Self-portrait.jpg/330px-Emile_Wauters_-_Self-portrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/406add1b60bf06081061cce52099cab50105a2c41904e97cae62df671c67033b.webp",
+    "bytes": 4442,
+    "at": "2026-12-13"
   },
   "a-emilian-16th-century": {
     "src": "https://api.nga.gov/iiif/87987c62-69ef-42c7-89d8-d1d6d8e883b8/full/!600,600/0/default.jpg",
@@ -7064,8 +7135,9 @@
   },
   "a-ernst-josephson": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Ernst_Josephson_by_Selma_Jacobsson.png/330px-Ernst_Josephson_by_Selma_Jacobsson.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/03dcabc11ed697e5dc4a3e0a7bbc89ad23c9d8a897cd78679a6a94ab9273c601.webp",
+    "bytes": 3510,
+    "at": "2026-12-13"
   },
   "a-ernst-ludwig-kirchner": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Ernst_Ludwig_Kirchner_-_Selbstportr%C3%A4t_in_der_Atelierwohnung_in_Berlin-Friedenau_%281913-15%29.jpg/330px-Ernst_Ludwig_Kirchner_-_Selbstportr%C3%A4t_in_der_Atelierwohnung_in_Berlin-Friedenau_%281913-15%29.jpg",
@@ -7129,8 +7201,9 @@
   },
   "a-etienne-prosper-berne-bellecour": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Berne-Bellecour%2C_Etienne_Prosper%2C_BNF_Gallica.jpg/330px-Berne-Bellecour%2C_Etienne_Prosper%2C_BNF_Gallica.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/65bf7a003d45df45a6c35c0d712e29a6f28decada647c15581f0320726eae472.webp",
+    "bytes": 4650,
+    "at": "2026-12-13"
   },
   "a-eugene-atget": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/BNF_-_Portrait_d%27Eug%C3%A8ne_Atget_-_1890_-_001.jpg/330px-BNF_-_Portrait_d%27Eug%C3%A8ne_Atget_-_1890_-_001.jpg",
@@ -7151,10 +7224,10 @@
     "at": "2026-12-01"
   },
   "a-eugene-charpentier": {
-    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805591.jpg",
-    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/79dfde2019d844803ff01fb8af402af86b5409fb47b3f5f8505dc4f79676e0a5.webp",
-    "bytes": 14296,
-    "at": "2026-12-08"
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Guy-Victor_Duperre.jpeg/1280px-Guy-Victor_Duperre.jpeg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b21eb2dd90558a0a394d42d88ec13ab64eeea643fc764d4868dcb46b6c491060.webp",
+    "bytes": 8546,
+    "at": "2026-12-13"
   },
   "a-eugene-cuvelier": {
     "src": "https://api.nga.gov/iiif/2ed7f1e5-b123-42cc-b4ac-9e154abf19ca/full/!600,600/0/default.jpg",
@@ -7224,8 +7297,9 @@
   },
   "a-eugenie-bandell": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Eugenie_Bandell%2C_Selbstbildnis%2C_1894%2C_St%C3%A4del.png/330px-Eugenie_Bandell%2C_Selbstbildnis%2C_1894%2C_St%C3%A4del.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c2df5a5cd66a36d69c0c179546b6ec6dab1a10465cf7900377a7d43dd9d5c9f4.webp",
+    "bytes": 2938,
+    "at": "2026-12-13"
   },
   "a-eustache-le-sueur": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Eustache_le_sueur.jpg/330px-Eustache_le_sueur.jpg",
@@ -7253,8 +7327,9 @@
   },
   "a-evaristo-baschenis": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/EvaristoBaschenis.jpg/330px-EvaristoBaschenis.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/cff8d303fd07cbd967ddbff47f8f42f751bd9aecae792be7d3ef0a856738d469.webp",
+    "bytes": 7130,
+    "at": "2026-12-13"
   },
   "a-everett-shinn": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Shinn_self_portrait_1901.jpg/330px-Shinn_self_portrait_1901.jpg",
@@ -7534,8 +7609,9 @@
   },
   "a-ferdinand-roybet": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/M_Roybet_-_%28photographie_tirage_%28...%29Atelier_Nadar2.jpg/330px-M_Roybet_-_%28photographie_tirage_%28...%29Atelier_Nadar2.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5ca47b05e45fae2d055f2ac60bc56deb9f522ce9fdecafe02ac468ec4f57a1b3.webp",
+    "bytes": 7968,
+    "at": "2026-12-13"
   },
   "a-ferdinand-von-rayski": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Ferdinand_von_Rayski_Selbstbildnis.jpg/330px-Ferdinand_von_Rayski_Selbstbildnis.jpg",
@@ -7658,8 +7734,9 @@
   },
   "a-florine-stettheimer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Florine_Stettheimer.jpg/330px-Florine_Stettheimer.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a876f19107e2bfd270bcc333f973919cf59d84404ccff27abf96d7fe9738778c.webp",
+    "bytes": 18434,
+    "at": "2026-12-13"
   },
   "a-floris-van-dyck": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Floris_Claesz._van_Dyck_001.jpg/330px-Floris_Claesz._van_Dyck_001.jpg",
@@ -8542,8 +8619,9 @@
   },
   "a-frederick-arthur-bridgman": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Portret_van_F.-Arthur_Bridgman.jpg/330px-Portret_van_F.-Arthur_Bridgman.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/0689d90ba09c0a9444147b02aeab3d571b11f6b47a0955158fc5c69873086a3a.webp",
+    "bytes": 2780,
+    "at": "2026-12-13"
   },
   "a-frederick-carl-frieseke": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Self-Portrait%2C_1901%2C_Frieseke.jpg/330px-Self-Portrait%2C_1901%2C_Frieseke.jpg",
@@ -8756,8 +8834,9 @@
   },
   "a-fritz-syberg": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Fritz_Syberg_photo.jpg/330px-Fritz_Syberg_photo.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/2c5f5b7e6a728d8b386be39ffa41fc994391aba883265e90e2ec1b9faa94168f.webp",
+    "bytes": 9022,
+    "at": "2026-12-13"
   },
   "a-fritz-von-uhde": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Fritz-Uhde-1880er.jpg/330px-Fritz-Uhde-1880er.jpg",
@@ -8992,6 +9071,12 @@
     "bytes": 21050,
     "at": "2026-12-03"
   },
+  "a-gentner-konrad-von-ditzingen-oa-leonberg": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fwww2.landesarchiv-bw.de%2Fexporte%2Fdigitalisate%2Farchiv_2%2Folf%2Fbestand_0003143214%2Ftitlaufn_0005301412%2F02_0005301412_0001_2-5301412-1.jpg&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6423ac282968381964e1bac87dc4c4a0d78a7ee0b3c1c2a1074daec286535161.webp",
+    "bytes": 14774,
+    "at": "2026-12-13"
+  },
   "a-geoffroy-dumoutier": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/%D0%96%D0%BE%D1%84%D1%84%D1%80%D1%83%D0%B0_%D0%94%D1%8E%D0%BC%D1%83%D1%81%D1%82%D1%8C%D0%B5.jpg/330px-%D0%96%D0%BE%D1%84%D1%84%D1%80%D1%83%D0%B0_%D0%94%D1%8E%D0%BC%D1%83%D1%81%D1%82%D1%8C%D0%B5.jpg",
     "fail": "2026-12-11",
@@ -9005,13 +9090,15 @@
   },
   "a-georg-desmarees": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Desmar%C3%A9es_-_Self-portrait.jpg/330px-Desmar%C3%A9es_-_Self-portrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ad9a663a4f80af7651fb06ea0ee0a6f8e1c77007415046fa075867e736e5803b.webp",
+    "bytes": 8570,
+    "at": "2026-12-13"
   },
   "a-georg-emil-libert": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Georg_Emil_Libert_by_Henneberg.jpg/330px-Georg_Emil_Libert_by_Henneberg.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5cc021a40b7051683bd9f9ebf403930add10c46b8e75cb247b2c69a0526e9e17.webp",
+    "bytes": 4986,
+    "at": "2026-12-13"
   },
   "a-georg-flegel": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Georg_Flegel_Selbstportrait.jpg/330px-Georg_Flegel_Selbstportrait.jpg",
@@ -9580,6 +9667,12 @@
     "bytes": 6614,
     "at": "2026-12-11"
   },
+  "a-gerrit-jan-michaelis": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Jean_Bernard%2C_Portret_van_Gerrit_Jan_Michaelis.jpg/330px-Jean_Bernard%2C_Portret_van_Gerrit_Jan_Michaelis.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ba1f5703fb6e5a898f728be34ded15ec8bbf2dde7440cd74361b700ec2abe585.webp",
+    "bytes": 14882,
+    "at": "2026-12-13"
+  },
   "a-gerrit-van-honthorst": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Gerard_van_Honthorst.png/330px-Gerard_van_Honthorst.png",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/585713c1b95f309fe758c29a15199a3558198da1b009832728e684dbf93e52c6.webp",
@@ -9642,8 +9735,9 @@
   },
   "a-giacomo-favretto": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Giacomo_Favretto_self_portrait.jpg/330px-Giacomo_Favretto_self_portrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e125da9bcc22d2e2d1d5f7cfd1191e2772eb6fbe61e9bd2a39fd3142a9aa7685.webp",
+    "bytes": 13574,
+    "at": "2026-12-13"
   },
   "a-giambattista-pittoni": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Giambattista_Pittoni%2C_portrait_from_Longhi_1762%2C_cropped.jpg/330px-Giambattista_Pittoni%2C_portrait_from_Longhi_1762%2C_cropped.jpg",
@@ -9957,8 +10051,9 @@
   },
   "a-giovanni-dal-ponte": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Vite_de_pi%C3%B9_eccellenti_pittori_scultori_ed_architetti_%281767%29_%2814783951782%29.jpg/330px-Vite_de_pi%C3%B9_eccellenti_pittori_scultori_ed_architetti_%281767%29_%2814783951782%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/34cf46be8c01ba8966358e5a4c3927bd1347094c020efcc500003c2d25a6079e.webp",
+    "bytes": 23590,
+    "at": "2026-12-13"
   },
   "a-giovanni-david": {
     "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP889757.jpg",
@@ -10165,8 +10260,9 @@
   },
   "a-giulio-carpioni": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Giulio_Carpioni_-_Self-portrait.jpg/330px-Giulio_Carpioni_-_Self-portrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ae45d346987663cc5010d029bdf0e04acbbffa258ad5c8c7928853e86506bc10.webp",
+    "bytes": 8242,
+    "at": "2026-12-13"
   },
   "a-giulio-cesare-procaccini": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Giulio_cesare_procaccini-autorretrato-cerralbo.JPG/330px-Giulio_cesare_procaccini-autorretrato-cerralbo.JPG",
@@ -10263,8 +10359,9 @@
   },
   "a-godfred-christensen": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Godfred_Christensen_1845-1928_by_V._Tillge.jpg/330px-Godfred_Christensen_1845-1928_by_V._Tillge.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/273fc8dd6704373473145bb61c1009304c41ffdf3bbf7824fc7f1f7c2f481f65.webp",
+    "bytes": 10240,
+    "at": "2026-12-13"
   },
   "a-godfrey-kneller": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Godfrey_Kneller_Selfportrait.jpg/330px-Godfrey_Kneller_Selfportrait.jpg",
@@ -10310,8 +10407,9 @@
   },
   "a-gotthardt-kuehl": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/WP_Gotthardt_Kuehl.jpg/330px-WP_Gotthardt_Kuehl.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/383d1704e45ef7c17c0ef8cf2469ead6b337a11e4af307db274c16919068caf7.webp",
+    "bytes": 15086,
+    "at": "2026-12-13"
   },
   "a-gotthelf-pach": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Photograph_of_Gotthelf_Pach_-_Original.jpg/330px-Photograph_of_Gotthelf_Pach_-_Original.jpg",
@@ -10682,6 +10780,12 @@
     "bytes": 13608,
     "at": "2026-12-04"
   },
+  "a-haik-yolene": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fmedia.jhn.ngo%2Fproxy%3Furl%3Dhttps%3A%2F%2Fmedia.jhn.ngo%2FNLI%2FIIIFv21%2FFL45899968%2Ffull%2Fmax%2F0%2Fdefault.jpg&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b8f77b5f398fb9eee080d39f5dd5108d3439404115b277f912e88f9267e9bc04.webp",
+    "bytes": 7764,
+    "at": "2026-12-13"
+  },
   "a-hakuin-ekaku": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Zen-Master-Hakuin-Ekaku-Self-Portrait-1767.png/330px-Zen-Master-Hakuin-Ekaku-Self-Portrait-1767.png",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8cd7857bfe42c3e0b1acaab517e5a04ded8406515b5a48a253eee4997269b76b.webp",
@@ -10708,8 +10812,9 @@
   },
   "a-hanna-hirsch-pauli": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Georg_Pauli_-_Hanna_i_bl%C3%A5_kl%C3%A4nning_-_1896_-_J%C3%B6nk%C3%B6pings_l%C3%A4ns_museum.jpg/330px-Georg_Pauli_-_Hanna_i_bl%C3%A5_kl%C3%A4nning_-_1896_-_J%C3%B6nk%C3%B6pings_l%C3%A4ns_museum.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e1f95c40a5eb678bc25383d7b725b71c15771137926b0ecdf57df604d5c8ebfb.webp",
+    "bytes": 13906,
+    "at": "2026-12-13"
   },
   "a-hannah-brown-skeele": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Skeele-Fruit.jpg/1280px-Skeele-Fruit.jpg",
@@ -10785,8 +10890,9 @@
   },
   "a-hans-fries": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Hans_Fries_002.jpg/330px-Hans_Fries_002.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ed510c641ee7111ca58e24a4f2e4f8c18481703c98c71e465ee8f4370fef7f65.webp",
+    "bytes": 16586,
+    "at": "2026-12-13"
   },
   "a-hans-gude": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Hans_Gude%2C_by_Julius_Amatus_Roeting.jpg/330px-Hans_Gude%2C_by_Julius_Amatus_Roeting.jpg",
@@ -10868,8 +10974,9 @@
   },
   "a-hans-muelich": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Hans_Mielich.jpg/330px-Hans_Mielich.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/da8be9af420e858395930358b542ec5e555cd12f2a34f94aeb0bdd04c7542c7d.webp",
+    "bytes": 18632,
+    "at": "2026-12-13"
   },
   "a-hans-multscher": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Hans_Multscher_-_Fl%C3%BCgel-Innenseite_des_Wurzacher_Altars_%28rechts_unten%29_-_Google_Art_Project.jpg/330px-Hans_Multscher_-_Fl%C3%BCgel-Innenseite_des_Wurzacher_Altars_%28rechts_unten%29_-_Google_Art_Project.jpg",
@@ -10951,8 +11058,9 @@
   },
   "a-harald-slott-mller": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Harald_Slott-M%C3%B8ller_02.jpg/330px-Harald_Slott-M%C3%B8ller_02.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/420c0f232176a4797e0a4d147b11bc5e297031fe23172b606061f25a8854def9.webp",
+    "bytes": 6820,
+    "at": "2026-12-13"
   },
   "a-harald-sohlberg": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Sohlberg-selvportrett.jpg/330px-Sohlberg-selvportrett.jpg",
@@ -10980,8 +11088,9 @@
   },
   "a-harriet-backer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Portrett_av_Harriet_Backer_%281845-1932%29_%289390378423%29.jpg/330px-Portrett_av_Harriet_Backer_%281845-1932%29_%289390378423%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8c21953a28265d4d7d573b7aea0d4c9e738c94e7c5fdff5b5cbae815cd204cdd.webp",
+    "bytes": 7572,
+    "at": "2026-12-13"
   },
   "a-harrington-mann": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Harrington_Mann_LCCN2014718885.jpg/330px-Harrington_Mann_LCCN2014718885.jpg",
@@ -10995,11 +11104,23 @@
     "bytes": 14040,
     "at": "2026-12-03"
   },
+  "a-harry-gottlieb": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/%27Ruins_Along_the_Hudson%27_by_Harry_Gottlieb%2C_c._1937.jpg/1280px-%27Ruins_Along_the_Hudson%27_by_Harry_Gottlieb%2C_c._1937.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/743a8fdf011777c100074166a48e38b41745ec7c3d20a9be7572c26d31c85197.webp",
+    "bytes": 9612,
+    "at": "2026-12-13"
+  },
   "a-harry-warnecke-1900-1984": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-9500834C_1&max=500",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c19f097db0cfed909029cf6542ced3cd429994d5c1c9711f447b804cfb67c2d9.webp",
     "bytes": 7442,
     "at": "2026-12-03"
+  },
+  "a-hartgers-j-g": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fbeeldbank.ede.nl%2FHttpHandler%2F%2Ficoon.ico%3Ffile%3D3225154&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ed3624159d51afea0cce6b5d668002c4de2cfd84ebd2eb7da610c708f8b09e3e.webp",
+    "bytes": 13752,
+    "at": "2026-12-13"
   },
   "a-hasegawa-tohaku": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Hasegawa_Tohaku_-_Pine_Trees_%28Sh%C5%8Drin-zu_by%C5%8Dbu%29_-_left_hand_screen.jpg/330px-Hasegawa_Tohaku_-_Pine_Trees_%28Sh%C5%8Drin-zu_by%C5%8Dbu%29_-_left_hand_screen.jpg",
@@ -11012,6 +11133,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ca69c13fd99698a9410bca4317180c8217061f2ca50258402001f757c3c876c2.webp",
     "bytes": 9424,
     "at": "2026-12-01"
+  },
+  "a-heinrich-aldegrever": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Autoportrait_-_Aldegrever_-_Mus%C3%A9e_Cond%C3%A9.jpg/330px-Autoportrait_-_Aldegrever_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4abd244bacd24e93a8eae1596ce772f127caf45661fbe15cd74fcc0d1522f8f9.webp",
+    "bytes": 7042,
+    "at": "2026-12-13"
   },
   "a-heinrich-fuger": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Heinrich_Friedrich_F%C3%BCger.jpg/330px-Heinrich_Friedrich_F%C3%BCger.jpg",
@@ -11051,8 +11178,9 @@
   },
   "a-helmer-osslund": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Jonas_Helmer_Osslund_-_from_Svenskt_Portr%C3%A4ttgalleri_XX.png/330px-Jonas_Helmer_Osslund_-_from_Svenskt_Portr%C3%A4ttgalleri_XX.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9026f3c595efd32d2369ce69a3a693978d989ad15a3dece2439933da104e6244.webp",
+    "bytes": 9696,
+    "at": "2026-12-13"
   },
   "a-hendrick-avercamp": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Hendrick_Avercamp.jpg/330px-Hendrick_Avercamp.jpg",
@@ -11657,6 +11785,12 @@
     "bytes": 4360,
     "at": "2026-12-01"
   },
+  "a-horatio-ross": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Horatioross.jpg/330px-Horatioross.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b28fa969158e19c4ce5004c03df83df494ffe4afb870de83faddbf6d1290c76c.webp",
+    "bytes": 5726,
+    "at": "2026-12-13"
+  },
   "a-hortense-haudebourt-lescot": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Hortense_Haudebourt-Lescot.jpg/330px-Hortense_Haudebourt-Lescot.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7d1381c83d113036be2ec461282dabe7f16730c2f751eb78b67de645fbc3a05c.webp",
@@ -11892,8 +12026,9 @@
   },
   "a-ilmari-aalto": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Ilmari_Aalto_HK19500101_60.jpg/330px-Ilmari_Aalto_HK19500101_60.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4de8f8e9f4ae0c3d5c9f8c90d44af46d2a6ac25f84b0bdab5c3ae4324f979ff5.webp",
+    "bytes": 6034,
+    "at": "2026-12-13"
   },
   "a-ilta-lilja-klockars": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fyksa.disec.fi%2FYksa4%2Fdownload%2F168145925181600%2Ffile%2F223469d8-8f93-4831-aeaa-8e092f4efdc0&type=IMAGE",
@@ -12338,8 +12473,9 @@
   },
   "a-jacob-axel-gillberg": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Jacob_Axel_Gillberg_-_Self-Portrait_-_S_329_-_Finnish_National_Gallery.jpg/330px-Jacob_Axel_Gillberg_-_Self-Portrait_-_S_329_-_Finnish_National_Gallery.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bb681dcba67e54bb01e5cb811c45d62877c28adf00929c8762837d237c63966c.webp",
+    "bytes": 10094,
+    "at": "2026-12-13"
   },
   "a-jacob-backer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Jacob_Adriaensz._Backer_004.jpg/330px-Jacob_Adriaensz._Backer_004.jpg",
@@ -12709,8 +12845,9 @@
   },
   "a-jacques-courtois": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Jacques_Courtois_-_Self-portrait_%28Uffizi%29.jpg/330px-Jacques_Courtois_-_Self-portrait_%28Uffizi%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/247c79ce24c0a3aaaed22b6b49cfdfdf67fb3669f4231494f79400f6411a2f47.webp",
+    "bytes": 6702,
+    "at": "2026-12-13"
   },
   "a-jacques-d-arthois": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Jacques_van_Arthois_by_Jan_Meyssens.jpg/330px-Jacques_van_Arthois_by_Jan_Meyssens.jpg",
@@ -13184,6 +13321,12 @@
     "bytes": 13196,
     "at": "2026-12-11"
   },
+  "a-jan-de-bisschop": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Portrait_of_Jan_de_Bisschop_01.png/330px-Portrait_of_Jan_de_Bisschop_01.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e9118c11e3fc79dd2f9c1f80fc5b5bc6244cd93f8ec9d899b4c2bd7647a83b80.webp",
+    "bytes": 13054,
+    "at": "2026-12-13"
+  },
   "a-jan-de-bray": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Jan_de_Bray.jpg/330px-Jan_de_Bray.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5a8923932c0eadbf679ce4f074f257dc8695d7ed5fc1dee5157d6442b197863c.webp",
@@ -13237,6 +13380,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a5f0ac9030baecfb24fcc37bb85a8be7fdda23b4d5f4c224b02a93df3a827893.webp",
     "bytes": 23456,
     "at": "2026-12-06"
+  },
+  "a-jan-hulswit": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Portret_van_Jan_Hulswit%2C_RP-P-OB-66.454.jpg/330px-Portret_van_Jan_Hulswit%2C_RP-P-OB-66.454.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/79427298a84b314547cb27fe2e01486d90d88aa1638b9854cbbe807300c6edad.webp",
+    "bytes": 5644,
+    "at": "2026-12-13"
   },
   "a-jan-janssens": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Jan_Janssens_-_The_Crowning_with_Thorns.jpg/1280px-Jan_Janssens_-_The_Crowning_with_Thorns.jpg",
@@ -13397,6 +13546,12 @@
     "bytes": 9438,
     "at": "2026-12-01"
   },
+  "a-jan-van-huchtenburgh": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/J._van_Huchtenburg_Henry_Casimir_II_Prince_of_Nassau-Dietz_1692.jpg/1280px-J._van_Huchtenburg_Henry_Casimir_II_Prince_of_Nassau-Dietz_1692.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7a4c79cb1dee6c6376a095b83ab53f360147b052275090d1de223670b1fa9ce4.webp",
+    "bytes": 8974,
+    "at": "2026-12-13"
+  },
   "a-jan-van-huysum": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Portret_van_Jan_van_Huysum_Rijksmuseum_SK-A-5008.jpeg/330px-Portret_van_Jan_van_Huysum_Rijksmuseum_SK-A-5008.jpeg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/0d0056146f6112811867613abe097485e63f6a83e948db109e48b3d5c6bf171b.webp",
@@ -13495,8 +13650,9 @@
   },
   "a-jan-wildens": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Peter_Paul_Rubens_-_Portrait_of_the_landscape_painter_Jan_Wildens.jpg/330px-Peter_Paul_Rubens_-_Portrait_of_the_landscape_painter_Jan_Wildens.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c337c7e3e4905cd1bd8705fcc962e09e5f31a9acc53ae8b326d5ce5547dd7d37.webp",
+    "bytes": 7750,
+    "at": "2026-12-13"
   },
   "a-jan-willem-pieneman": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Jan_Willem_Pieneman02.jpg/330px-Jan_Willem_Pieneman02.jpg",
@@ -13518,8 +13674,9 @@
   },
   "a-jan-wyck": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Jan_Wyck%2C_by_John_Faber_the_Younger_after_Sir_Godfrey_Kneller_%281730%29_%28cropped%29.png/330px-Jan_Wyck%2C_by_John_Faber_the_Younger_after_Sir_Godfrey_Kneller_%281730%29_%28cropped%29.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/19359398cca79bcf1cdbd9a5fe00af54256562d5cf435789a1611511ea8fca6a.webp",
+    "bytes": 6922,
+    "at": "2026-12-13"
   },
   "a-jang-seung-eop": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Owon-Ssangma.inmuldo-detail.jpg/330px-Owon-Ssangma.inmuldo-detail.jpg",
@@ -13535,8 +13692,9 @@
   },
   "a-january-suchodolski": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/January_Suchodolski.PNG/330px-January_Suchodolski.PNG",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8358ac7bc13ded30e7534cad65ef05d391893fd8fe8066da2f7ec1addfc69f3c.webp",
+    "bytes": 7648,
+    "at": "2026-12-13"
   },
   "a-jasper-f-cropsey": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jasper_Francis_Cropsey_by_Napoleon_Sarony.jpg/330px-Jasper_Francis_Cropsey_by_Napoleon_Sarony.jpg",
@@ -14162,14 +14320,21 @@
   },
   "a-jerome-thompson": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Portrait_of_Jerome_B._Thompson.jpg/330px-Portrait_of_Jerome_B._Thompson.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f7f6c888f0f848cbcce274776f9f535c16020d25e8c12d436c4527d70998c34a.webp",
+    "bytes": 3588,
+    "at": "2026-12-13"
   },
   "a-jersey-city-pottery": {
     "src": "https://images.metmuseum.org/CRDImages/ad/web-large/ADA5569.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/95d31c14737e51490ce0e2232b4b0c58dd7d8a6ad6a636060ff93ed3ff250cec.webp",
     "bytes": 6702,
     "at": "2026-12-12"
+  },
+  "a-jersey-glass-company-of-george-dummer": {
+    "src": "https://images.metmuseum.org/CRDImages/ad/web-large/DP207376.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/006070e54b3257fca62e62dff2665bdab0b05b487d595a3dab48ca6b00a0ff3e.webp",
+    "bytes": 2742,
+    "at": "2026-12-13"
   },
   "a-jervis-mcentee": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Jervis_McEntee_%28cropped%29.jpg/330px-Jervis_McEntee_%28cropped%29.jpg",
@@ -14232,10 +14397,10 @@
     "at": "2026-12-03"
   },
   "a-joachim-tielke": {
-    "src": "https://images.metmuseum.org/CRDImages/mi/web-large/DP163308.jpg",
-    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4cd48e911a7dd5278bb980397609cd8a60c651a255586212b68cebdb7e9cf8e4.webp",
-    "bytes": 3298,
-    "at": "2026-12-08"
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Tielke_baroque_guitar.jpg/1280px-Tielke_baroque_guitar.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d64ce760dab933a370ea960ea215cf8ccff0261d21abde6f6ade387ee9499580.webp",
+    "bytes": 11158,
+    "at": "2026-12-13"
   },
   "a-joachim-von-sandrart-the-elder": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Joachim_von_Sandrart_-_Self-portrait.jpg/330px-Joachim_von_Sandrart_-_Self-portrait.jpg",
@@ -14335,8 +14500,9 @@
   },
   "a-johan-erik-bolinder": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Johan_Erik_Bolinder_-_Self-Portrait_-_S_332_-_Finnish_National_Gallery.jpg/330px-Johan_Erik_Bolinder_-_Self-Portrait_-_S_332_-_Finnish_National_Gallery.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/20306770fd45a8b21b433ee7570feac4a4e2b1a66adc0e9a1662ab571886a2ae.webp",
+    "bytes": 7940,
+    "at": "2026-12-13"
   },
   "a-johan-fredrik-eckersberg": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Johan_Fredrik_Eckersberg%2C_by_Knud_Bergslien.jpg/330px-Johan_Fredrik_Eckersberg%2C_by_Knud_Bergslien.jpg",
@@ -14418,8 +14584,9 @@
   },
   "a-johann-erdmann-hummel": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Johann_Erdmann_Hummel_-_Selbstbildnis.jpg/330px-Johann_Erdmann_Hummel_-_Selbstbildnis.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bd6d16ed5f5ae581c90002364e296b7aff6bedd51e7ce27beb7912e05eef00f7.webp",
+    "bytes": 6914,
+    "at": "2026-12-13"
   },
   "a-johann-friedrich-august-tischbein": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Zelfportret_Rijksmuseum_SK-A-2084.jpeg/330px-Zelfportret_Rijksmuseum_SK-A-2084.jpeg",
@@ -14530,8 +14697,9 @@
   },
   "a-johann-peter-hasenclever": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Johann_Peter_Hasenclever_-_Selbstbildnis_%28Ausschnitt%29.jpg/330px-Johann_Peter_Hasenclever_-_Selbstbildnis_%28Ausschnitt%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4df3ac9489ec52c1aa7877e43335776de39966fd9459d09f9a4dde68ca5c347b.webp",
+    "bytes": 9348,
+    "at": "2026-12-13"
   },
   "a-johann-peter-krafft": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Johann_Peter_Krafft_Selbstbildnis_1799.jpg/330px-Johann_Peter_Krafft_Selbstbildnis_1799.jpg",
@@ -14553,8 +14721,9 @@
   },
   "a-johann-sperl": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Wilhelm_Leibl_Portr%C3%A4t_Johann_Sperl.jpg/330px-Wilhelm_Leibl_Portr%C3%A4t_Johann_Sperl.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/96e1357c16151c40a99fb14bec5a7d790a7c3892808577c58fbf63d9dc3d3498.webp",
+    "bytes": 14260,
+    "at": "2026-12-13"
   },
   "a-johann-wilhelm-baur": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Johann_Wilhelm_Baur_by_Jan_Meyssens.png/330px-Johann_Wilhelm_Baur_by_Jan_Meyssens.png",
@@ -14798,8 +14967,9 @@
   },
   "a-john-ferneley": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/John_Ferneley_by_Henry_Johnson.jpg/330px-John_Ferneley_by_Henry_Johnson.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b41c6ecbfe8ca1276b53d77174e417db4856f8bdac87bd5a086f2b79a4de3daa.webp",
+    "bytes": 2150,
+    "at": "2026-12-13"
   },
   "a-john-francis-murphy": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/John_Francis_Murphy_by_James_W._Porter.jpg/330px-John_Francis_Murphy_by_James_W._Porter.jpg",
@@ -14815,8 +14985,9 @@
   },
   "a-john-frederick-herring-sr": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/J_F_Herring.jpg/330px-J_F_Herring.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9b0dbe084833be30cfefab4472c8a91aec51dc9da2c4f84ca67ec3ed6a58a844.webp",
+    "bytes": 17566,
+    "at": "2026-12-13"
   },
   "a-john-frederick-kensett": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/John_Frederick_Kensett%2C_by_David_Johnson.jpg/330px-John_Frederick_Kensett%2C_by_David_Johnson.jpg",
@@ -15213,8 +15384,9 @@
   },
   "a-john-webber": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/JohnWebber.jpg/330px-JohnWebber.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/df6eb89fe9d49254d5d59d484338b9496f97c4d80813234ae52e7dcacc701920.webp",
+    "bytes": 7500,
+    "at": "2026-12-13"
   },
   "a-john-wesley-jarvis": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Self-portrait%2C_by_John_Wesley_Jarvis.jpg/330px-Self-portrait%2C_by_John_Wesley_Jarvis.jpg",
@@ -15354,6 +15526,12 @@
     "bytes": 15564,
     "at": "2026-12-04"
   },
+  "a-joris-van-der-haagen": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Joris_van_der_Haagen_-_Panorama_near_Arnhem_-_46_-_Mauritshuis.jpg/500px-Joris_van_der_Haagen_-_Panorama_near_Arnhem_-_46_-_Mauritshuis.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9d6e593bd94859fa0d208b6c9840f36bac014bdc8da893ce91348e6cc81f1a13.webp",
+    "bytes": 7606,
+    "at": "2026-12-13"
+  },
   "a-jose-antolinez": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Claudio_Jos%C3%A9_Vicente_Antol%C3%ADnez_001.jpg/330px-Claudio_Jos%C3%A9_Vicente_Antol%C3%ADnez_001.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4b4870f41e44edce6c836767a7dde05ed52ffba98ade46e859d2472b42785d11.webp",
@@ -15368,8 +15546,9 @@
   },
   "a-jose-clemente-orozco": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Jos%C3%A9_Clemente_Orozco%2C_c1930.jpg/330px-Jos%C3%A9_Clemente_Orozco%2C_c1930.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b10b2a1020afa1e8d063400bb91d299b9a65f039aa1ee08d4113d5c682d02f4b.webp",
+    "bytes": 8656,
+    "at": "2026-12-13"
   },
   "a-jose-garcia-y-ramos": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/1894-03-31%2C_Blanco_y_Negro%2C_Jos%C3%A9_Garc%C3%ADa_y_Ramos%2C_Garc%C3%ADa_y_Ramos.jpg/330px-1894-03-31%2C_Blanco_y_Negro%2C_Jos%C3%A9_Garc%C3%ADa_y_Ramos%2C_Garc%C3%ADa_y_Ramos.jpg",
@@ -15682,8 +15861,9 @@
   },
   "a-jozef-brandt": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Wsp%C3%B3%C5%82pracownicy_%22K%C5%82os%C3%B3w%22_Arty%C5%9Bci_..._Brandt_J%C3%B3zef_%2878658%29.jpg/330px-Wsp%C3%B3%C5%82pracownicy_%22K%C5%82os%C3%B3w%22_Arty%C5%9Bci_..._Brandt_J%C3%B3zef_%2878658%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/98be31c09f4fdccc55af09f788c144efc9606021b5499c7058d041442374af0d.webp",
+    "bytes": 11498,
+    "at": "2026-12-13"
   },
   "a-jozef-geirnaert": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Jozef_Geirnaert_-_Self-portrait.jpeg/330px-Jozef_Geirnaert_-_Self-portrait.jpeg",
@@ -15723,8 +15903,9 @@
   },
   "a-jrgen-roed": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/J%C3%B8rgen_Roed_by_Budtz_M%C3%BCller.jpg/330px-J%C3%B8rgen_Roed_by_Budtz_M%C3%BCller.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/fba485643d6ef6220f3c58a806c8b3a9506312695711c3d76334991a1d837c4d.webp",
+    "bytes": 4774,
+    "at": "2026-12-13"
   },
   "a-jrgen-sonne": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/J%C3%B8rgen_Valentin_Sonne_1.jpg/330px-J%C3%B8rgen_Valentin_Sonne_1.jpg",
@@ -15836,8 +16017,9 @@
   },
   "a-jules-adolphe-goupil": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Jules_Goupil_-_Carjat.png/330px-Jules_Goupil_-_Carjat.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5d724247fb3db8980a61d098165cef6fb72e405b9fab4b0b0c7371402e343bd1.webp",
+    "bytes": 2140,
+    "at": "2026-12-13"
   },
   "a-jules-bastien-lepage": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Jules_Bastien-Lepage--self-portrait--c1880--Mus%C3%A9e_d%27Orsay.jpg/330px-Jules_Bastien-Lepage--self-portrait--c1880--Mus%C3%A9e_d%27Orsay.jpg",
@@ -15973,13 +16155,15 @@
   },
   "a-julius-hubner": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Julius_Huebner_Selbstportrait_1859.JPG/330px-Julius_Huebner_Selbstportrait_1859.JPG",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5efc19b0dae5582f8c8c5d2a15a16ea463231f3df44a133703086001b7ba6676.webp",
+    "bytes": 5562,
+    "at": "2026-12-13"
   },
   "a-julius-leblanc-stewart": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Self_Portrait_1886.jpeg/330px-Self_Portrait_1886.jpeg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f3718b903614fc6ddf55f0a9d6300ccda7170a222049b00e6209380afde18715.webp",
+    "bytes": 13330,
+    "at": "2026-12-13"
   },
   "a-julius-paulsen": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Julius_paulsen_self_portrait.jpg/330px-Julius_paulsen_self_portrait.jpg",
@@ -16130,6 +16314,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1eb3dc0cbea6af6d057671bdaf28eb924588fbee5d2c51c8629b08674fddf370.webp",
     "bytes": 18472,
     "at": "2026-12-12"
+  },
+  "a-kano-seisenin": {
+    "src": "https://images.metmuseum.org/CRDImages/as/web-large/DP-24838-002.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e76d35837e60c18b80231742208b1f9899b83018b6b63287db49262068a9004f.webp",
+    "bytes": 5242,
+    "at": "2026-12-13"
   },
   "a-kano-shoei": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Kanou_Shouei.jpg/330px-Kanou_Shouei.jpg",
@@ -16294,8 +16484,9 @@
   },
   "a-karoly-kernstok": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Kernstok_K%C3%A1roly_%C3%B6narck%C3%A9pe_%281903%29.jpg/330px-Kernstok_K%C3%A1roly_%C3%B6narck%C3%A9pe_%281903%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8f1772dc3f5fdd9467d85c92799dcec347dd4803371bf9add409963bf517feeb.webp",
+    "bytes": 14732,
+    "at": "2026-12-13"
   },
   "a-karoly-lotz": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Lotz_K%C3%A1roly_%C3%96narck%C3%A9p.jpg/330px-Lotz_K%C3%A1roly_%C3%96narck%C3%A9p.jpg",
@@ -16366,6 +16557,12 @@
     "src": "https://www.artic.edu/iiif/2/9247ac33-527d-80fd-ae07-d9439185d0ba/full/400,/0/default.jpg",
     "fail": "2026-12-11",
     "error": "HTTP Error 403: Forbidden"
+  },
+  "a-kawabata-gyokusho": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Kawabata_Gyokusho.jpg/330px-Kawabata_Gyokusho.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a5d68b680bd47b907d1097b106faee6e9958b4a09a5caf1304392dff53389b1b.webp",
+    "bytes": 11412,
+    "at": "2026-12-13"
   },
   "a-kawamata-tsunemasa": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/%27The_Four_Sleepers_Japan%27_by_Kawamata_Tsunemasa%2C_c._1745.jpg/1280px-%27The_Four_Sleepers_Japan%27_by_Kawamata_Tsunemasa%2C_c._1745.jpg",
@@ -16601,8 +16798,9 @@
   },
   "a-kristian-zahrtmann": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Kristian_Zahrtmann.jpg/330px-Kristian_Zahrtmann.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6b942f54d66f041e9a9bdedb0381c7704758514ccc0f23feba46dcf0f1015a8e.webp",
+    "bytes": 6238,
+    "at": "2026-12-13"
   },
   "a-kruslin-behrmann-monjac": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Frepozitorij.muo.hr%2Fapi%2F%3Fsemantic%3Dresource%26id%3D73817&type=IMAGE",
@@ -16696,8 +16894,9 @@
   },
   "a-lajos-gulacsy": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Gul%C3%A1csy%2C_Lajos_-_Self-portrait_with_Hat_%281908-12%29.jpg/330px-Gul%C3%A1csy%2C_Lajos_-_Self-portrait_with_Hat_%281908-12%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c4f2e20ad7c755ac9007f67bcfcf76d94cfde24c59d57e91e336c29c3dca1d2c.webp",
+    "bytes": 18400,
+    "at": "2026-12-13"
   },
   "a-lalu": {
     "src": "https://openaccess-cdn.clevelandart.org/1962.279.71.b/1962.279.71.b_web.jpg",
@@ -16733,6 +16932,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4d85047c92d5af3244b129b2461c778a7a1a421a6fd097f791fc1b3127c2d49f.webp",
     "bytes": 7562,
     "at": "2026-12-01"
+  },
+  "a-lancelot-crane": {
+    "src": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-23_2_77_EGDP036156.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7bff30e9fdbbf3ce9716442a0a4a1541a1d7fd46785fd78b6366558bbd35d4c9.webp",
+    "bytes": 10552,
+    "at": "2026-12-13"
   },
   "a-lancelot-theodore-turpin-de-crisse": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Bouchet_Louis-Andr%C3%A9-Gabriel_Portrait_du_comte_Lancelot_Turpin_de_Criss%C3%A9_%28vers_1807%29.jpg/330px-Bouchet_Louis-Andr%C3%A9-Gabriel_Portrait_du_comte_Lancelot_Turpin_de_Criss%C3%A9_%28vers_1807%29.jpg",
@@ -16961,6 +17166,12 @@
     "bytes": 18922,
     "at": "2026-12-08"
   },
+  "a-lev-danny": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fmedia.jhn.ngo%2Fproxy%3Furl%3Dhttps%3A%2F%2Fmedia.jhn.ngo%2FNLI%2FIIIFv21%2FFL45901926%2Ffull%2Fmax%2F0%2Fdefault.jpg&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d7312d47243ff23dd9c465b0c314ec2d9824d918342b4a2872d8382afb0ddb7c.webp",
+    "bytes": 10252,
+    "at": "2026-12-13"
+  },
   "a-lewis-henry-meakin": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Lewis_henry_meakin%2C_edn_park%2C_1900_ca.jpg/1280px-Lewis_henry_meakin%2C_edn_park%2C_1900_ca.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/45e48f62997b719099a32a5e7b2483ce41efd94336b59e7097f0b23fa971b471.webp",
@@ -17176,10 +17387,17 @@
     "bytes": 17032,
     "at": "2026-12-03"
   },
+  "a-longworth-powers": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Young_Boy_by_Longworth_Powers%2C_c._1870-1880%2C_marble_-_New_Britain_Museum_of_American_Art_-_DSC09312.JPG/1280px-Young_Boy_by_Longworth_Powers%2C_c._1870-1880%2C_marble_-_New_Britain_Museum_of_American_Art_-_DSC09312.JPG",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/59228724f7ecb1710ae71000f6ac2fb6c17f1261c5312fce5ac765ce785ae578.webp",
+    "bytes": 3630,
+    "at": "2026-12-13"
+  },
   "a-lorens-pasch-the-younger": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/LorensPasch_selfportrait.jpg/330px-LorensPasch_selfportrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ff5b406a33218d64ef9f86bff7f98e53a39304939871907e20cfee874dc4e376.webp",
+    "bytes": 7686,
+    "at": "2026-12-13"
   },
   "a-lorentz-svensson-sparrgren": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Lorentz_Svensson_Sparrgren.jpg/330px-Lorentz_Svensson_Sparrgren.jpg",
@@ -17369,8 +17587,9 @@
   },
   "a-louis-lang": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Picture_of_Louis_Lang.jpg/330px-Picture_of_Louis_Lang.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d6bf7e228d4c8a8c380c18b2a0f5a0a8eab1cf8ffa93b1f50a919471dd95e8c4.webp",
+    "bytes": 12258,
+    "at": "2026-12-13"
   },
   "a-louis-le-nain": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Antoine_Le_Nain%2C_Portrait_pr%C3%A9sum%C3%A9_des_fr%C3%A8res_Le_Nain%2C_dit_L%E2%80%99Atelier%2C_XVIIe_si%C3%A8cle%2C_toile%2C_Grande-Bretagne%2C_collection_priv%C3%A9e.jpg/330px-Antoine_Le_Nain%2C_Portrait_pr%C3%A9sum%C3%A9_des_fr%C3%A8res_Le_Nain%2C_dit_L%E2%80%99Atelier%2C_XVIIe_si%C3%A8cle%2C_toile%2C_Grande-Bretagne%2C_collection_priv%C3%A9e.jpg",
@@ -17492,6 +17711,12 @@
     "bytes": 5746,
     "at": "2026-12-11"
   },
+  "a-lowestoft": {
+    "src": "https://images.metmuseum.org/CRDImages/es/web-large/DP-39265-001.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7d33aa5902c3c349f06d6dbfacd4df752d80288cd68578aebf0c787835496e94.webp",
+    "bytes": 2934,
+    "at": "2026-12-13"
+  },
   "a-lu-hui": {
     "src": "https://www.artic.edu/iiif/2/e4ad8b33-3fba-7d19-481a-76692a5190b2/full/400,/0/default.jpg",
     "fail": "2026-12-09",
@@ -17586,6 +17811,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b662fc8c2c311bbaa93fb3bffa986d807dd8ac02298a5d4552c878bd97fb85d4.webp",
     "bytes": 11714,
     "at": "2026-12-01"
+  },
+  "a-lucas-gassel": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Lucas_Gassel_by_Jan_Wierix_%28attr.%29%2C_1572.jpg/330px-Lucas_Gassel_by_Jan_Wierix_%28attr.%29%2C_1572.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ab5c2ce127afb64247d119c6d5384d47212c1785bb37c3e89162cdfbfde3b2b1.webp",
+    "bytes": 17976,
+    "at": "2026-12-13"
   },
   "a-lucas-horenbout": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Lucas_Horenbout_Portrait_of_an_Unknown_Lady%2C_ca._1535_B1974.2.59.png/500px-Lucas_Horenbout_Portrait_of_an_Unknown_Lady%2C_ca._1535_B1974.2.59.png",
@@ -17690,10 +17921,10 @@
     "at": "2026-12-10"
   },
   "a-ludwigsburg-porcelain-manufactory": {
-    "src": "https://images.metmuseum.org/CRDImages/es/web-large/ES1294.jpg",
-    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1f7418baf3cdf6477b51199503e6c1025fc0d841d5e355ad26305faa5cff1765.webp",
-    "bytes": 10914,
-    "at": "2026-12-12"
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Three_dancers_MET_DP-12395-001_%28cropped%29.jpg/1280px-Three_dancers_MET_DP-12395-001_%28cropped%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3cc053cf8e186907a679d7c7bcdcb53178a218f3d37b6560aee15f227a5cbb3d.webp",
+    "bytes": 10166,
+    "at": "2026-12-13"
   },
   "a-luigi-crespi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Accademia_-_Luigi_Crespi_-_Autoritratto_1775_113x95.jpg/330px-Accademia_-_Luigi_Crespi_-_Autoritratto_1775_113x95.jpg",
@@ -18008,8 +18239,9 @@
   },
   "a-maria-wiik": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Maria_Wiik2.jpg/330px-Maria_Wiik2.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6a1e450905827c6d40c8ae82a55b84f6fc5d7e941696fa5e17516ff3f3cbe2cb.webp",
+    "bytes": 7018,
+    "at": "2026-12-13"
   },
   "a-marianne-von-werefkin": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Werefkin%2C_Selbstbildnis_in_Matrosenbluse.jpg/330px-Werefkin%2C_Selbstbildnis_in_Matrosenbluse.jpg",
@@ -18120,8 +18352,9 @@
   },
   "a-marten-eskil-winge": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/M%C3%A5rten_Eskil_Winge_-_from_Svenskt_Portr%C3%A4ttgalleri_XX.png/330px-M%C3%A5rten_Eskil_Winge_-_from_Svenskt_Portr%C3%A4ttgalleri_XX.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/00c704bf30a2e0d8fb5da3fc33aec81643880a7c68ca29dc13c3007a182e9146.webp",
+    "bytes": 6466,
+    "at": "2026-12-13"
   },
   "a-marten-ryckaert": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Van_dyck-el_pintor_martin_ryckaert-prado.jpg/330px-Van_dyck-el_pintor_martin_ryckaert-prado.jpg",
@@ -18137,8 +18370,9 @@
   },
   "a-martin-archer-shee": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Martin_Archer_Shee_selfportrait.jpg/330px-Martin_Archer_Shee_selfportrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bd082bfdf7e4ba917a945549f75b658287b04ed18abd6c581dfad3d5637b4090.webp",
+    "bytes": 4282,
+    "at": "2026-12-13"
   },
   "a-martin-carlin": {
     "src": "https://api.nga.gov/iiif/f0472feb-fcd0-455e-b9f6-f4c66088287a/full/!600,600/0/default.jpg",
@@ -18166,8 +18400,9 @@
   },
   "a-martin-rico": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Autorretrato_-_Mart%C3%ADn_Rico.JPG/330px-Autorretrato_-_Mart%C3%ADn_Rico.JPG",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/86688c064755623a39e9003981e6cd7849096be7339319f4353f17f47307df0f.webp",
+    "bytes": 6724,
+    "at": "2026-12-13"
   },
   "a-martin-rico-y-ortega": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Autorretrato_-_Mart%C3%ADn_Rico.JPG/330px-Autorretrato_-_Mart%C3%ADn_Rico.JPG",
@@ -18747,8 +18982,9 @@
   },
   "a-master-of-the-view-of-saint-gudula": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Master_of_the_View_of_Saint_Gudula_-_The_Preaching_of_Saint_Gaugericus.JPG/330px-Master_of_the_View_of_Saint_Gudula_-_The_Preaching_of_Saint_Gaugericus.JPG",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b59585ada29afedcc45bf03efa64ad8943509771dbf25eedfa678679798d6b98.webp",
+    "bytes": 17314,
+    "at": "2026-12-13"
   },
   "a-master-of-the-virgo-inter-virgines": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Maria_met_Jezus_en_vier_heilige_maagden_Rijksmuseum_SK-A-501.jpeg/330px-Maria_met_Jezus_en_vier_heilige_maagden_Rijksmuseum_SK-A-501.jpeg",
@@ -19464,6 +19700,12 @@
     "bytes": 14194,
     "at": "2026-12-07"
   },
+  "a-n-n": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Farchitekturmuseum.ub.tu-berlin.de%2Findex.php%3FBEX%3D17698399&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d0d6ac520c209cd8a44ecbe4abc107dee48bb697669286a7bdff53d8071018be.webp",
+    "bytes": 7136,
+    "at": "2026-12-13"
+  },
   "a-nadar": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Autoportrait_de_F%C3%A9lix_Nadar_-_edit.jpg/330px-Autoportrait_de_F%C3%A9lix_Nadar_-_edit.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1734ec276d1cd6292a0e201329c8805028b1067564be5119d5d70266128047f3.webp",
@@ -19667,6 +19909,12 @@
     "bytes": 10564,
     "at": "2026-12-09"
   },
+  "a-new-england-glass-company": {
+    "src": "https://images.metmuseum.org/CRDImages/ad/web-large/176276.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6a77737be9b39b3beb300ba76f44d85c0d44eb3c10d5696a24f0f789665afc80.webp",
+    "bytes": 2772,
+    "at": "2026-12-13"
+  },
   "a-ni-zan": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%9D%D0%B8_%D0%A6%D0%B7%D0%B0%D0%BD%D1%8F_%D0%BE%D0%BA_1340_%D0%90%D0%BD%D0%BE%D0%BD%D0%B8%D0%BC.%D0%93%D1%83%D0%B3%D1%83%D0%BD%2C_%D0%A2%D0%B0%D0%B9%D0%B1%D1%8D%D0%B9._%28cropped%29.jpg/330px-%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%9D%D0%B8_%D0%A6%D0%B7%D0%B0%D0%BD%D1%8F_%D0%BE%D0%BA_1340_%D0%90%D0%BD%D0%BE%D0%BD%D0%B8%D0%BC.%D0%93%D1%83%D0%B3%D1%83%D0%BD%2C_%D0%A2%D0%B0%D0%B9%D0%B1%D1%8D%D0%B9._%28cropped%29.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4133820c412f65329b35256ea9df584c66eec310af80049e0a9077e28279a74e.webp",
@@ -19708,6 +19956,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/933ac7ecc6b20898fc84c6bdc91b9f4ed2ff7829eca16228d341df99826be359.webp",
     "bytes": 18112,
     "at": "2026-12-01"
+  },
+  "a-niccolo-vicentino": {
+    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP882533.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/75799b4d9fa526c72a49067e22e206f899072f00dda89179f7229575acfdec89.webp",
+    "bytes": 15234,
+    "at": "2026-12-13"
   },
   "a-nicholas-chevalier": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Nicholas_Chevalier_oval_photograph%2C_c._1870.jpg/330px-Nicholas_Chevalier_oval_photograph%2C_c._1870.jpg",
@@ -19897,8 +20151,9 @@
   },
   "a-nicolas-neufchatel": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Nicolas_Neufch%C3%A2tel_002.jpg/330px-Nicolas_Neufch%C3%A2tel_002.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9b3c21a88e540d30c3ee38021e7530ef1ed6b5310b1d7fb03ca8c3ce41d080af.webp",
+    "bytes": 5712,
+    "at": "2026-12-13"
   },
   "a-nicolas-poussin": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Nicolas_Poussin_078.jpg/330px-Nicolas_Poussin_078.jpg",
@@ -19973,8 +20228,9 @@
   },
   "a-nikolaus-knupfer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Nicolaes_Knupfer_by_Pieter_de_Jode_II.png/330px-Nicolaes_Knupfer_by_Pieter_de_Jode_II.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/67d9a917017c9c967c0a85fb32a0a63eb9a79a082788fe66c4838a83e0e5006c.webp",
+    "bytes": 18008,
+    "at": "2026-12-13"
   },
   "a-nikolay-bogdanov-belsky": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2-%D0%91%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%28%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BA%D0%B0%29.png/330px-%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2-%D0%91%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%28%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BA%D0%B0%29.png",
@@ -20221,6 +20477,12 @@
     "bytes": 11726,
     "at": "2026-12-12"
   },
+  "a-oliver-ingraham-lay": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Self-portrait_of_Oliver_Ingraham_Lay_%281882%29.jpg/330px-Self-portrait_of_Oliver_Ingraham_Lay_%281882%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/154dee111cf34d41d3caf0f812a3dadfa09c4d1500fdba63e8950d16587ff9a0.webp",
+    "bytes": 10658,
+    "at": "2026-12-13"
+  },
   "a-onbekend": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fimages.memorix.nl%2Fpwv%2Fthumb%2Ffullsize%2Fe2301b3a-d381-3ca5-d85e-089446054274.jpg&type=IMAGE",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f5ca91a98eefcb32a943570beca45d62098c05c55407760bdf3716262ba7fac4.webp",
@@ -20295,13 +20557,15 @@
   },
   "a-oswald-achenbach": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Oswald_Achenbach%2C_von_Ludwig_des_Coudres_001.jpg/330px-Oswald_Achenbach%2C_von_Ludwig_des_Coudres_001.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5ff0c5244a7a7e905f44b2e9fc5c821050cd5fce52fb533489de35aa9d7fb453.webp",
+    "bytes": 11894,
+    "at": "2026-12-13"
   },
   "a-othon-friesz": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Othon_Friesz%2C_c.1930.jpg/330px-Othon_Friesz%2C_c.1930.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/51ff1d79c72b9dd27d39c8997370acc7a844c1c9f926e2fe49351ead4027855c.webp",
+    "bytes": 8764,
+    "at": "2026-12-13"
   },
   "a-ottavio-leoni": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Knight_of_Malta_%28self-portrait%3F%29%2C_a_bust-length_portrait_in_a_twelve-sided_frame_MET_DP833524.jpg/330px-Knight_of_Malta_%28self-portrait%3F%29%2C_a_bust-length_portrait_in_a_twelve-sided_frame_MET_DP833524.jpg",
@@ -20311,8 +20575,9 @@
   },
   "a-ottilie-roederstein": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Roederstein_1904_Selbstportrait_mit_weissem_Hut.jpg/330px-Roederstein_1904_Selbstportrait_mit_weissem_Hut.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6d6a34e5e25ec18070ba7fcadda8c90482bf0ffcc2103c30c6a36bad70f7b85d.webp",
+    "bytes": 8422,
+    "at": "2026-12-13"
   },
   "a-otto-baditz": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Baditz_%C3%96narck%C3%A9p_1920.jpg/330px-Baditz_%C3%96narck%C3%A9p_1920.jpg",
@@ -20661,8 +20926,9 @@
   },
   "a-paul-sandby": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Paul_Sandby_by_Francis_Cotes_N01943_9.jpg/330px-Paul_Sandby_by_Francis_Cotes_N01943_9.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/74679b7f42fd80e70911afe02fb7ca248ebcdd8e907736cc856d22311d34100d.webp",
+    "bytes": 6724,
+    "at": "2026-12-13"
   },
   "a-paul-seignac": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Paul_Seignac_-_The_Sick_Child_-_1955.853_-_Clark_Art_Institute.tiff/lossy-page1-1920px-Paul_Seignac_-_The_Sick_Child_-_1955.853_-_Clark_Art_Institute.tiff.jpg",
@@ -20791,10 +21057,10 @@
     "at": "2026-12-08"
   },
   "a-pedro-duque-cornejo": {
-    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800395.jpg",
-    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1c4c35a7b4d733b25f6caf07e45caf7d7f61871a97dd25ea52cf8a87b76de9b0.webp",
-    "bytes": 12448,
-    "at": "2026-12-10"
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Capilla_Mayor_de_la_Mezquita_de_C%C3%B3rdoba_%28Espa%C3%B1a%29.jpg/1280px-Capilla_Mayor_de_la_Mezquita_de_C%C3%B3rdoba_%28Espa%C3%B1a%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/632c45d4ef448b00a555904244f7eca08103d0b20aa2391e06ce7314d4c5dd4a.webp",
+    "bytes": 16594,
+    "at": "2026-12-13"
   },
   "a-pedro-orrente": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Pedro_orrente-autorretrato.jpg/330px-Pedro_orrente-autorretrato.jpg",
@@ -20852,8 +21118,9 @@
   },
   "a-per-krafft-the-elder": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Per_Krafft_d%C3%A4_sj%C3%A4lvportr%C3%A4tt22.jpg/330px-Per_Krafft_d%C3%A4_sj%C3%A4lvportr%C3%A4tt22.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/68b00ab2c756b88697cd257924a544e9716eb8b61c5fbcf8b20f02ad180f018b.webp",
+    "bytes": 16938,
+    "at": "2026-12-13"
   },
   "a-pere-serra": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/PereSerra-autoretrat-1610b.jpg/330px-PereSerra-autoretrat-1610b.jpg",
@@ -20885,10 +21152,17 @@
     "bytes": 17008,
     "at": "2026-12-01"
   },
+  "a-peter-aubry-ii": {
+    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP837032.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/2ba8c4e58995c15de00cb4daeefd7b0053ee6d6c5303441c6629cf9fe1842d6c.webp",
+    "bytes": 16202,
+    "at": "2026-12-13"
+  },
   "a-peter-binoit": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Peter_Binoit_-_Vase_mit_Blumen_%28Landesmuseum_Darmstadt%29.jpg/330px-Peter_Binoit_-_Vase_mit_Blumen_%28Landesmuseum_Darmstadt%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/10ba387ee15e22fe932560f22c8c3f2744fc4005c3508c928e39ab9cb2486db6.webp",
+    "bytes": 20752,
+    "at": "2026-12-13"
   },
   "a-peter-carl-faberge": {
     "src": "https://openaccess-cdn.clevelandart.org/1963.673/1963.673_web.jpg",
@@ -21278,6 +21552,12 @@
     "bytes": 5444,
     "at": "2026-12-05"
   },
+  "a-pierre-joseph-redoute": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Portrait_de_Pierre-Joseph_Redout.jpg/330px-Portrait_de_Pierre-Joseph_Redout.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b338b5efeae5fe5bb75972e024a19ad20f0fb9f7f94ac8f47cd512b0940e4943.webp",
+    "bytes": 14186,
+    "at": "2026-12-13"
+  },
   "a-pierre-louis-pierson": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Pierson%2CPierre_Louis_-_Eug%C3%A8ne_Chevandier_de_Valdrome.jpg/330px-Pierson%2CPierre_Louis_-_Eug%C3%A8ne_Chevandier_de_Valdrome.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/55d53328ee26f2e5d0755e4c46c933ab8b38a14590edbc1f55bc0b5097a7213e.webp",
@@ -21328,8 +21608,9 @@
   },
   "a-pierre-subleyras": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Self-portrait_by_Pierre_Subleyras.jpg/330px-Self-portrait_by_Pierre_Subleyras.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c7e29ee4e645c901f2f6db3038e4e5cb041595ef3eb0f6e8e18f6169a1f75433.webp",
+    "bytes": 14028,
+    "at": "2026-12-13"
   },
   "a-piet-mondrian": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Piet_Mondriaan.jpg/330px-Piet_Mondriaan.jpg",
@@ -21423,8 +21704,9 @@
   },
   "a-pieter-de-neyn": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Het_beleg_van_%27s-Hertogenbosch_door_Frederik_Hendrik%2C_1629_%28Pieter_de_Neyn%2C_1639%29.jpg/330px-Het_beleg_van_%27s-Hertogenbosch_door_Frederik_Hendrik%2C_1629_%28Pieter_de_Neyn%2C_1639%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/df1a0bb98987839b2e6b00cacd35b9a9343d6c186658cf26d3fdec665973b925.webp",
+    "bytes": 6102,
+    "at": "2026-12-13"
   },
   "a-pieter-dubordieu": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Pieter_Dubordieu_-_portrait_of_a_woman_RIJK01_M-SK-A-4221JPG.JPG/1280px-Pieter_Dubordieu_-_portrait_of_a_woman_RIJK01_M-SK-A-4221JPG.JPG",
@@ -21528,6 +21810,12 @@
     "bytes": 9806,
     "at": "2026-12-09"
   },
+  "a-pieter-van-der-heyden": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Pieter_van_der_Heyden%2C_after_Hans_Bol_%E2%80%93_Autumn.jpg/1280px-Pieter_van_der_Heyden%2C_after_Hans_Bol_%E2%80%93_Autumn.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e949fe2561cdaf26a144ad306f4b4e100d021e472d6bfa545c9c0a342a0edf39.webp",
+    "bytes": 19770,
+    "at": "2026-12-13"
+  },
   "a-pieter-van-der-werff": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Self-portrait%2C_by_of_Pieter_van_der_Werff_%281665-1722%29.jpg/330px-Self-portrait%2C_by_of_Pieter_van_der_Werff_%281665-1722%29.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9dd5d81d3281cf774f3294b8ff343ae1f06a8e21e4067aee147ba029a3be34c8.webp",
@@ -21589,8 +21877,9 @@
   },
   "a-pietro-liberi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Marco_Liberi_-_Portrait_of_Pietro_Liberi.jpg/330px-Marco_Liberi_-_Portrait_of_Pietro_Liberi.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c30f54798a8097ac7a3486c04fb669cf3d4416f8ef2d48042bf615f7bd08810d.webp",
+    "bytes": 4174,
+    "at": "2026-12-13"
   },
   "a-pietro-longhi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/PetrusLonghiALonghi.JPG/330px-PetrusLonghiALonghi.JPG",
@@ -21896,6 +22185,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/128207aa1f81206751843e42e4bb6a4276988305b735214a71d2d015d5cab6fb.webp",
     "bytes": 8494,
     "at": "2026-12-09"
+  },
+  "a-rachamim-shaul": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fmedia.jhn.ngo%2Fproxy%3Furl%3Dhttps%3A%2F%2Fmedia.jhn.ngo%2FNLI%2FIIIFv21%2FFL45888098%2Ffull%2Fmax%2F0%2Fdefault.jpg&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3c0243ed2330a913779dbcd98ebaa8398042f8006049ace855f6bd11c5e71456.webp",
+    "bytes": 9614,
+    "at": "2026-12-13"
   },
   "a-rachel-ruysch": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Portrait_of_Rachel_Ruysch_by_Godfried_Schalcken.jpg/330px-Portrait_of_Rachel_Ruysch_by_Godfried_Schalcken.jpg",
@@ -22686,11 +22981,23 @@
     "bytes": 4380,
     "at": "2026-12-03"
   },
+  "a-saint-jean-du-desert": {
+    "src": "https://images.metmuseum.org/CRDImages/es/web-large/DP229664.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ad3eecf26ac840432f1871277c6c1e8ac8e8f920f55a0b9107b71f6fcd85ce67.webp",
+    "bytes": 9168,
+    "at": "2026-12-13"
+  },
   "a-sakai-hoitsu": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Sakai_Houitsu.jpg/330px-Sakai_Houitsu.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a21e3069eb311d4591bac5f9b248edba084a0966300f19daaa813cedfa5a392a.webp",
     "bytes": 6480,
     "at": "2026-12-01"
+  },
+  "a-sakai-oho": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Fans_by_Sakai_Oho_%281808-1841%29%2C_view_1%2C_Edo_period%2C_19th_century%2C_color_on_gold-leafed_paper_-_Tokyo_National_Museum_-_DSC05954.JPG/330px-Fans_by_Sakai_Oho_%281808-1841%29%2C_view_1%2C_Edo_period%2C_19th_century%2C_color_on_gold-leafed_paper_-_Tokyo_National_Museum_-_DSC05954.JPG",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6010d5ebfd93715f2377e464db104aa1af6131bc0b55697e6d82c48966de8df6.webp",
+    "bytes": 12992,
+    "at": "2026-12-13"
   },
   "a-sakaki-hyakusen": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Sakaki_Hyakusen_2_chinese_ladies_by_a_stream.jpg/330px-Sakaki_Hyakusen_2_chinese_ladies_by_a_stream.jpg",
@@ -22868,8 +23175,9 @@
   },
   "a-sandor-bihari": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Bihari_S%C3%A1ndor_1947-2013.jpg/330px-Bihari_S%C3%A1ndor_1947-2013.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f6e677e6c8b888fe1ba104c2cf8c0c02b582fe2d0b5c20dc5282242989e55872.webp",
+    "bytes": 12256,
+    "at": "2026-12-13"
   },
   "a-sandor-liezen-mayer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Liezen-Mayer_Litho.jpg/330px-Liezen-Mayer_Litho.jpg",
@@ -22933,8 +23241,9 @@
   },
   "a-sawrey-gilpin": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/William_Daniell_-_Portrait_of_Sawrey_Gilpin_-_B1977.14.4183_-_Yale_Center_for_British_Art.jpg/330px-William_Daniell_-_Portrait_of_Sawrey_Gilpin_-_B1977.14.4183_-_Yale_Center_for_British_Art.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5e24fb28a205b78a12d1963b079db06d81c4d98e648da9f546c7362a43f44bfe.webp",
+    "bytes": 4788,
+    "at": "2026-12-13"
   },
   "a-scarsellino": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Scarsellino_-_Driving_of_the_merchants_from_the_temple_-_Google_Art_Project.jpg/1280px-Scarsellino_-_Driving_of_the_merchants_from_the_temple_-_Google_Art_Project.jpg",
@@ -23579,6 +23888,12 @@
     "bytes": 9544,
     "at": "2026-12-04"
   },
+  "a-spiegel-moritz-fot": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fglam.uni.wroc.pl%2Fiiif%2Fimage-api%2FOZG_651504_III_41464_0001%2Ffull%2Ffull%2F0%2Fdefault.jpg&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/53fb48d519271130387cf28480057e8ba504676863f8057eed2409c2626778bf.webp",
+    "bytes": 3032,
+    "at": "2026-12-13"
+  },
   "a-spinello-aretino": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/025_le_vite%2C_spinello_aretino.jpg/330px-025_le_vite%2C_spinello_aretino.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7d1eef8fee69aefb888dd1a608f34de89dd110b3d24966e275c73bda9937ff5d.webp",
@@ -23605,8 +23920,9 @@
   },
   "a-stanisaw-masowski": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Stanis%C5%82aw_Mas%C5%82owski_%281853-1926%29_photo_portrait_of_ca_1900_copy_of_book.jpg/330px-Stanis%C5%82aw_Mas%C5%82owski_%281853-1926%29_photo_portrait_of_ca_1900_copy_of_book.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7f854b927518ecad63e72bf66609caf253e8289547d53dbb3f47eaa64d45a4f6.webp",
+    "bytes": 11056,
+    "at": "2026-12-13"
   },
   "a-stanislas-lepine": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Stanislas_L%C3%A9pine.jpeg/330px-Stanislas_L%C3%A9pine.jpeg",
@@ -23812,8 +24128,9 @@
   },
   "a-sylvester-shchedrin": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Shchedrin_self.jpg/330px-Shchedrin_self.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/92b8d630c63a2690544b8c197dca746bdf33ffaba355b3c58678e9c033c15993.webp",
+    "bytes": 4650,
+    "at": "2026-12-13"
   },
   "a-szabo-tamas": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fresource.culturalia.ro%2Fpublic%2F2000%2F01%2F01%2F_CJ-MET-validat_9%2520MET%2520Apai%2520ianuarie%25202020_docpat_2_docpatv49_DOCPATv49%2FImagini%2FA85D52768F0B46988ED257526F5728C8.tif&type=IMAGE",
@@ -24038,13 +24355,15 @@
   },
   "a-theodoor-van-loon": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Theodorus_Vanlonius_-_Paul._duPont%2C_sculp._%3B_Ant._van_Dyck%2C_pinxit._LCCN2004665124_%28cropped%29.jpg/330px-Theodorus_Vanlonius_-_Paul._duPont%2C_sculp._%3B_Ant._van_Dyck%2C_pinxit._LCCN2004665124_%28cropped%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7e5d08599c66ce65f55a2283179bf1078af8a97f58c9c4cb6173cbff348e3bd3.webp",
+    "bytes": 16568,
+    "at": "2026-12-13"
   },
   "a-theodor-hildebrandt": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Theodor_Hildebrandt.jpg/330px-Theodor_Hildebrandt.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/de2f3ac1febdb3dc71d565872e06583111bbd36e5f95ac03405d8b291ae60cb1.webp",
+    "bytes": 14732,
+    "at": "2026-12-13"
   },
   "a-theodor-philipsen": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Theodor_Philipsen_by_Schmdt_%26_Malling.jpg/330px-Theodor_Philipsen_by_Schmdt_%26_Malling.jpg",
@@ -24096,8 +24415,9 @@
   },
   "a-theodore-frere": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Th%C3%A9odore_Fr%C3%A8re_%281814-1888%29%2C_French_painter%2C_object_no_KA_6895.196.tif/330px-Th%C3%A9odore_Fr%C3%A8re_%281814-1888%29%2C_French_painter%2C_object_no_KA_6895.196.tif.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b3ef7cd81985b33ee5fd181a2a666d2cfdae71628e5feb1f7bc87e404214740b.webp",
+    "bytes": 2920,
+    "at": "2026-12-13"
   },
   "a-theodore-gericault": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Horace_Vernet%2C_Jean-Louis-Andr%C3%A9-Th%C3%A9odore_Gericault%2C_probably_1822_or_1823%2C_1998.84%2C_MET.jpg/330px-Horace_Vernet%2C_Jean-Louis-Andr%C3%A9-Th%C3%A9odore_Gericault%2C_probably_1822_or_1823%2C_1998.84%2C_MET.jpg",
@@ -24320,6 +24640,12 @@
     "bytes": 6336,
     "at": "2026-12-01"
   },
+  "a-thomas-girtin": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Thomas_Girtin_%281775-1802%29_by_Henry_Edridge.jpg/330px-Thomas_Girtin_%281775-1802%29_by_Henry_Edridge.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e03b6961d7941147b4ee8492d91d7dd7a777fdc686531c1c9adfd42017bf1c3e.webp",
+    "bytes": 12150,
+    "at": "2026-12-13"
+  },
   "a-thomas-h-johnson": {
     "src": "https://api.nga.gov/iiif/9a27a431-ec6e-4c25-adc3-994f8056e264/full/!600,600/0/default.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/73986564d492d3cbe5fa73933864b2adcf7700d6da5b99b7b913747a59c10ab4.webp",
@@ -24376,14 +24702,21 @@
   },
   "a-thomas-le-clear": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Thomas_Le_Clear_%281818%E2%80%931882%29.png/330px-Thomas_Le_Clear_%281818%E2%80%931882%29.png",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/96449336e69ddb433e7febb294138bac393dcc405dd55d124bf8ff08b203052a.webp",
+    "bytes": 7236,
+    "at": "2026-12-13"
   },
   "a-thomas-moran": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Lake_Como_MET_DP252563.jpg/330px-Lake_Como_MET_DP252563.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/adc4ce1b002561f812ff4126ee2fb205912942295ba3614a7aa29b06f23c8eb7.webp",
     "bytes": 8342,
     "at": "2026-12-03"
+  },
+  "a-thomas-nast": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Thomas_H_Nast.jpg/330px-Thomas_H_Nast.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8f7bd7b0d3679cb815ecd0359d70cc5c45435c185c070e5da2f4e1709a9437e2.webp",
+    "bytes": 11640,
+    "at": "2026-12-13"
   },
   "a-thomas-nast-27-sep-1840-7-dec-1902": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-7800216B_1&max=500",
@@ -24477,8 +24810,9 @@
   },
   "a-thomas-wright": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Joseph_Wright_of_Derby_-_self-portrait_1765-1768_-_Google_Art_Project.jpg/330px-Joseph_Wright_of_Derby_-_self-portrait_1765-1768_-_Google_Art_Project.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1ea25950928fe3f28c65781fe206d6f8dfd6cd48c9808cbd14680858da43cb8f.webp",
+    "bytes": 6670,
+    "at": "2026-12-13"
   },
   "a-thorald-lsse": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Thorald_L%C3%A6ss%C3%B8e.jpg/330px-Thorald_L%C3%A6ss%C3%B8e.jpg",
@@ -24554,8 +24888,9 @@
   },
   "a-tivadar-zemplenyi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Zempl%C3%A9nyi_Tivadar1898-49.jpg/330px-Zempl%C3%A9nyi_Tivadar1898-49.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/15184ac02dafd1ed4409c6219f187550eab81e2b1a4276c85396c0fababde33a.webp",
+    "bytes": 9248,
+    "at": "2026-12-13"
   },
   "a-tiwanaku": {
     "src": "https://www.artic.edu/iiif/2/d13c0664-b021-2ade-c81d-1013eeb92260/full/400,/0/default.jpg",
@@ -24644,6 +24979,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/abfad01553ffd4eb398661c3fed1f0a9e1ce48f8d7a0da36ded6dca0969821b2.webp",
     "bytes": 17496,
     "at": "2026-12-03"
+  },
+  "a-torii-kiyonobu-i": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Torii_Kiyonobu_I_-_Courtesan_and_Two_Attendants_-_1965.921_-_Art_Institute_of_Chicago.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4caae2b4adf8a8c962a6b56086001e6a8c109e85143a6a5afa82051f9b8215c0.webp",
+    "bytes": 4562,
+    "at": "2026-12-13"
   },
   "a-tosa-mitsunari": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tosa_Mitsunari_01.jpg/330px-Tosa_Mitsunari_01.jpg",
@@ -24920,6 +25261,12 @@
     "bytes": 13476,
     "at": "2026-12-12"
   },
+  "a-utagawa-yoshitora": {
+    "src": "https://images.metmuseum.org/CRDImages/as/web-large/DP148173.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e481153f26b1a2bd962949115e75c2af7406e23a796eef984a2ed94a55d034f3.webp",
+    "bytes": 16316,
+    "at": "2026-12-13"
+  },
   "a-v-k-ahola": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fapi.collecte.fi%2Fv1%2Fimages%2F56597%2Fhighres%3Fcustomer%3Dknp&type=IMAGE",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8a1bdb73e2bc6e6029d5090d474049d69f4056516fb39ae74305f4dc1350d334.webp",
@@ -24928,8 +25275,9 @@
   },
   "a-vaino-blomstedt": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/V%C3%A4in%C3%B6_Blomstedt_%281871_-_1947%29.jpg/330px-V%C3%A4in%C3%B6_Blomstedt_%281871_-_1947%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f65492f1e8b70725ed8194e904ea9428882ae38ecb177378f726ac83e916c956.webp",
+    "bytes": 3446,
+    "at": "2026-12-13"
   },
   "a-vaino-kunnas": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kunnas-Self-portrait.jpg/330px-Kunnas-Self-portrait.jpg",
@@ -25118,8 +25466,9 @@
   },
   "a-victor-borisov-musatov": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B2-%D0%9C%D1%83%D1%81%D0%B0%D1%82%D0%BE%D0%B2_-_%D0%B0%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%281904-1905%29.jpg/330px-%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B2-%D0%9C%D1%83%D1%81%D0%B0%D1%82%D0%BE%D0%B2_-_%D0%B0%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%281904-1905%29.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bac1023f85b8d26ff46fd22b51b3b5e975605c8ca365f1abc8f0282a6b906a03.webp",
+    "bytes": 14654,
+    "at": "2026-12-13"
   },
   "a-victor-muller": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Victor_Mueller_Wilhelm_Leibl.jpg/330px-Victor_Mueller_Wilhelm_Leibl.jpg",
@@ -25129,8 +25478,9 @@
   },
   "a-victor-westerholm": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Victor_westerholm_self.jpg/330px-Victor_westerholm_self.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/76d6026dcd1e2e21f32787d6f0af1ef00a23d728b7a2c795083ae51543245458.webp",
+    "bytes": 6588,
+    "at": "2026-12-13"
   },
   "a-victoria-dubourg": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Henri_Fantin-Latour_-_Wife_of_the_Artist.jpg/330px-Henri_Fantin-Latour_-_Wife_of_the_Artist.jpg",
@@ -25182,13 +25532,15 @@
   },
   "a-vilhelm-rosenstand": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/P.S._Kr%C3%B8yer_-_Vilhelm_Rosenstand_-_Google_Art_Project.jpg/330px-P.S._Kr%C3%B8yer_-_Vilhelm_Rosenstand_-_Google_Art_Project.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/885b3c537905153a15001587b0322621061acb5cfadadf0e9c7679e47aa88934.webp",
+    "bytes": 12164,
+    "at": "2026-12-13"
   },
   "a-vilho-sjostrom": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Wilho_Sj%C3%B6str%C3%B6m_self-portrait.jpg/330px-Wilho_Sj%C3%B6str%C3%B6m_self-portrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/26a33694a326eccceff8288f61d6b3fa5d85dbd3434a19baa4f6d4a07c2328ab.webp",
+    "bytes": 16068,
+    "at": "2026-12-13"
   },
   "a-villers": {
     "src": "https://images.metmuseum.org/CRDImages/ep/web-large/DP327719.jpg",
@@ -25356,6 +25708,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e85c9c1a8d38f5f65811c24adf2dd435b9ba8a7c540c666a78c8d51e6f0e447b.webp",
     "bytes": 17636,
     "at": "2026-12-02"
+  },
+  "a-w-s-kimball-co": {
+    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DPB878905.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1d2f0b33eac31d327e07e3a489d3878065f991b9153cc9bb00d7913254ca6a11.webp",
+    "bytes": 18122,
+    "at": "2026-12-13"
   },
   "a-wadysaw-czachorski": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Wsp%C3%B3%C5%82pracownicy_%22K%C5%82os%C3%B3w%22_Arty%C5%9Bci_..._Czach%C3%B3rski_W%C5%82adys%C5%82aw_%2878663%29.jpg/330px-Wsp%C3%B3%C5%82pracownicy_%22K%C5%82os%C3%B3w%22_Arty%C5%9Bci_..._Czach%C3%B3rski_W%C5%82adys%C5%82aw_%2878663%29.jpg",
@@ -25674,8 +26032,9 @@
   },
   "a-wilhelm-busch": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Wilhelm_Busch_1878.jpg/330px-Wilhelm_Busch_1878.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9298f9bd0cd0c519a032ac406722695c14acc72e88d8d72b68d723cd2e9a2919.webp",
+    "bytes": 12500,
+    "at": "2026-12-13"
   },
   "a-wilhelm-hammerschmidt": {
     "src": "https://images.metmuseum.org/CRDImages/ph/web-large/DP116909.jpg",
@@ -25751,8 +26110,9 @@
   },
   "a-wilhelm-von-wright": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Wilhelm_von_Wright_-_Portrait.jpg/330px-Wilhelm_von_Wright_-_Portrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/242be55a65b415e9151df328edee6aace5749114aca66d74eb82214c4c9371e7.webp",
+    "bytes": 8460,
+    "at": "2026-12-13"
   },
   "a-will-hicock-low": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Self-Portrait_at_Montigny_SAAM-1942.10.5_2.jpg/330px-Self-Portrait_at_Montigny_SAAM-1942.10.5_2.jpg",
@@ -25789,6 +26149,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e6b27b37fdaf6a0c8ba5591e8940fbd3154a605ba24f5de5fdf4d15c559ec18b.webp",
     "bytes": 10144,
     "at": "2026-12-11"
+  },
+  "a-willem-de-heusch": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Willem_de_Heusch_-_Mountainous_Landscape_in_Italy_-_55_-_Mauritshuis.jpg/500px-Willem_de_Heusch_-_Mountainous_Landscape_in_Italy_-_55_-_Mauritshuis.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/138ea7fa63e37384ba32f6b4dcef44fbe9733949ac2edc1cdf7cd383e0894e32.webp",
+    "bytes": 15462,
+    "at": "2026-12-13"
   },
   "a-willem-de-poorter": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Willem_de_Poorter_001.jpg/330px-Willem_de_Poorter_001.jpg",
@@ -26466,8 +26832,9 @@
   },
   "a-witold-wojtkiewicz": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Witold_Wojtkiewicz_Polish_Painter_photographic_self-portrait.jpg/330px-Witold_Wojtkiewicz_Polish_Painter_photographic_self-portrait.jpg",
-    "fail": "2026-12-05",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c1a893771d6c285866fe0ffa6935a8434360844a3b858bbaa1be99ded5344e98.webp",
+    "bytes": 12546,
+    "at": "2026-12-13"
   },
   "a-wojciech-weiss": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Wojciech_Weiss.jpg/330px-Wojciech_Weiss.jpg",
