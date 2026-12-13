@@ -36,6 +36,49 @@
     "miss": "2026-12-06",
     "wiki_fetched": "2026-12-06"
   },
+  "a-03dbfbcdb6": {
+    "qid": "Q4312720",
+    "facts": {
+      "birth": "1811",
+      "death": "1888",
+      "nationality": [
+        "조선",
+        "한국"
+      ],
+      "genres": [
+        "회화"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "남계우",
+    "en_title": "Nam Kyeu",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "ko",
+      "title": "남계우",
+      "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B3%84%EC%9A%B0",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "남계우(南啓宇, 1811년 ~ 1888년)는 조선 후기의 화가. 숙종대의 문신 남구만의 5대 손으로, 정3품의 벼슬을 지냈다."
+        },
+        {
+          "h": "정보",
+          "t": "이칭 : 일소(逸少), 일호(一濠)\n분야 : 회화\n유형 : 인물\n시대 : 조선\n성격 : 화가\n성별 : 남\n출생일 : 1811년 (순조 11)\n사망일 : 1890년 (고종 27)\n본관 : 의령 (宜寧)\n저작 : 군접도, 화접도대련, 화접묘도, 석화접도대련"
+        },
+        {
+          "h": "저술 및 작품",
+          "t": "「화접도대련(花蝶圖對聯)」·「화접묘도(花蝶猫圖)」·「석화접도대련(石花蝶圖對聯)」·「추초군접도(秋草群蝶圖)」·「격선도(擊扇圖)」·「군접도(群蝶圖)」 등 많은 그림과 시문집인 『파담팔영(琶潭八詠)』·『전원팔영(田園八詠)』 그리고 비평문인 『고시비평(古詩批評)』 등이 전해오고 있다."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-03ded23c97": {
     "wiki_fetched": "2026-12-11",
     "miss": "2026-12-11"
@@ -50,6 +93,10 @@
   "a-04a2749349": {
     "miss": "2026-12-08",
     "wiki_fetched": "2026-12-08"
+  },
+  "a-05ecda23a0": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-064dcbebee": {
     "wiki_fetched": "2026-12-01"
@@ -237,6 +284,10 @@
   "a-099c75a75b": {
     "miss": "2026-12-06",
     "wiki_fetched": "2026-12-06"
+  },
+  "a-09bdbb1a6e": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-0a0f1051aa": {
     "wiki_fetched": "2026-12-10",
@@ -542,6 +593,10 @@
     },
     "wiki_fetched": "2026-12-12"
   },
+  "a-12a3d7593d": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-1349-person": {
     "wiki_fetched": "2026-12-04",
     "miss": "2026-12-06"
@@ -647,6 +702,10 @@
     "miss": "2026-12-11",
     "wiki_fetched": "2026-12-11"
   },
+  "a-1e44fa2037": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-1e617f0f2d": {
     "miss": "2026-12-10",
     "wiki_fetched": "2026-12-10"
@@ -673,6 +732,41 @@
   "a-21f4b0bb63": {
     "wiki_fetched": "2026-12-10",
     "miss": "2026-12-11"
+  },
+  "a-2292582fcc": {
+    "qid": "Q12618770",
+    "facts": {
+      "birth": "1848",
+      "death": "1941",
+      "nationality": [
+        "조선"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/%EC%B1%84%EC%9A%A9%EC%8B%A0.jpg/1280px-%EC%B1%84%EC%9A%A9%EC%8B%A0.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%B1%84%EC%9A%A9%EC%8B%A0.jpg",
+    "sig": "",
+    "ko_title": "채용신",
+    "en_title": "",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "ko",
+      "title": "채용신",
+      "url": "https://ko.wikipedia.org/wiki/%EC%B1%84%EC%9A%A9%EC%8B%A0",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "채용신(蔡龍臣, 1850년 2월 4일~1941년)은 조선 후기의 초상화가로, 호는 석지(石芝) 또는 석강(石江)이며, 본관은 평강(平康)이다. 벼슬은 종2품(從二品)에 이르렀으며 그림은 산수, 인물, 영모 모두 잘 그렸다. 특히 초상화에 뛰어나서 고종황제 어진을 그린 것을 비롯하여 조선시대 역양화 기법의 영향을 보이는데 이것은 일본을 거쳐서 파급된 외래양식의 수용으로 보인다. 1893년 부산진 수군첨절제사, 1896년 돌산진 수군첨절제사를 지냈다. 1900년에 태조, 숙종, 영조, 정조, 순조, 헌종의 어진을 그렸고, 1901년에는 고종의 어진까지 그렸다. 이때 고종에게 석강이라는 호를 받았고, 경상북도 칠곡군 군수로 부임했으며, 많은 생필품까지 선물받으며 혜택을 누렸다. 1905년에 충청남도 정산군 군수로 부임했다가 1906년 사직하고 전라도로 낙향한 후 1941년까지 35년간 수많은 작품을 그렸다. 또 조선 시대 초상화에서는 거의 볼 수 없는 인물의 오른쪽 얼굴도 그렸는데, 황현 초상과 운낭자상이 그렇다. 또 그의 그림에는 우국지사(憂國之士)의 초상화가 많다.\n그의 초기 초상화는 극세필을 사용하여 얼굴의 육리문 묘사에 주력하고, 많은 선을 사용하여 요철, 원근, 명암을 묘사하는 것이 특징이다. 그가 1911년에 그린 조선 후기 학자 전우의 초상은 세필을 사용하여 얼굴의 요철을 표현하고 필선으로 얼굴의 음영과 원근을 표현한다. 1910년대 중반부터는 서양화처럼 면적으로 얼굴을 묘사한다."
+        },
+        {
+          "h": "작품",
+          "t": "그의 초상화 작품으로는 《최치원 초상》(崔致遠肖像), 《최익현 초상》(崔益鉉 肖像), 《전우 초상》(田愚肖像), 《운낭자 초상》(雲娘子肖像) 등 다수가 있다.\n이덕응 초상화 - 전라북도 유형문화재 제224호\n신기영 초상화 - 전라북도 유형문화재 제225호\n조병순 초상화 - 전라북도 유형문화재 제226호\n화순 춘산영당 최익현 초상 - 전라남도 유형문화재 제313호\n간재 전우 초상화 - 경상남도 유형문화재 제540호\n정제용 초상 - 경상남도 유형문화재 제532호\n== 각주 =="
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-2358bd76c8": {
     "miss": "2026-12-12",
@@ -711,6 +805,52 @@
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-08"
   },
+  "a-27c443d989": {
+    "qid": "Q3228847",
+    "facts": {
+      "birth": "1884",
+      "death": "1933",
+      "nationality": [
+        "한국"
+      ],
+      "occupations": [
+        "화가",
+        "삽화가",
+        "서예가",
+        "풍자화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "이도영 (화가)",
+    "en_title": "",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "ko",
+      "title": "이도영 (화가)",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%8F%84%EC%98%81_(%ED%99%94%EA%B0%80)",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "이도영(李道榮, 1884년(고종 21) ~ 1934년)은 일제강점기의 화가로, 자는 중일(仲一), 호는 관재(貫齋), 면소(芇巢), 벽허자(碧虛子), 본관은 연안(延安)이다. 이름은 도영(鞱頴)으로 쓰기도 하였는데 한국 최초로 1컷짜리 시사만화를 그렸다."
+        },
+        {
+          "h": "생애",
+          "t": "이도영은 15세 때부터 전환국에서 동전 제조에 관한 금속 성분을 연구하다가 그곳에서 설계 도안을 가르치던 조석진을 만나서 석판 기술과 도안술을 배우면서 그림에 관한 관심을 품기 시작했다.\n1903년 안중식의 개인 화숙인 경묵당(耕墨堂)에 문하생으로 들어가면서 회화를 공부했으며, 1905년 11월부터 대한국민교육회에서 준비 중인 교과서 편찬 업무에 관여했고, 1906년 10월 4책 8권으로 발행된 『초등소학』의 목판화 도상 제작에 참여했을 것으로 추측된다. 또한 휘문의숙에서 같은 해 11월에 발행한 『고등소학독본』의 목판화 도상 제작에도 참여했을 가능성이 높다.\n1906년에는 이용익이 설립한 사립보성중학교의 도화 교사를 맡았다. 1907년 안중식, 조석진, 김규진, 양기훈, 김유탁 등과 함께 전문 미술 교육 기관인 교육서화관 발기회에 참가했고, 같은 해 공예학교인 관립공업전습소가 만들어지자 기수(技手)가 되었다. 1908년 3월에는 학부에서 발행한 『도화임본(圖畵臨本)』 4권을 저술했다.\n1907년 오세창 등 천도교 대표들이 만든 대한협회에서 교육부원으로 일했고, 거기서 교육부장을 맡았던 이해조를 만나 인연을 맺었다. 두 사람의 만남은 후에 이해조가 『옥중화』, 『홍도화』 등 딱지본 소설을 책으로 낼 때 이도영이 표지화와 본문 삽화를 맡는 등 공동 작업으로 이어진다.\n1909년 6월 2일 오세창이 설립한 일간지 《대한민보》의 창간호부터 1910년 8월 31일 폐간 때까지 목판화로 제작한 시사만평을 연재했다.\n1911년에 조선서화미술회 회원, 1918년에 서화협회의 발기인이 되었다. 1920년에는 일본 미술계를 6개월 동안 시찰했으며, 1921년에 열린 서화협회전에 출품했다. 이후 1923년에 조선미술전람회 심사위원을 맡았다.\n이도영은 근대 초기에 활약한 안중식과 조석진의 예술을 하나로 집약시킨 화가로 평가받고 있다. 이도영의 회화는 장승업의 영향을 받아 산수화, 인물화, 화조화, 기명화, 절지화 등에 조선 전통 회화의 기풍을 이어받고 있으며, 서예는 행예의 정제연미함을 보여주고 있다."
+        },
+        {
+          "h": "최초의 시사만화가",
+          "t": "1909년 《대한민보》에 실린 이도영의 만화는 한국 시사만화의 시초로 알려져 있다. 이도영은 1909년 대한협회가 창간한 일간신문 ‘대한민보’에 1909년 6월 2일 창간호부터 1910년 8월 31일 폐간될 때까지 1년 2개월 남짓 대한제국 최초로 시사 삽화를 그렸다.\n이도영은 18세 때 조선왕조 최후의 화가였던 조석진과 안중식의 문하생이 돼 인물ㆍ동물ㆍ기명절지(器皿折枝) 등 전통적 기법에 다양한 소재를 접목시켜 자유로운 화법을 구사했다. 수묵화를 바탕으로 한학적 소양을 갖춘 깊이와 예리하게 번뜩이는 풍자로, 국운이 쇠해 갔던 당대에 대한 통렬한 비평을 했다.\n1918년에는 고희동, 조석진, 안중식 등 13인 발기인의 한 사람으로 참가해 서화협회를 창립하고, 1920년대 이후에는 고희동과 더불어 서화협회를 실질적으로 이끌었던 교육과 민족계몽에 앞장섰던 민족 운동가이자 화가이기도 하다."
+        },
+        {
+          "h": "표지 화가 및 본문 삽화",
+          "t": "이도영은 근대기 교과서 삽화와 잡지 표지 등을 활발하게 제작했을 뿐만 아니라 『홍도화』를 비롯하여 『옥중가인』, 『옥중화』 등 1910년대 딱지본 소설책의 표지들을 다수 그렸다. 이도영의 낙관과 전서체 표지, 화조화가 어울려 아취를 풍기는 『옥중가인』은 근대 초기의 고급스러운 문화상품이었다. 이도영의 활동은 한국 출판사에서 근대 표지 디자인 형성에 큰 영향을 끼쳤다고 할 수 있다.\n『옥중가인』, 『옥중화』 등에 실린 목판화 삽화에서 이도영은 인물 배치와 자세, 배경 풍경 등에서 가늘고 섬세한 필치로 조영석, 김득신, 신윤복, 김홍도 등 조선 후기 풍속화의 사실주의적 미의식을 담은 전통적 화풍을 계승해 보여 준다."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-285-person": {
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-06"
@@ -718,6 +858,10 @@
   "a-289-person": {
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-04"
+  },
+  "a-2897b73e48": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-291-person": {
     "wiki_fetched": "2026-12-08",
@@ -938,6 +1082,10 @@
   "a-36062afc05": {
     "wiki_fetched": "2026-12-01"
   },
+  "a-3615b2e9c6": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-36aa319284": {
     "wiki_fetched": "2026-12-10",
     "miss": "2026-12-11"
@@ -1013,6 +1161,10 @@
   "a-3bc0a73d6f": {
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-11"
+  },
+  "a-3c788b8a1c": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-3d1790094a": {
     "miss": "2026-12-12",
@@ -1183,6 +1335,10 @@
     "wiki_fetched": "2026-12-11",
     "miss": "2026-12-11"
   },
+  "a-4df2619f4c": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-4e1ad78f4e": {
     "wiki_fetched": "2026-12-01"
   },
@@ -1241,6 +1397,10 @@
     "ko_title": "옥타브 타사르",
     "en_title": "Octave Tassaert",
     "fetched": "2026-12-03"
+  },
+  "a-4e4a2f7951": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-4f7b824cd6": {
     "wiki_fetched": "2026-12-01"
@@ -1583,6 +1743,10 @@
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-11"
   },
+  "a-63a924d11e": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-6467012b17": {
     "miss": "2026-12-11",
     "wiki_fetched": "2026-12-11"
@@ -1616,6 +1780,14 @@
   "a-6bd54698f0": {
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
+  },
+  "a-6d37b040ab": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
+  "a-6e40741d49": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-6f50602066": {
     "qid": "Q10310975",
@@ -1806,6 +1978,10 @@
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-04"
   },
+  "a-773e2984a4": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-77c955a312": {
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-06"
@@ -1813,6 +1989,10 @@
   "a-78-southeastern-u-s-a": {
     "miss": "2026-12-03",
     "wiki_fetched": "2026-12-03"
+  },
+  "a-7886fa1f22": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-7888ad58dd": {
     "wiki_fetched": "2026-12-10",
@@ -2112,6 +2292,10 @@
     "en_title": "",
     "fetched": "2026-12-11"
   },
+  "a-850d1004a1": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-865bb1ed42": {
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
@@ -2210,15 +2394,58 @@
     },
     "wiki_fetched": "2026-12-01"
   },
+  "a-8cb4ea2791": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-8d142c8efd": {
     "wiki_fetched": "2026-12-01"
+  },
+  "a-8d27c7c661": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-8eb5d38fca": {
     "wiki_fetched": "2026-12-01"
   },
+  "a-8f7af7fe82": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-913-person": {
     "miss": "2026-12-11",
     "wiki_fetched": "2026-12-11"
+  },
+  "a-91b9bebaae": {
+    "qid": "Q16181911",
+    "facts": {
+      "birth": "1853",
+      "death": "1920",
+      "nationality": [
+        "한국"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "조석진",
+    "en_title": "",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "ko",
+      "title": "조석진",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%9D%EC%A7%84",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "조석진(趙錫晋, 1853년 ~ 1920년)은 조선 말기와 일제강점기의 화가로, 호는 소림(小琳), 본관은 함안(咸安), 초명은 태원(台源), 자는 응삼(應三) 황해도 옹진 출신이다.\n오원 장승업의 제자인 그는 조부 조정규로부터 그림을 배워 명성을 떨쳤으며, 산수·인물·화조·기명·절지·어해에 이르기까지 모두 능하였다. 고종의 초상화를 그린 공으로 영춘 군수가 되고, 품계가 정3품에 올랐다. 만년에는 후진 육성에 힘썼고, 서화 미술원·서화 협회의 창립 발기인이 되었다. 작품으로 《해림유거도》, 《매조도》, 《군리도》, 《운산서식도(雲山棲息圖)》, 《산수도》, 《어해도(魚蟹圖)》·《이어도(鯉魚圖)》(1918년) 등이 있다.\n== 참고 문헌 =="
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-921e2a0991": {
     "wiki_fetched": "2026-12-01"
@@ -2502,6 +2729,32 @@
     "wiki_fetched": "2026-12-08",
     "miss": "2026-12-11"
   },
+  "a-99941dabb1": {
+    "wiki": {
+      "lang": "ko",
+      "title": "김준근",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%A4%80%EA%B7%BC",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "김준근(金俊根, 생몰년 미상)은 조선 말기에 활동한 평민 출신 풍속화가이다. 《기산풍속도》, 《텬로력뎡》 등의 작품을 남겼다. 선교사 제임스 게일과 그의 아내 해리엇이 공동 번역하여 발행한 《텬로력뎡》에 목판화 도상 42점이 실려 있다. 이는 개화기에 제작된 풍속판화여서 그 의미가 크다."
+        },
+        {
+          "h": "소장 작품의 수",
+          "t": "김준근의 생애와 행적에 관한 기록은 거의 남아 있지 않다. 다만 19세기 말에 개항장으로 개방된 부산, 원산, 인천 등에서 자신이 그린 풍속화를 서양인들에게 판매했다는 기록이 전한다. 전 세계적으로 소장 작품의 수는 다음과 같다.\n== 각주 =="
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13",
+    "qid": "Q85975156",
+    "facts": {},
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "김준근",
+    "en_title": "",
+    "fetched": "2026-12-13"
+  },
   "a-99eeb6bde3": {
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-11"
@@ -2626,9 +2879,49 @@
   "a-a4ab662e45": {
     "wiki_fetched": "2026-12-01"
   },
+  "a-a5ee30f713": {
+    "qid": "Q15732855",
+    "facts": {
+      "birth": "1808",
+      "death": "1900",
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/%EC%9D%B4%ED%95%9C%EC%B2%A0_%EC%B4%88%EC%83%81.jpg/1280px-%EC%9D%B4%ED%95%9C%EC%B2%A0_%EC%B4%88%EC%83%81.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%9D%B4%ED%95%9C%EC%B2%A0%20%EC%B4%88%EC%83%81.jpg",
+    "sig": "",
+    "ko_title": "이한철 (화가)",
+    "en_title": "Yi Hanch'ŏl",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "ko",
+      "title": "이한철 (화가)",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%95%9C%EC%B2%A0_(%ED%99%94%EA%B0%80)",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "이한철(李漢喆, 1808년 ~ ?)은 조선 말기의 화가이다. 자는 자상(子常), 호는 희원(希園, 喜園) 또는 송석(松石). 본관은 안산(安山)이며, 화원(畫員)으로 군수를 지냈던 의양(義養)의 아들이다."
+        },
+        {
+          "h": "생애",
+          "t": "1846년 헌종 어진도사(憲宗御眞圖寫)의 주관화사(主管畫師)로 활약한 데 이어, 철종과 고종의 어진을 그리는 데도 참여했다. 이러한 초상(肖像) 실력 때문에 당시에 조중묵과 더불어 초상화의 쌍벽으로 지칭되었다.\n그는 전기(田琦)·김수철(金秀哲)·허유(許維)·유숙(劉淑)·조중묵·유재소(劉在韶) 등과 함께 김정희(金正喜)의 그림 지도를 받기도 하였다. 김정희는 이한철의 그림이 “비록 출진(出塵)의 상(想)이 모자라나 선명하여 풍치가 있다고 하였으며 또 묵법(墨法)이 몸에 익어 있다”고 하였다."
+        },
+        {
+          "h": "작품",
+          "t": "현존하는 작품들은 산수·인물·화조(花鳥)·절지(折枝) 등 다방면에 걸쳐 있는데, 대체로 전형적인 남종화법(南宗畫法)과 김홍도(金弘道)의 화풍을 따르고 있다. 바위·인물·나무의 묘사에서 특히 김홍도의 영향을 많이 받았으며, 부드럽고 투명한 필치의 사용, 묵법의 강약, 농담(濃淡)의 사용 등에서 탁월한 재능을 보였다.\n대표작으로는 보물 제547호로 지정된 《김정희 초상》(1857, 국립중앙박물관 소장), 《방화수류도》(訪華隨柳圖),·《의암관수도》(倚巖觀水圖)(국립중앙박물관 소장), 《추림독서도》(秋林讀書圖)(간송미술관 소장) 등이 있다."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-a648220606": {
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
+  },
+  "a-a6dfcaa016": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-a73488cf42": {
     "wiki_fetched": "2026-12-01"
@@ -3206,6 +3499,10 @@
     "en_title": "Abraham Ragueneau",
     "fetched": "2026-12-05"
   },
+  "a-abraham-roentgen": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-abraham-solomon": {
     "wiki_fetched": "2026-12-03",
     "qid": "Q4669189",
@@ -3506,6 +3803,10 @@
   "a-abu-l-qasim-firdausi": {
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-04"
+  },
+  "a-ac30a0d66c": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-achille-etna-michallon": {
     "wiki_fetched": "2026-12-03",
@@ -10197,6 +10498,10 @@
     "en_title": "Anders Christian Lunde",
     "fetched": "2026-12-10"
   },
+  "a-anders-leonard-zorn-18-feb-1860-1920": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-anders-zorn": {
     "qid": "Q206820",
     "facts": {
@@ -15223,6 +15528,41 @@
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-11"
   },
+  "a-arnold-wiltz": {
+    "qid": "Q21704661",
+    "facts": {
+      "birth": "1889-06-18",
+      "death": "1937-03-13",
+      "birthplace": "베를린",
+      "deathplace": "킹스턴",
+      "birth_coord": "Point(13.383333333 52.516666666)",
+      "death_coord": "Point(-74.0 41.925)",
+      "nationality": [
+        "미국"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Arnold Wiltz",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Arnold Wiltz",
+      "url": "https://en.wikipedia.org/wiki/Arnold_Wiltz",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Arnold Wiltz (June 18, 1889 – March 13, 1937) was an American painter. His work was part of the painting event in the art competition at the 1932 Summer Olympics."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-arshile-gorky": {
     "wiki_fetched": "2026-12-03",
     "qid": "Q165648",
@@ -17119,6 +17459,10 @@
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
   },
+  "a-b3bb87e3ed": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-b417213ac9": {
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
@@ -17130,6 +17474,21 @@
   "a-b58da8ea86": {
     "miss": "2026-12-11",
     "wiki_fetched": "2026-12-11"
+  },
+  "a-b63c3c1093": {
+    "qid": "Q106778909",
+    "facts": {
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "",
+    "fetched": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-b697bd62e7": {
     "wiki_fetched": "2026-12-01"
@@ -17318,6 +17677,54 @@
   "a-baltatu-adam": {
     "wiki_fetched": "2026-12-11",
     "miss": "2026-12-11"
+  },
+  "a-balthasar-anton-dunker": {
+    "qid": "Q325117",
+    "facts": {
+      "birth": "1746-01-15",
+      "death": "1807-04-02",
+      "birthplace": "Saal",
+      "deathplace": "베른",
+      "birth_coord": "Point(12.5 54.316666666)",
+      "death_coord": "Point(7.44743 46.94798)",
+      "nationality": [
+        "독일",
+        "스위스"
+      ],
+      "genres": [
+        "풍경화"
+      ],
+      "occupations": [
+        "작가",
+        "조각사",
+        "예술가",
+        "화가",
+        "삽화가",
+        "데생화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Freudenberger%2C_Dunker.jpg/1280px-Freudenberger%2C_Dunker.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Freudenberger%2C%20Dunker.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Balthasar Anton Dunker",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Balthasar Anton Dunker",
+      "url": "https://en.wikipedia.org/wiki/Balthasar_Anton_Dunker",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Balthasar Anton Dunker (15 January 1746, Saal – 2 April 1807, Bern) was a German landscape painter and etcher."
+        },
+        {
+          "h": "Biography",
+          "t": "He was the eldest son of pastor Albert Andreas Duncker (1706–1781) and his second wife, Sophie Dorothea von Olthof (d.1761). His early artistic career was promoted by his uncle, Adolf Friedrich von Olthof, a Swedish Pomeranian Councilor from Stralsund, who arranged for him to study with the landscape painter Jakob Philipp Hackert. In 1765, Hackert took him to Paris and, after the Olthofs lost their fortune in 1768, took over his upbringing.\nIn addition to receiving lessons from Joseph Marie Vien and Noël Hallé, he was influenced by the work of the copper engraver, Johann Georg Wille. He also studied the basics of etching with Jacques Aliamet. His first commissions came from the art dealer, Jacques-Gabriel Huquier, and enabled him to support himself. His etchings for the personal gallery of Duke Étienne-François de Choiseul are considered to be his first major work.\nIn 1772, he went to Basel, to study with Christian von Mechel. Three years later, he married Johanna Franziska Fahrni, from Eriz."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-balthasar-beschey": {
     "wiki_fetched": "2026-12-04",
@@ -19464,6 +19871,10 @@
     "en_title": "Bernard Blommers",
     "fetched": "2026-12-10"
   },
+  "a-bernard-ii-van-risenburgh": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-bernard-palissy": {
     "wiki_fetched": "2026-12-04",
     "qid": "Q524252",
@@ -20273,6 +20684,47 @@
     "en_title": "Bertha Jaques",
     "fetched": "2026-12-03"
   },
+  "a-bertha-e-perrie": {
+    "qid": "Q21481346",
+    "facts": {
+      "birth": "1868",
+      "death": "1921",
+      "birthplace": "워싱턴 D.C.",
+      "deathplace": "Gloucester",
+      "birth_coord": "Point(-77.036666666 38.895)",
+      "death_coord": "Point(-70.666666666 42.616666666)",
+      "nationality": [
+        "미국"
+      ],
+      "occupations": [
+        "화가",
+        "예술가",
+        "에칭화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Bertha E. Perrie",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Bertha E. Perrie",
+      "url": "https://en.wikipedia.org/wiki/Bertha_E._Perrie",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Bertha Eversfield Perrie (June 20, 1868 – September 16, 1921) was an American painter. She has been described as \"about the only famous Washington artist who was actually born in D.C.\""
+        },
+        {
+          "h": "Biography",
+          "t": "Born in Washington, D.C., Perrie was interested in art from an early age, winning a scholarship to the Art Students League of New York. After completing her time there she returned to Washington, where she would become a major figure in local artistic circles. Late in the 1880s she took a position as a teacher at the Art Students League of Washington, where she was also a student, and to whose governing board she would be elected. She taught watercolor at the Corcoran School of Art for over 20 years, and was also on the faculty at the Gunston Hall School. As a painter she was best known for her work in watercolor, though she also produced oil paintings and etchings; she favored landscapes and seascapes, but she painted in other genres as well. Perrie was among the founders of the Arts Club of Washington, and was also a charter member of both the Society of Washington Artists and the Washington Water Color Club, in whose shows she appeared from 1891 until 1921. She also served on the board, and as an officer, in each organization."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-bertha-wegmann": {
     "wiki_fetched": "2026-12-04",
     "qid": "Q827752",
@@ -20810,6 +21262,59 @@
   "a-bolshoi-theatre-ballet": {
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-11"
+  },
+  "a-bolton-brown": {
+    "qid": "Q4940144",
+    "facts": {
+      "birth": "1864-11-27",
+      "death": "1936-09-15",
+      "birthplace": "Dresden",
+      "deathplace": "우드스톡",
+      "birth_coord": "Point(-73.410555555 43.6725)",
+      "death_coord": "Point(-74.1175 42.042778)",
+      "nationality": [
+        "미국"
+      ],
+      "occupations": [
+        "화가",
+        "석판화가",
+        "산악인"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Bolton_Coit_Brown_%281864%E2%80%931936%29.png/1280px-Bolton_Coit_Brown_%281864%E2%80%931936%29.png",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Bolton%20Coit%20Brown%20%281864%E2%80%931936%29.png",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Bolton Brown",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Bolton Brown",
+      "url": "https://en.wikipedia.org/wiki/Bolton_Brown",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Bolton Coit Brown (November 27, 1864 – September 15, 1936) was an American painter, lithographer, and mountaineer.  He was one of the original founders of the Byrdcliffe Colony in Woodstock, New York, part of what is now referred to as the Woodstock Art Colony."
+        },
+        {
+          "h": "Before Woodstock: Stanford and the Sierras",
+          "t": "Brown was born and raised in Dresden, in upstate New York. His sister was the scientific illustrator Anna B. Nash.  After receiving his master's degree in painting from Syracuse University, he moved to California in 1891 to create the Art Department at Stanford University.  Brown headed the department for almost ten years, but was dismissed in a dispute over his use of nude models in the classroom.  Although his own art was heavily influenced by the Tonalist aesthetic, his methods of teaching, which contrasted sharply with the traditional approach at the nearby School of Design in San Francisco, stressed the Impressionist credo of rapid execution of \"natural subjects\" in the wilderness.  Students often visited his studio-home for discussions on various environmental and political causes.  In 1898 Brown designed the studio rooms in Stanford's new Art Building, which included such \"radical\" innovations as \"one continuous belt of glass\" eight feet high and muted terra cotta and gray tones on the walls.  The walls were covered with reproductions and original works \"by the avant-garde artists of Paris.\"  One of his more successful students, the painter Jennie V."
+        },
+        {
+          "h": "Byrdcliffe",
+          "t": "Brown's skills as an artist and outdoorsman brought him to the attention of Ralph Radcliffe Whitehead (1854–1929), an aristocratic utopian who developed the concept, and supplied the capital, for the Byrdcliffe Colony.  Byrdcliffe was an artists' colony based on ideals and models provided by John Ruskin (1819–1900) and the English Arts and Crafts movement. Whitehead dispatched Brown on an expedition through the Catskills, scouting locations for three weeks. Brown convinced Whitehead that Woodstock, NY, in the heart of the Catskill Mountains, was where Byrdcliffe should be, although Whitehead had planned on a location further south.  Along with fellow artistic spirit Hervey White, also hired by Whitehead, Brown developed and managed the grounds of Byrdcliffe from 1902 to 1903, constructing footpaths, plumbing systems and bungalows. But Brown and White were both, ultimately, unable to sustain working relationships with Whitehead.  White left of his own accord; Brown, meanwhile, was fired. Although the initial disputes were over budgets and deadlines, Brown later cited his distrust of the \"medieval\" intentions Whitehead harbored for the colony."
+        },
+        {
+          "h": "Painter-printmaker",
+          "t": "Bolton Brown went on to create experimental landscape paintings, migrating between Woodstock and New York City and working within the style that came to be known as Tonalism.  He exhibited one painting at the legendary 1913 Armory Show in New York but, despite skill and dedication, never succeeded as a painter.  In 1915, an exhibition of the work of Albert Sterner in New York inspired him to turn to lithography, a print-making technique that would ultimately occupy his time and intellect to an almost obsessive degree. After a year of study in England under Francis Ernest Jackson, working devotedly with a press in his rented flat (to the point of grinding his own limestones when necessary), he returned to New York in 1916 and established his own press at 146 East 19th Street. There he earned his greatest fame, printing lithographs for John Sloan, Rockwell Kent, Arthur B. Davies, George William Eggers and well-known Woodstock artist George Bellows, whose premature death in 1925 was both a professional and emotional blow to Brown."
+        },
+        {
+          "h": "Death",
+          "t": "Brown died in 1936 in Woodstock, alone and impoverished but by no means unaccomplished.  Thinking and working ceaselessly until the end, he left behind an enormous output of lithographs and writings, including books and articles on painting and lithography and 12 volumes of journals documenting his experiments in print-making. He is buried in the Woodstock Artists' Cemetery, on a simple birch pallet covered with pine branches under a boulder of his selection."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-bonanat-zaortiga-the-elder": {
     "wiki_fetched": "2026-12-04",
@@ -21609,6 +22114,10 @@
   "a-c066ddeab4": {
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
+  },
+  "a-c0ba924cef": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-c0cd967659": {
     "miss": "2026-12-12",
@@ -24272,6 +24781,33 @@
     },
     "wiki_fetched": "2026-12-01"
   },
+  "a-cb1bc35cee": {
+    "qid": "Q16173050",
+    "facts": {
+      "birth": "1825",
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "전기 (화가)",
+    "en_title": "",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "ko",
+      "title": "전기 (화가)",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EA%B8%B0_(%ED%99%94%EA%B0%80)",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "전기(田琦, 1825년~1854년)는 조선의 화가이다. 자는 기옥, 호는 고람이며 본관은 개성이다. 산수화를 잘 그렸고 시도 잘 썼다. 그림은 송·원의 남종파의 화풍을 계승하였다.\n조희룡, 유재소, 유숙 등과 매우 가까웠으며, 중인 출신으로 김정희의 문하에서 서화를 배웠다. 추사파 가운데 문인화의 경지를 가장 잘 이해하고 구사하였던 인물로 촉망받았으나, 일찍 죽어 남긴 작품이 적다.\n그림으로 〈자문 월색도〉와 〈매화 서옥도〉, 〈매화도〉 등이 있다."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-cc1a1963eb": {
     "wiki_fetched": "2026-12-10",
     "miss": "2026-12-11"
@@ -25733,7 +26269,23 @@
   },
   "a-charles-james-richardson": {
     "wiki_fetched": "2026-12-05",
-    "miss": "2026-12-11"
+    "qid": "Q18783588",
+    "facts": {
+      "birth": "1806",
+      "death": "1871",
+      "nationality": [
+        "그레이트브리튼 아일랜드 연합왕국"
+      ],
+      "occupations": [
+        "건축가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Charles James Richardson",
+    "fetched": "2026-12-13"
   },
   "a-charles-joseph-natoire": {
     "wiki": {
@@ -26619,6 +27171,48 @@
     "en_title": "Charles Sprague Pearce",
     "fetched": "2026-12-10"
   },
+  "a-charles-turner": {
+    "qid": "Q5083052",
+    "facts": {
+      "birth": "1774-08-31",
+      "death": "1857-08-01",
+      "birthplace": "우드스톡",
+      "deathplace": "Warren Street",
+      "birth_coord": "Point(-1.354 51.845)",
+      "death_coord": "Point(-0.13872 51.52431)",
+      "nationality": [
+        "그레이트브리튼 아일랜드 연합왕국",
+        "그레이트브리튼 왕국"
+      ],
+      "occupations": [
+        "예술가",
+        "판화가",
+        "데생화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Charles_Turner_1774-1857.jpg/1280px-Charles_Turner_1774-1857.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Turner%201774-1857.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Charles Turner (engraver)",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Charles Turner (engraver)",
+      "url": "https://en.wikipedia.org/wiki/Charles_Turner_(engraver)",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Charles Turner  (31 August 1774 – 1 August 1857) was an English engraver and draughtsman who specialised in portraiture. He collaborated with J. M. W. Turner (to whom he was not related) on the early plates of the same's Liber Studiorum."
+        },
+        {
+          "h": "Life",
+          "t": "Turner was born at Woodstock in Oxfordshire. His father, also named Charles, was an excise officer, and his mother, Jane was a former paid companion to the Duchess of Marlborough at Blenheim Palace. Following his father's death, his mother returned to the Duchess's service, with the result that Turner had access to the gallery at the palace. He moved to London in about 1789,  where he worked for John Boydell, a major print publisher, and  enrolled in the Royal Academy Schools.\nHe made his first mezzotint in 1795, working from a portrait of  John Kirby, the keeper of Newgate, painted by his friend John James Masquerier, and immediately afterwards produced a stipple engraving after a portrait of Joshua Reynolds. Turner's biographer, Alfred Whitman, dismisses a tradition in the artist's family that he was apprenticed to George Jones, who was in fact younger than Turner, but suggests that he may have come under the influence of George Jones' father John Jones, who was a notable exponent both of mezzotint and stipple, without making any mention of any formal apprenticeship."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-charles-turner-english": {
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-11"
@@ -27213,7 +27807,7 @@
   },
   "a-chimu": {
     "miss": "9999-12-31",
-    "wiki_fetched": "2026-12-12"
+    "wiki_fetched": "2026-12-13"
   },
   "a-chimu-artist": {
     "wiki_fetched": "2026-12-05",
@@ -27226,6 +27820,10 @@
   "a-chinese-qing-dynasty": {
     "miss": "2026-12-03",
     "wiki_fetched": "2026-12-03"
+  },
+  "a-chiriqui-artist": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-chitarman-ii": {
     "qid": "Q15406280",
@@ -31123,6 +31721,10 @@
   "a-d3be5dbdf8": {
     "wiki_fetched": "2026-12-01"
   },
+  "a-d3e5e1adaf": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-d4383794eb": {
     "wiki_fetched": "2026-12-01"
   },
@@ -32564,6 +33166,10 @@
   },
   "a-db0d7d806b": {
     "wiki_fetched": "2026-12-01"
+  },
+  "a-db108994af": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-db12ea667b": {
     "miss": "2026-12-06",
@@ -34538,6 +35144,10 @@
     "en_title": "Duccio",
     "fetched": "2026-12-03"
   },
+  "a-dukker-g-j": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-duncan-phyfe": {
     "wiki_fetched": "2026-12-11",
     "miss": "2026-12-11"
@@ -34642,6 +35252,36 @@
     "ko_title": "",
     "en_title": "E. Phillips Fox",
     "fetched": "2026-12-03"
+  },
+  "a-e03aeca33b": {
+    "wiki": {
+      "lang": "ko",
+      "title": "안중식",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%A4%91%EC%8B%9D",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "안중식(安中植, 1861년 8월 28일 - 1919년 11월 2일)은 조선 후기와 일제강점기의 화가로, 본관은 순흥, 호는 심전(心田)이다.\n도화서 출신인 그는 양천군수와 통진군수를 지냈으며, 1881년에 조석진과 함께 관비생으로 중국 유학을 다녀왔다. 고종 순종의 어진을 그렸으며 이후 1911년에 소림 조석진과 함께 조선서화미술회 교수로 활동하였으며, 1918년에 서화협회를 조직하여 회장을 지냈다.\n오원 장승업에게 그림을 배운 그는 산수와 인물, 화조를 잘 그렸으며, 시와 서예에도 능했다. 그의 주요 작품으로 《산수도》와 《군작도》, 《백악춘효도》, 《도원문진도》, 《성재수간도》, 《영광풍경》 등이 있다.\n그의 제자로는 한국 최초의 서양화가라는 춘곡 고희동, 한국 최초로 1컷짜리 시사만화를 그렸던 관제 이도영, 한국화단에 김기창 장우성 이유태 조중현 등 수많은 제자를 양성한 이당 김은호, 손기정 선수의 가슴에서 일장기를 지우고 동아일보에 게재했던 청전 이상범, 겸재 정선 이후 최고의 진경산수화가라는 소정 변관식, 스승인 심전心田의 아호에서 心자를 하사 받은 심산 노수현 등 서화미술회에서 소림 조석진과 함께 조선시대에서 일제강점기까지 한국화단의 맥을 탄탄하게 이어준 핵심적인 화가이다.\n33인 중의 위창 오세창과 우당 권동진이 3월 2일까지도 집에 놀러올 정도로 민족대표들과 가까이 지냈던 심전은 3.1 독립만세운동 과정에서 일제에 체포되어 함께 참여한 동료 제자들을 밝히라고 고문을 받아 1919년 11월 2일(음력 9월 10일) 서대문 형무소에서 병사하였다고 한다. \n백악춘효 - 등록문화재 제485호"
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13",
+    "qid": "Q10310975",
+    "facts": {
+      "birth": "1861-08-28",
+      "death": "1919-11-02",
+      "birthplace": "서울특별시",
+      "birth_coord": "Point(126.99 37.56)",
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "안중식",
+    "en_title": "An Chungsik",
+    "fetched": "2026-12-13"
   },
   "a-e10899d59f": {
     "wiki_fetched": "2026-12-04",
@@ -34761,6 +35401,10 @@
   "a-e3c15b19bf": {
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-11"
+  },
+  "a-e3f8bd2eec": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-e4ff157da9": {
     "wiki_fetched": "2026-12-11",
@@ -37770,6 +38414,26 @@
     "ko_title": "",
     "en_title": "",
     "fetched": "2026-12-11"
+  },
+  "a-eleanor-harris": {
+    "qid": "Q20981193",
+    "facts": {
+      "birth": "1898",
+      "death": "1942",
+      "nationality": [
+        "미국"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "",
+    "fetched": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-eleni-politopoulou": {
     "wiki_fetched": "2026-12-06",
@@ -41356,6 +42020,10 @@
   "a-f0c9427691": {
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
+  },
+  "a-f0d27bc1f6": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-f1b19796a1": {
     "miss": "2026-12-10",
@@ -51316,6 +51984,10 @@
     "en_title": "Gentile da Fabriano",
     "fetched": "2026-12-03"
   },
+  "a-gentner-konrad-von-ditzingen-oa-leonberg": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-geoffroy-dumoutier": {
     "wiki_fetched": "2026-12-05",
     "qid": "Q21098813",
@@ -54916,6 +55588,46 @@
     "ko_title": "",
     "en_title": "",
     "fetched": "2026-12-11"
+  },
+  "a-gerrit-jan-michaelis": {
+    "qid": "Q474158",
+    "facts": {
+      "birth": "1775-04-17",
+      "death": "1857-10-31",
+      "birthplace": "암스테르담",
+      "deathplace": "하를럼",
+      "birth_coord": "Point(4.883333333 52.366666666)",
+      "death_coord": "Point(4.635555555 52.381388888)",
+      "nationality": [
+        "네덜란드 왕국"
+      ],
+      "occupations": [
+        "화가",
+        "학예사",
+        "석판화가",
+        "데생화가",
+        "수채화가",
+        "에칭화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Jean_Bernard%2C_Portret_van_Gerrit_Jan_Michaelis.jpg/1280px-Jean_Bernard%2C_Portret_van_Gerrit_Jan_Michaelis.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Bernard%2C%20Portret%20van%20Gerrit%20Jan%20Michaelis.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Gerrit Jan Michaëlis",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Gerrit Jan Michaëlis",
+      "url": "https://en.wikipedia.org/wiki/Gerrit_Jan_Micha%C3%ABlis",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Gerrit Jan Michaëlis (1775–1857) was a painter from the Netherlands, known mainly for his landscapes.\nHe was born in Amsterdam. He was the son of the sculptor H.C. Michaëlis who studied at the Koninklijke Academie voor Beeldende Kunsten (Amsterdam Royal Academy of Art) and became a member of the Amsterdam drawing society called \"Tekengenootschap Zonder Wet of Spreuk\". He was the pupil of George Nikolaus Ritter and Jurriaan Andriessen, and won a prize at the Amsterdam drawing academy Felix Meritis in 1805. He continued to send in examples of his art which met with success in Amsterdam competitions in 1808, 1810, 1813, 1814, 1816, and 1818.\nHe moved to Haarlem to succeed Wybrand Hendriks as the curator and live-in kastelein of the art collection at the Teylers Museum from 1819 to 1854. He is known for his landscapes and was also the director of the Haarlem Stadstekenacademie. He died in 1857 in Haarlem."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-gerrit-van-honthorst": {
     "wiki_fetched": "2026-12-03",
@@ -61503,6 +62215,10 @@
     "wiki_fetched": "2026-12-04",
     "miss": "2026-12-06"
   },
+  "a-haik-yolene": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-hakuin-ekaku": {
     "wiki_fetched": "2026-12-04",
     "qid": "Q177059",
@@ -63490,6 +64206,10 @@
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-04"
   },
+  "a-hartgers-j-g": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-hasegawa-tohaku": {
     "wiki_fetched": "2026-12-04",
     "qid": "Q719668",
@@ -63536,6 +64256,53 @@
   "a-hayley-lever-american-b-adelaide-australia-18761958": {
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-06"
+  },
+  "a-heinrich-aldegrever": {
+    "qid": "Q62514",
+    "facts": {
+      "birth": "1502",
+      "death": "1558",
+      "birthplace": "파더보른",
+      "deathplace": "조스트",
+      "birth_coord": "Point(8.766666666 51.716666666)",
+      "death_coord": "Point(8.109166666 51.571111111)",
+      "nationality": [
+        "독일"
+      ],
+      "genres": [
+        "초상"
+      ],
+      "occupations": [
+        "금세공인",
+        "화가",
+        "삽화가",
+        "그래픽 예술가",
+        "판화가",
+        "데생화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Autoportrait_-_Aldegrever_-_Mus%C3%A9e_Cond%C3%A9.jpg/1280px-Autoportrait_-_Aldegrever_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20-%20Aldegrever%20-%20Mus%C3%A9e%20Cond%C3%A9.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Heinrich Aldegrever",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Heinrich Aldegrever",
+      "url": "https://en.wikipedia.org/wiki/Heinrich_Aldegrever",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Heinrich Aldegrever or Aldegraf (1502–1555, 1558 or 1561) was a German painter and engraver.  He was one of the \"Little Masters\", the group of German artists making small old master prints in the generation after Albrecht Dürer."
+        },
+        {
+          "h": "Biography",
+          "t": "Aldegrever was a painter, printmaker and goldsmith active in a Westphalia milieu. He was born in Paderborn. His real name was Trippenmecker, which in Westphalian dialect means a clog-maker. It is not known where Aldegrever was taught. He probably worked in a workshop of one of the Soest goldsmiths. His early works show a strong Westphalian influence. Aldegrever made a journey to the Netherlands, where he became acquainted with works of Joos van Cleve, Barendt van Orley, Lucas van Leyden and Jacob Cornelisz.\nAround 1525 he moved to Soest, where a year later he painted the wings and predella of the Mary altar for the church of St. Peter. His signature and symbolic clog show that he was still using his father's name.\nHis first engravings appeared in 1527. They were signed with a monogram \"AG\", resembling closely that of Albrecht Dürer. In 1531, influenced by surrounding religious fervour, he became a Lutheran. Because of lack of church commissions he devoted most of his time to portrait painting and printmaking."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-heinrich-fuger": {
     "wiki": {
@@ -67530,6 +68297,10 @@
     "wiki_fetched": "2026-12-11",
     "miss": "2026-12-11"
   },
+  "a-hochst-manufactory": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-hoe-richard-march": {
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-11"
@@ -67537,6 +68308,10 @@
   "a-hogas-calistrat": {
     "wiki_fetched": "2026-12-04",
     "miss": "2026-12-07"
+  },
+  "a-hokusai-school": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-hom": {
     "miss": "2026-12-12",
@@ -67862,6 +68637,62 @@
       ]
     },
     "wiki_fetched": "2026-12-01"
+  },
+  "a-horatio-ross": {
+    "qid": "Q5902774",
+    "facts": {
+      "birth": "1801-09-05",
+      "death": "1886-12-06",
+      "birthplace": "앵거스",
+      "birth_coord": "Point(-2.916666666 56.666666666)",
+      "nationality": [
+        "그레이트브리튼 아일랜드 연합왕국"
+      ],
+      "occupations": [
+        "정치인",
+        "사진가",
+        "크리켓 선수",
+        "육상 선수"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Horatioross.jpg/1280px-Horatioross.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Horatioross.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Horatio Ross",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Horatio Ross",
+      "url": "https://en.wikipedia.org/wiki/Horatio_Ross",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Horatio Ross (5 September 1801 – 6 December 1886) was a sportsman and a pioneer amateur photographer."
+        },
+        {
+          "h": "Background and early life",
+          "t": "Ross was born at Rossie Castle, near Montrose, Angus on 5 September 1801, the son of Hercules Ross, a rich landowner, and his wife, Henrietta Parrish. His father had acquired a substantial fortune as a slave trader in St Andrew's parish, Jamaica. Horatio was named after his godfather, Horatio Nelson, his father's intimate friend.\nIn 1817, following his father's death, he inherited the large Rossie Castle estate.\nAs a young man, he embarked on a brief military career, with a commission in the 14th Light Dragoons, and an equally brief political career as MP (first for Aberdeen Burghs and then for Montrose Burghs) between 1831 and 1835. However, he was reluctant to engage too deeply in any activity that might distract him from his primary and abiding passion for field sports."
+        },
+        {
+          "h": "Sporting activities",
+          "t": "His sporting activities were numerous and were recorded in Sportascrapiana (1867), a collection of anecdotes edited by C.A.Wheeler. He was a fine cricketer, a sculling champion and a prize-winning yachtsman. In 1826, on Clinker, he won a famous steeplechase against Captain Douglas, on Radical, a horse owned by Lord Kennedy. He was also a remarkable pedestrian. On one occasion, Lord Kennedy had engaged in a walking match with Sir Andrew Leith Hay for £2,500. Ross was asked to act as umpire. Despite having just finished a full day's shooting, he set off at 9.00pm to walk nearly 100 miles from Banchory, Kincardineshire, to Inverness. He walked through the night, the following day and the next night, arriving at Inverness at 6.00am. His boots having disintegrated, he completed the last 25 miles or so barefoot."
+        },
+        {
+          "h": "Shooting",
+          "t": "However, Ross's greatest feats were as a marksman. He took part in many matches with the leading shots of the day, such as General Anson, and was much assisted by his extraordinary fitness and stamina, which lasted into his old age. On his 82nd birthday, he killed 82 grouse with 82 shots. On one occasion he challenged the Honourable George Vernon to a shooting match at 100 yards, which he won, despite using a pistol while Vernon used a rifle. On the same day, he won £100 from Henry Baring by hitting a hat with his pistol at one hundred yards' distance.\nHe and his sons regularly carried all before them at the most prestigious NRA annual rifle competitions at Wimbledon, London. Perhaps his most remarkable feat with the rifle was performed in 1867. In that year he won the cup of the Cambridge Long Range Rifle Club against nearly all the best shots of the three kingdoms."
+        },
+        {
+          "h": "Photography",
+          "t": "In the mid-1840s Ross took up early photography. He was a Daguerrotypist from 1847 and a Calotypist from 1849. In 1856 he was a founding member of the Photographic Society of Scotland, of which he later became the President. He took numerous photographs, in particular, of Highland scenery, stalking and fishing. His work is now much sought after by collectors.  \nTo view the Janet Lehr Inc. NY Collection of Horatio Ross negatives c.1858\nA small selection of Horatio Ross photographs and negative can be seen here\nMuseum exhibitions incorporating the works of Horatio Ross\n1992 La Menagerie du Palais. Centre national de la photographie, Palais de Tokyo Paris, France.  8 June – 16 September included Horatio Ross stag pictures from the Collection of Janet Lehr Inc. NY\n1993 Horatio Ross - 1850s Scottish Photographer.  Yale University, British Center for the Arts.  11 September – 26 November.  Works from Justine Ross Presentation Album of 110 photographs included 54 albumen prints from waxed paper negatives c.1858.  Collection of Janet Lehr Inc. NY\n1994 MAGNUM OPUS. 5 February – 14 April.   Art Gallery of New South Wales, Sydney Australia."
+        },
+        {
+          "h": "Family",
+          "t": "On 26 December 1833 Ross married Justine Henrietta Macrae, the daughter of Colin Macrae of Inverinate. They had five sons, who inherited a fair share of their father's sporting prowess. Ross's way of life, though in many ways enviable and not conventionally extravagant, was not profitable and, as time went on, he found himself obliged to retrench.\nHe ended his days in the Scottish Highlands to which he had devoted so much of his life. He died at Rossie Lodge in Inverness on 6 December 1886."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-hortense-haudebourt-lescot": {
     "wiki_fetched": "2026-12-03",
@@ -75808,6 +76639,57 @@
     "en_title": "Jan de Beer (painter)",
     "fetched": "2026-12-04"
   },
+  "a-jan-de-bisschop": {
+    "qid": "Q12053160",
+    "facts": {
+      "birth": "1628",
+      "death": "1671-11-06",
+      "birthplace": "암스테르담",
+      "deathplace": "헤이그",
+      "birth_coord": "Point(4.883333333 52.366666666)",
+      "death_coord": "Point(4.31 52.08)",
+      "nationality": [
+        "네덜란드 공화국"
+      ],
+      "movements": [
+        "바로크"
+      ],
+      "genres": [
+        "도시 경관",
+        "풍경화"
+      ],
+      "occupations": [
+        "법학자",
+        "화가",
+        "그래픽 예술가",
+        "판화가",
+        "데생화가",
+        "에칭화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Portrait_of_Jan_de_Bisschop_01.png/1280px-Portrait_of_Jan_de_Bisschop_01.png",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Jan%20de%20Bisschop%2001.png",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Jan de Bisschop",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Jan de Bisschop",
+      "url": "https://en.wikipedia.org/wiki/Jan_de_Bisschop",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Jan de Bisschop, also known as Johannes Episcopius (1628–1671), was a lawyer, who became a Dutch Golden Age painter and engraver."
+        },
+        {
+          "h": "Biography",
+          "t": "According to the Netherlands Institute for Art History, he learned to draw from Bartholomeus Breenbergh, and he influenced in his turn Jacob van der Ulft. Both Ulft and Bisschop were born into good families and were examples of painters who practised art more for pleasure than for a living. Bisschop was a founding member of the Confrerie Pictura and produced two books in the 1670s meant as instructional material for young artists. These were based on his own copies from classical artists, but also copies from the Rome-traveller, Pieter Donker. One was 112 prints that was produced in the years 1668-1669 as the Signorum Veterum Icones (Dutch title: Afbeeldingen van antieke beelden), and the other was printed in 1671 as Paradigmata Graphices variorum Artificum (Dutch title: Voor-beelden der Teken-Konst van verscheyde Meesters).\nAccording to Arnold Houbraken he was a lawyer for the Dutch court, and did a great service to the arts with his instructional drawings copied from the artists Tintoretto, Jacopo Bassano, Annibale Carracci (Karats), Paolo Veronese, Rubens, and Anthony van Dyck."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-jan-de-bray": {
     "wiki": {
       "lang": "en",
@@ -76165,6 +77047,32 @@
   "a-jan-herbert-roe-of-rohe": {
     "miss": "2026-12-06",
     "wiki_fetched": "2026-12-06"
+  },
+  "a-jan-hulswit": {
+    "qid": "Q18564346",
+    "facts": {
+      "birth": "1766-04-11",
+      "death": "1822-08-08",
+      "birthplace": "암스테르담",
+      "deathplace": "Nieuwer-Amstel",
+      "birth_coord": "Point(4.883333333 52.366666666)",
+      "death_coord": "Point(4.906944 52.353333)",
+      "nationality": [
+        "네덜란드 왕국"
+      ],
+      "occupations": [
+        "미술상",
+        "화가",
+        "미술품 수집가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Portret_van_Jan_Hulswit%2C_RP-P-OB-66.454.jpg/1280px-Portret_van_Jan_Hulswit%2C_RP-P-OB-66.454.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Jan%20Hulswit%2C%20RP-P-OB-66.454.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "",
+    "fetched": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-jan-janssens": {
     "wiki_fetched": "2026-12-04",
@@ -77234,6 +78142,46 @@
       ]
     },
     "wiki_fetched": "2026-12-01"
+  },
+  "a-jan-van-huchtenburgh": {
+    "qid": "Q324288",
+    "facts": {
+      "birth": "1646",
+      "death": "1733-07-02",
+      "birthplace": "하를럼",
+      "deathplace": "암스테르담",
+      "birth_coord": "Point(4.635555555 52.381388888)",
+      "death_coord": "Point(4.883333333 52.366666666)",
+      "nationality": [
+        "네덜란드 공화국"
+      ],
+      "occupations": [
+        "화가",
+        "시각 예술가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Jan van Huchtenburg",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Jan van Huchtenburg",
+      "url": "https://en.wikipedia.org/wiki/Jan_van_Huchtenburg",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Jan van Huchtenburg also written as Johan van Huchtenburg (1646–1733) was a Dutch painter of equestrian and battle scenes, as well as an engraver of mezzotints, publisher, and art dealer. He is believed to have been a pupil of Thomas Wijck, as he collaborated with Jan Wijck. Much of what is known about his life comes from Arnold Houbraken."
+        },
+        {
+          "h": "Biography",
+          "t": "Van Huchtenburg was born in Haarlem, where his father died at an early age. His brother Jacob studied under Nicolaes Pietersz. Berchem and travelled to Rome in 1662. In 1667, Jan himself went to Paris, where he worked at the Manufacture des Gobelins under Charles Le Brun and Adam Frans van der Meulen. His sketches were used for gobelins depicting horses and battle scenes.\nIn 1670 he returned to Haarlem and married Elisabeth Mommes, daughter of his guardian. By 1681, he had moved to Amsterdam. Huchtenburg assisted Gerrit Berckheyde by painting figures and horses in his cityscapes. In 1683 and 1685 he purchased property, including part of a garden house and a lot at what is now Keizersgracht 611. This appears to have been a case of real estate speculation, as he resold the property a few months later.\nIn 1709, he entered the service of Prince Eugene of Savoy and accompanied him on campaign. At the prince’s request, Huchtenburg painted ten large battle scenes, some of which remain in the Galleria Sabauda in Turin."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-jan-van-huysum": {
     "wiki": {
@@ -80140,6 +81088,10 @@
     },
     "wiki_fetched": "2026-12-01"
   },
+  "a-jean-francois-leleu": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-jean-francois-millet": {
     "qid": "Q148458",
     "facts": {
@@ -82182,6 +83134,10 @@
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
   },
+  "a-jersey-glass-company-of-george-dummer": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-jervis-mcentee": {
     "wiki_fetched": "2026-12-03",
     "qid": "Q2580100",
@@ -82512,7 +83468,24 @@
   },
   "a-joachim-tielke": {
     "wiki_fetched": "2026-12-05",
-    "miss": "2026-12-11"
+    "qid": "Q108461",
+    "facts": {
+      "birth": "1641-10-14",
+      "death": "1719-01-19",
+      "birthplace": "쾨니히스베르크",
+      "deathplace": "함부르크",
+      "birth_coord": "Point(20.509305555 54.711472222)",
+      "death_coord": "Point(10.0 53.55)",
+      "nationality": [
+        "독일"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Joachim Tielke",
+    "fetched": "2026-12-13"
   },
   "a-joachim-von-sandrart-the-elder": {
     "wiki_fetched": "2026-12-03",
@@ -85273,7 +86246,7 @@
   },
   "a-john-barry": {
     "miss": "9999-12-31",
-    "wiki_fetched": "2026-12-12"
+    "wiki_fetched": "2026-12-13"
   },
   "a-john-beasley-greene": {
     "wiki_fetched": "2026-12-04",
@@ -86614,7 +87587,7 @@
   },
   "a-john-hoskins": {
     "miss": "9999-12-31",
-    "wiki_fetched": "2026-12-12"
+    "wiki_fetched": "2026-12-13"
   },
   "a-john-i-smart": {
     "qid": "Q6258207",
@@ -86885,6 +87858,36 @@
     "ko_title": "",
     "en_title": "",
     "fetched": "2026-12-10"
+  },
+  "a-john-l-magee": {
+    "qid": "Q23892583",
+    "facts": {
+      "birth": "1804",
+      "death": "1904",
+      "occupations": [
+        "화가",
+        "카투니스트",
+        "석판화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "John L. Magee (artist)",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "John L. Magee (artist)",
+      "url": "https://en.wikipedia.org/wiki/John_L._Magee_(artist)",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "John L. Magee (c. 1820–1870s?) was an American artist, lithographer, and engraver.\nMagee was born in New York. He created lithographs for New York publishing companies, including for Nathaniel Currier, and exhibited three paintings at the National Academy of Design, including The Mischievous Boy, in 1844.  He began his own business in 1850, and moved to Philadelphia, Pennsylvania in ~1852, where he would publish prints based on news and sports events. He would become well known for his political art. His last publications would be published in 1866-1867.\nMagee was an opponent of Slavery, and later the Confederacy and Andrew Johnson. His political cartoons positively depicted Winfield Scott, John C. Fremont, and other figures of the Whig Party and Republican Party."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-john-la-farge": {
     "wiki": {
@@ -89250,6 +90253,10 @@
     "ko_title": "",
     "en_title": "Jörg Breu the Younger",
     "fetched": "2026-12-07"
+  },
+  "a-joris-van-der-haagen": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-jose-antolinez": {
     "wiki_fetched": "2026-12-03",
@@ -93768,6 +94775,35 @@
     "en_title": "Kanō school",
     "fetched": "2026-12-04"
   },
+  "a-kano-seisenin": {
+    "qid": "Q11571495",
+    "facts": {
+      "birth": "1796-08-18",
+      "death": "1846-06-12",
+      "birthplace": "에도",
+      "birth_coord": "Point(139.774444444 35.683888888)",
+      "nationality": [
+        "일본"
+      ],
+      "movements": [
+        "가노파"
+      ],
+      "students": [
+        "하시모토 가호"
+      ],
+      "occupations": [
+        "예술가",
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "",
+    "fetched": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-kano-shoei": {
     "qid": "Q3192788",
     "facts": {
@@ -95040,6 +96076,50 @@
   "a-katsuzan-dowa": {
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-04"
+  },
+  "a-kawabata-gyokusho": {
+    "qid": "Q11479106",
+    "facts": {
+      "birth": "1842-04-18",
+      "death": "1913-02-14",
+      "birthplace": "교토",
+      "deathplace": "스가모정",
+      "birth_coord": "Point(135.76693 35.011141)",
+      "death_coord": "Point(139.731416666 35.731277777)",
+      "nationality": [
+        "일본 제국"
+      ],
+      "students": [
+        "유키 소메",
+        "스기우라 히스이"
+      ],
+      "occupations": [
+        "화가",
+        "데생화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Kawabata_Gyokusho.jpg/1280px-Kawabata_Gyokusho.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawabata%20Gyokusho.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Kawabata Gyokushō",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Kawabata Gyokushō",
+      "url": "https://en.wikipedia.org/wiki/Kawabata_Gyokush%C5%8D",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Kawabata Gyokushō, In Japanese: 川端玉章 (18 April 1842, Kyoto - 14 February 1913, Sugamo) was a Japanese painter in the Nihonga style."
+        },
+        {
+          "h": "Life and work",
+          "t": "He was the son of an artist named Sahei, who created Maki-e (蒔絵), designs made of gold or silver powder, applied to lacquer boxes. His father often did work for the Mitsui family, so he was sent to them to serve as an apprentice. By the time he was ten, his skills were being recognized, notably by Mitsui Takahiro, who introduced him to the artist Nakajima Raisho, who accepted him as a student. Later, he studied with Kaisen Oda. In addition to art, he became involved with the classical literary tradition known as Kokugaku.\nHe left Kyoto in 1866 and settled in Tokyo, where he studied under Takahashi Yuichi.  Although he did some work for the Mitsui family, establishing himself proved to be difficult, so he produced popular Nishiki-e, stereoscopic images, and newspaper illustrations.  \nIn 1877, he received a commendation at the first of the National Industrial Exhibitions. Two years later, he was one of the founders of the \"Ryuchikai\", a professional group for artists now known as the Japan Art Association. In 1882 and 1884, he was awarded prizes at the national painting exhibitions. When the Tokyo School of Fine Arts was established in 1888, he became an instructor there."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-kawamata-tsunemasa": {
     "wiki_fetched": "2026-12-04",
@@ -96902,6 +97982,10 @@
     },
     "wiki_fetched": "2026-12-01"
   },
+  "a-lancelot-crane": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-lancelot-theodore-turpin-de-crisse": {
     "wiki_fetched": "2026-12-04",
     "qid": "Q3216954",
@@ -98256,6 +99340,10 @@
     "ko_title": "",
     "en_title": "Louis Léopold Robert",
     "fetched": "2026-12-08"
+  },
+  "a-lev-danny": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-lewis-henry-meakin": {
     "wiki_fetched": "2026-12-07",
@@ -101049,6 +102137,10 @@
     },
     "wiki_fetched": "2026-12-03"
   },
+  "a-lowestoft": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-lu-hui": {
     "wiki_fetched": "2026-12-05",
     "qid": "Q45706235",
@@ -101551,6 +102643,53 @@
   "a-lucas-cranach-the-younger-and-workshop": {
     "miss": "2026-12-01",
     "wiki_fetched": "2026-12-01"
+  },
+  "a-lucas-gassel": {
+    "qid": "Q1873074",
+    "facts": {
+      "birth": "1483",
+      "death": "1568",
+      "birthplace": "헬몬트",
+      "deathplace": "브뤼셀",
+      "birth_coord": "Point(5.65559 51.47968)",
+      "death_coord": "Point(4.351666666 50.846666666)",
+      "genres": [
+        "북방 르네상스"
+      ],
+      "occupations": [
+        "예술가",
+        "화가",
+        "판화가",
+        "데생화가",
+        "시각 예술가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Lucas_Gassel_by_Jan_Wierix_%28attr.%29%2C_1572.jpg/1280px-Lucas_Gassel_by_Jan_Wierix_%28attr.%29%2C_1572.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Gassel%20by%20Jan%20Wierix%20%28attr.%29%2C%201572.jpg",
+    "sig": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Monogramme_Lucas_Gassel.png/500px-Monogramme_Lucas_Gassel.png",
+    "ko_title": "",
+    "en_title": "Lucas Gassel",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Lucas Gassel",
+      "url": "https://en.wikipedia.org/wiki/Lucas_Gassel",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Lucas Gassel or Lucas van Gassel (Deurne, c. 1485 – Brussels, 1568 or 1569) was a Flemish Renaissance painter and draughtsman known for his landscapes. He helped further develop and modernize the landscape tradition in Flanders.  He also designed prints which were published by the Antwerp publisher Hieronymus Cock."
+        },
+        {
+          "h": "Life",
+          "t": "Little is known about his life. Born in Deurne, Netherlands, Gassel is believed to have moved to Antwerp before 1520. Here he received his artistic training. Historiographical tradition links him to the artistic milieu of Brussels, a city which he is assumed to have moved to. The influences visible in his work link him much more to the Antwerp school of painting. On the other hand, his frequent depictions of scenes at the court point to a possible stay in Brussels where the court was located.\nHe was a humanist and was linked with other humanists in the Low Countries. He was a friend of Dominicus Lampsonius who included him in his 1572 publication Pictorum aliquot celebrium Germaniae inferioris effigies (literal translation: Effigies of some celebrated painters of Lower Germany), a set of 23 engraved portraits of leading artists from the Low Countries who had died."
+        },
+        {
+          "h": "Work",
+          "t": "His earliest work dates from 1538, he is known for painting landscapes and architectural studies without regard for realistic depiction. He continued in the mid-16th century the 'world landscape' tradition of wide landscape vistas created by the likes of Joachim Patinir in the Southern Netherlands. In contrast to Patinir, Gassel's landscapes are bustling with life and activity, with depictions of rivers and mountains, cityscapes with palaces and leisure gardens. Themes he painted included parables from the Bible, classical subjects, courtly leisure pursuits or everyday life. These characters are mainly pretexts to present the panoramic view in which they are included. He managed to mix fantastic rocky masses and a refined world of sweetness.\nHis landscapes follow the tradition established by Joachim Patinir and Herri met de Bles who structured their landscapes on a diagonal axis and using a division in three tones."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-lucas-horenbout": {
     "wiki_fetched": "2026-12-04",
@@ -102131,8 +103270,15 @@
     "fetched": "2026-12-10"
   },
   "a-ludwigsburg-porcelain-manufactory": {
-    "miss": "2026-12-12",
-    "wiki_fetched": "2026-12-12"
+    "wiki_fetched": "2026-12-12",
+    "qid": "Q2105490",
+    "facts": {},
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Ludwigsburg porcelain",
+    "fetched": "2026-12-13"
   },
   "a-luigi-crespi": {
     "wiki_fetched": "2026-12-04",
@@ -107023,7 +108169,7 @@
   },
   "a-master-of-the-schlagl-altarpiece": {
     "miss": "9999-12-31",
-    "wiki_fetched": "2026-12-12"
+    "wiki_fetched": "2026-12-13"
   },
   "a-master-of-the-small-passion": {
     "wiki_fetched": "2026-12-04",
@@ -108162,6 +109308,10 @@
       ]
     },
     "wiki_fetched": "2026-12-01"
+  },
+  "a-max-cramer": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-max-klinger": {
     "wiki_fetched": "2026-12-03",
@@ -110661,6 +111811,10 @@
     "en_title": "N. C. Wyeth",
     "fetched": "2026-12-07"
   },
+  "a-n-n": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-nadar": {
     "wiki_fetched": "2026-12-03",
     "qid": "Q40116",
@@ -111475,6 +112629,10 @@
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-11"
   },
+  "a-new-england-glass-company": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-new-era": {
     "wiki_fetched": "2026-12-11",
     "miss": "2026-12-11"
@@ -111705,6 +112863,44 @@
     "ko_title": "",
     "en_title": "Niccolo Rondinelli",
     "fetched": "2026-12-09"
+  },
+  "a-niccolo-vicentino": {
+    "qid": "Q5565479",
+    "facts": {
+      "birth": "1525",
+      "death": "1600",
+      "birthplace": "이탈리아",
+      "birth_coord": "Point(12.5 42.5)",
+      "teachers": [
+        "파르미자니노"
+      ],
+      "occupations": [
+        "인쇄자",
+        "예술가",
+        "화가",
+        "목판사",
+        "그래픽 예술가",
+        "판화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Giuseppe Niccolò Vicentino",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Giuseppe Niccolò Vicentino",
+      "url": "https://en.wikipedia.org/wiki/Giuseppe_Niccol%C3%B2_Vicentino",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Giuseppe Niccolò Rospigliosi or Rossigliani, called Vicentino, was an Italian painter and wood-engraver of the Renaissance. He was born in Vicenza c. 1525 and worked in Bologna c. 1550 as a follower of Ugo da Carpi. He used the chiaroscuro method. He used three blocks and did much to develop the process. Among other cuts by him are: A Sibyl reading a Book; Hercules killing the Nemaean Lion after Raphael; Death of Ajax after Polidoro da Caravaggio; Venue embracing Cupid; and Glelia escaping from Porsenna's camp.\n== References =="
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-nicholas-chevalier": {
     "wiki_fetched": "2026-12-04",
@@ -114261,6 +115457,41 @@
     "ko_title": "",
     "en_title": "Olin Levi Warner",
     "fetched": "2026-12-04"
+  },
+  "a-oliver-ingraham-lay": {
+    "qid": "Q19917967",
+    "facts": {
+      "birth": "1845-01-31",
+      "death": "1890-06-28",
+      "birthplace": "뉴욕",
+      "deathplace": "스트랫퍼드",
+      "birth_coord": "Point(-74.006111111 40.712777777)",
+      "death_coord": "Point(-73.13317 41.18454)",
+      "nationality": [
+        "미국"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Self-portrait_of_Oliver_Ingraham_Lay_%281882%29.jpg/1280px-Self-portrait_of_Oliver_Ingraham_Lay_%281882%29.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20of%20Oliver%20Ingraham%20Lay%20%281882%29.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Oliver Ingraham Lay",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Oliver Ingraham Lay",
+      "url": "https://en.wikipedia.org/wiki/Oliver_Ingraham_Lay",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Oliver Ingraham Lay (c. 1845-1890),  was an American portrait painter.\nLay received his earliest art education in the United States. He traveled to Europe in 1860 he returned to the United States and began his professional career as an artist. He was an exhibitor at the Century Association and the National Academy of Design. His clients included President Ulysses S. Grant and actor Edwin Booth.\nHe died on June 28, 1890, in Stratford, Connecticut. He was buried at the New York Cemetery Cedar Hill Cemetery and Mausoleum.\nHe was married to Hester Marian Wait Lay (1845-1900). They had a son, Charles Lay, who became an American architect.\nHis works are in museum collections in the United States and England, including the National Academy of Design, the Smithsonian American Art Museum, Art Gallery of the Royal Shakespeare Theatre (Stratford-upon-Avon, England). He also has a collection of documents at the Archives of American Art."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-onbekend": {
     "wiki_fetched": "2026-12-05",
@@ -117825,7 +119056,29 @@
   },
   "a-pedro-duque-cornejo": {
     "wiki_fetched": "2026-12-10",
-    "miss": "2026-12-11"
+    "qid": "Q3821455",
+    "facts": {
+      "birth": "1677",
+      "death": "1757",
+      "birthplace": "세비야",
+      "deathplace": "코르도바",
+      "birth_coord": "Point(-5.995 37.388611111)",
+      "death_coord": "Point(-4.78 37.89)",
+      "nationality": [
+        "스페인"
+      ],
+      "occupations": [
+        "화가",
+        "조각가",
+        "에칭화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Pedro Duque y Cornejo",
+    "fetched": "2026-12-13"
   },
   "a-pedro-orrente": {
     "wiki_fetched": "2026-12-03",
@@ -120783,6 +122036,69 @@
     "en_title": "Pierre-Jacques Volaire",
     "fetched": "2026-12-04"
   },
+  "a-pierre-joseph-redoute": {
+    "qid": "Q551638",
+    "facts": {
+      "birth": "1759-07-10",
+      "death": "1840-06-19",
+      "birthplace": "Saint-Hubert",
+      "deathplace": "파리",
+      "birth_coord": "Point(5.374166666 50.025555555)",
+      "death_coord": "Point(2.352222222 48.856666666)",
+      "nationality": [
+        "프랑스"
+      ],
+      "genres": [
+        "화훼화"
+      ],
+      "occupations": [
+        "예술가",
+        "화가",
+        "삽화가",
+        "편집자",
+        "판화가",
+        "석판화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Portrait_de_Pierre-Joseph_Redout.jpg/1280px-Portrait_de_Pierre-Joseph_Redout.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20de%20Pierre-Joseph%20Redout.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Pierre-Joseph Redouté",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Pierre-Joseph Redouté",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Joseph_Redout%C3%A9",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Pierre-Joseph Redouté (French pronunciation: [pjɛʁ ʒozɛf ʁədute], 10 July 1759 – 19 June 1840), was a painter and botanist from the Austrian Netherlands, known for his watercolours of roses, lilies and other flowers at the Château de Malmaison, many of which were published as large coloured stipple engravings. He was nicknamed \"the Raphael of flowers\" and has been called the greatest botanical illustrator of all time.\nRedouté was an official court artist of Marie Antoinette, and continued painting through the French Revolution and Reign of Terror. He survived the turbulent political upheaval to gain international recognition for his precise renderings of plants, which remain as fresh in the early 21st century as when first painted. He combined great artistic skills with a pleasing and ingratiating personality which assisted him with his influential patrons."
+        },
+        {
+          "h": "Early life",
+          "t": "Redouté was born 10 July 1759, in Saint-Hubert, in the Belgian Luxembourg. Both his father and grandfather were painters, and his elder brother, Antoine Ferdinand, was an interior decorator and scenery designer. He never had much in the way of formal education, instead leaving home at the age of 13 to earn his living as an itinerant painter, doing interior decoration, portraits, and religious commissions. Eventually, in 1782, he made his way to Paris to join his brother in painting scenery for theatres."
+        },
+        {
+          "h": "Painting career",
+          "t": "In Paris, Redouté met the botanists Charles Louis L'Héritier de Brutelle and René Desfontaines, who steered him towards botanical illustration, a rapidly growing discipline. L'Héritier became his instructor, teaching him to dissect flowers and portray their specific characteristics with precision. L'Heritier also introduced Redouté to members of the court at Versailles, following which Marie Antoinette became his patron. Redouté eventually received the title of Draughtsman and Painter to the Queen's Cabinet.\nCheveau, a Parisian dealer, brought the young artist to the attention of the botanical artist Gerard van Spaendonck at the Jardin du Roi, which became the Jardin des plantes of the National Museum of Natural History, France in 1793, after the Revolution. Van Spaendonck became another of Redouté's teachers, especially influencing his handling of watercolour.\nIn 1786, Redouté began to work at the National Museum of Natural History cataloguing the collections of flora and fauna and participating in botanical expeditions. In 1787, he left France to study plants at the Royal Botanic Gardens, Kew near London, returning the following year."
+        },
+        {
+          "h": "Later career and legacy",
+          "t": "After Empress Joséphine's death (1814), Redouté had some difficult years until he was appointed a master of draughtsmanship for the National Museum of Natural History in 1822. In 1824, he gave some drawing classes at the museum. Many of his pupils were aristocrats or royalty. He became a Chevalier of the Legion of Honour in 1825. Although particularly renowned for his botanical exploration of roses and lilies, he thereafter produced paintings purely for aesthetic value.\nRedouté taught and painted up to the day he died of a stroke on 19 or 20 June 1840. He was survived by his wife, Marie-Marte Gobert, whom he married in 1786, and their two daughters. He was interred in Père Lachaise Cemetery. A Brussels school bears his name: the Institut Redouté-Peiffer in Anderlecht.\nMost of the Les Liliacées watercolours went from the Empress Joséphine to her son from her first marriage Eugène de Beauharnais."
+        },
+        {
+          "h": "Principal works",
+          "t": "Geraniologia,, ed. Petri-Francisci Didot (1787–88)\nTraité des arbres et arbustes que l'on cultive en France, par Duhamel. Nouvelle édition, avec des figures, d'après les dessins de P. J. Redouté, 7 vols. (1800–1819)\nLes Liliacées, 8 vols. (1802–1816); Taschen America (2000) ISBN 3-8228-6407-2; SCD, University of Strasbourg. (1802–1816) On line.\nLes Roses, 3 vols. (1817–1824); French & European Pubns (1954) ISBN 0-320-05904-9; Pierre-Joseph Redoute, Sandra Raphael (Narrator), Ian Jackson (Translator), CD-ROM Octavo (2002) ISBN 1-891788-28-0; NYPL On Line. or Rare Book Room Archived 23 April 2016 at the Wayback Machine (1817–1824 from Library of Congress) or Rare Book Room Archived 21 March 2016 at the Wayback Machine (1817 from The Warnock Library).  Taschen has also published this as part of its 25th Anniversary series.\nRedouté, Pierre-Joseph; with Candolle, Augustin Pyramus (1790). Plantes grasses. Levrault. Archived from the original on 6 December 2008.\nChoix des plus belles fleurs et de quelques branches des plus beaux fruits. Dédié à LL. AA. RR."
+        },
+        {
+          "h": "Literature",
+          "t": "Blunt, Wilfrid; Stearn, William T. (1994) [1950]. \"The Art of Botanical Illustration\". The Age of Redouté. London: Collins. pp. 173–183. ISBN 0-486-27265-6. Publisher 2 - Dover Publications.\nDierkens, Alain; Lawalrée, Andre; Duvosquel, Jean-Marie (1996). Pierre-Joseph Redouté, 1759–1840: La Famille, L'Oeuvre, (\"Pierre-Joseph Redouté, 1759–150: his life and works\"). Saint-Hubert, Belgium: Centre Pierre-Joseph Redouté. ISBN 2-87193-238-7.\nRedouté, Pierre-Joseph. \"Choix des Plus Belles Fleurs\". Octavo Editions. Archived from the original on 5 August 2010. Retrieved 27 July 2010. CD-ROM\nRidge, Antonia (1974). The Man Who Painted Roses: Story of Pierre-Joseph Redoute. Faber and Faber. ISBN 978-0571105540."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-pierre-louis-pierson": {
     "qid": "Q3383295",
     "facts": {
@@ -122419,6 +123735,46 @@
     "en_title": "Pieter van den Bosch (painter)",
     "fetched": "2026-12-09"
   },
+  "a-pieter-van-der-heyden": {
+    "qid": "Q2094287",
+    "facts": {
+      "birth": "1530",
+      "death": "1572",
+      "birthplace": "안트베르펜",
+      "deathplace": "Berchem",
+      "birth_coord": "Point(4.399722222 51.221111111)",
+      "death_coord": "Point(4.4214 51.1931)",
+      "genres": [
+        "역사화"
+      ],
+      "occupations": [
+        "판화가",
+        "동판화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pieter_van_der_Heyden-Signature-b01718s.jpg/500px-Pieter_van_der_Heyden-Signature-b01718s.jpg",
+    "ko_title": "",
+    "en_title": "Pieter van der Heyden",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Pieter van der Heyden",
+      "url": "https://en.wikipedia.org/wiki/Pieter_van_der_Heyden",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Pieter van der Heyden (c. 1530 - after March 1572) was a Flemish printmaker who is known for his reproductive engravings after works by leading Flemish painters and designers of the 16th century."
+        },
+        {
+          "h": "Life and work",
+          "t": "It is believed the artist was born in Antwerp in about 1530. It is not known with whom he trained. He received commissions from the leading Antwerp publisher Hieronymus Cock. He made engravings after the paintings of famous Flemish painters of the previous generation as well as contemporary artists such as Hieronymus Bosch, Pieter Bruegel the Elder, Frans Floris and Lambert Lombard.  He also worked after the original designs made by contemporary artists such as Pieter Bruegel and Hans Bol for the publishing projects of Hieronymus Cock. An example is the project of four prints representing the four seasons, originally started by Bruegel as a project for Hieronymus Cock.  Bruegel had revived the medieval tradition of depicting the four seasons with his monumental series of the months painted in 1565.  When Bruegel died in 1569, he had only completed the designs for Spring and Summer.  Hieronymus Cock then commissioned Bol to make designs for Autumn and Winter. The set of four prints were engraved by Pieter van der Heyden and published by Cock in 1570.\nPieter van der Heyden was from 1556 onwards one of the primary engravers of the work of Pieter Bruegel the Elder."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-pieter-van-der-werff": {
     "wiki_fetched": "2026-12-04",
     "qid": "Q768520",
@@ -124040,6 +125396,10 @@
       ]
     },
     "wiki_fetched": "2026-12-01"
+  },
+  "a-rachamim-shaul": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-rachel-ruysch": {
     "wiki": {
@@ -128239,6 +129599,10 @@
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-04"
   },
+  "a-saint-jean-du-desert": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
+  },
   "a-sakai-hoitsu": {
     "qid": "Q3469342",
     "facts": {
@@ -128294,6 +129658,32 @@
       ]
     },
     "wiki_fetched": "2026-12-01"
+  },
+  "a-sakai-oho": {
+    "qid": "Q11644287",
+    "facts": {
+      "birth": "1808",
+      "death": "1841-09-08",
+      "birthplace": "이치가야",
+      "birth_coord": "Point(139.73768 35.68714)",
+      "nationality": [
+        "에도 막부"
+      ],
+      "movements": [
+        "린파"
+      ],
+      "occupations": [
+        "예술가",
+        "화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Fans_by_Sakai_Oho_%281808-1841%29%2C_view_1%2C_Edo_period%2C_19th_century%2C_color_on_gold-leafed_paper_-_Tokyo_National_Museum_-_DSC05954.JPG/1280px-Fans_by_Sakai_Oho_%281808-1841%29%2C_view_1%2C_Edo_period%2C_19th_century%2C_color_on_gold-leafed_paper_-_Tokyo_National_Museum_-_DSC05954.JPG",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Fans%20by%20Sakai%20Oho%20%281808-1841%29%2C%20view%201%2C%20Edo%20period%2C%2019th%20century%2C%20color%20on%20gold-leafed%20paper%20-%20Tokyo%20National%20Museum%20-%20DSC05954.JPG",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "",
+    "fetched": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-sakaki-hyakusen": {
     "wiki_fetched": "2026-12-10",
@@ -132784,7 +134174,7 @@
   },
   "a-spanish-painter": {
     "miss": "9999-12-31",
-    "wiki_fetched": "2026-12-12"
+    "wiki_fetched": "2026-12-13"
   },
   "a-spelmansrorelsen-1973": {
     "miss": "2026-12-05",
@@ -132865,6 +134255,10 @@
     "ko_title": "",
     "en_title": "",
     "fetched": "2026-12-06"
+  },
+  "a-spiegel-moritz-fot": {
+    "miss": "2026-12-13",
+    "wiki_fetched": "2026-12-13"
   },
   "a-spinello-aretino": {
     "qid": "Q287934",
@@ -136248,6 +137642,58 @@
     },
     "wiki_fetched": "2026-12-01"
   },
+  "a-thomas-girtin": {
+    "qid": "Q714243",
+    "facts": {
+      "birth": "1775-02-18",
+      "death": "1802-11-09",
+      "birthplace": "서더크",
+      "deathplace": "런던",
+      "birth_coord": "Point(-0.0901 51.4988)",
+      "death_coord": "Point(-0.1275 51.507222222)",
+      "nationality": [
+        "그레이트브리튼 아일랜드 연합왕국",
+        "그레이트브리튼 왕국",
+        "영국"
+      ],
+      "occupations": [
+        "화가",
+        "그래픽 예술가",
+        "에칭화가",
+        "시각 예술가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Thomas_Girtin_%281775-1802%29_by_Henry_Edridge.jpg/1280px-Thomas_Girtin_%281775-1802%29_by_Henry_Edridge.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Girtin%20%281775-1802%29%20by%20Henry%20Edridge.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Thomas Girtin",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Thomas Girtin",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Girtin",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Thomas Girtin (18 February 1775 – 9 November 1802) was an English watercolourist and etcher. A friend and rival of J. M. W. Turner, Girtin played a key role in establishing watercolour as a reputable art form."
+        },
+        {
+          "h": "Life",
+          "t": "Thomas Girtin was born in Southwark, London, the son of a wealthy brushmaker of Huguenot descent. His father died while he was a child, and his mother then married a Mr Vaughan, a pattern-draughtsman. Girtin learnt drawing as a boy (attending classes with Thomas Malton), and was apprenticed to the topographical watercolourist  Edward Dayes. Girtin is believed to have served out his seven-year term, although there are unconfirmed reports of clashes between master and apprentice, and even that Dayes had Girtin imprisoned as a refractory apprentice. Dayes did not appreciate his pupil's talent, and he was to write dismissively of Girtin after his death.\nWhile a teenager, Girtin became friends with the young J. M. W. Turner. The boys were employed to colour prints with watercolours. Girtin exhibited at the Royal Academy from 1794. His architectural and topographical sketches and drawings established his reputation, his use of watercolour for landscapes being such as to give him the credit of having created Romantic watercolour painting. He went on sketching tours, visiting the north of England, North Wales and the West Country."
+        },
+        {
+          "h": "Style and technique",
+          "t": "Girtin's early landscapes are akin to 18th-century topographical sketches, but in later years he developed a bolder, more spacious, romantic style, which had a lasting influence on English painting. The scenery of the north encouraged him to create a new watercolour palette of warm browns, slate greys, indigo and purple. He abandoned the practice of undershadowing in grey wash and then adding pastel patches of colour, in favour of broad washes of strong colour, and experimented with the use of pen, brown ink and varnish to add richer tones. Girtin's early death reportedly caused Turner to remark, \"Had Tom Girtin lived I should have starved.\" His most celebrated work, much admired by Turner, was The White House at Chelsea (1800)."
+        },
+        {
+          "h": "Exhibitions and retrospectives",
+          "t": "The British Museum  and the Victoria and Albert Museum have collections of Girtin's works. The British Museum was given watercolours by the collector Chambers Hall. In July 2002 Tate Britain organised an exhibition, Thomas Girtin: The Art of Watercolour which aimed to \"reveal his technical genius\". An online catalogue raisonné of the artist, edited by Greg Smith, was published by the Paul Mellon Centre for Studies in British Art in 2022."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-thomas-h-johnson": {
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-11"
@@ -136625,6 +138071,51 @@
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-07"
   },
+  "a-thomas-nast": {
+    "qid": "Q214957",
+    "facts": {
+      "birth": "1840-09-27",
+      "death": "1902-12-07",
+      "birthplace": "란다우인데어팔츠",
+      "deathplace": "과야킬",
+      "birth_coord": "Point(8.123055555 49.199444444)",
+      "death_coord": "Point(-79.8875 -2.19)",
+      "nationality": [
+        "바이에른 왕국",
+        "미국"
+      ],
+      "occupations": [
+        "예술가",
+        "화가",
+        "삽화가",
+        "총영사",
+        "언론인",
+        "데생화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Thomas_H_Nast.jpg/1280px-Thomas_H_Nast.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20H%20Nast.jpg",
+    "sig": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Appletons_Nast_Thomas_signature.svg/500px-Appletons_Nast_Thomas_signature.svg.png",
+    "ko_title": "토머스 내스트",
+    "en_title": "Thomas Nast",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "ko",
+      "title": "토머스 내스트",
+      "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A8%B8%EC%8A%A4_%EB%82%B4%EC%8A%A4%ED%8A%B8",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "토머스 내스트(Thomas Nast, 1840년 9월 27일 – 1902년 12월 7일)는 독일 태생의 미국 캐리커쳐리스이자 미국 카툰의 아버지로 간주되는 시사 만화가이다. 그는 보스 트위드와 태머니 홀 정치 기계의 채찍이었다. 그의 유명한 작품들 중에는 현대판 산타클로스와 공화당의 정치적 상징으로서 코끼리 심벌이 있다. 대중의 믿음과는 반대로, 내스트는 그의 예술작품에서 널리 사용하긴 했지만 엉클 샘(미국 사람을 상징하는 남성 의인화), 컬럼비아(미국적 가치를 나타낸 여성 의인화) 또는 민주당 당나귀는 그가 창작한 것은 아니었다. 내스트는 《하퍼스 위클리》에서 1859년부터 1860년까지 그리고 1862년부터 1886년까지 일했다."
+        },
+        {
+          "h": "어린 시절",
+          "t": "내스트는 독일 바이에른 왕국 팔츠 지역 란다우인데어팔츠의 천막에서 아폴로니아와 요셉 토마스 내스트의 막내 아들로 태어났다. 그는 앤디라는 이름의 누이가 있었고, 다른 두 명의 형제들은 그가 태어나기도 전에 죽었다. 바바리안 제9연대 밴드에서 트롬본을 연주했던 그의 아버지는 바바리안 정부와 불화를 하게 만든 정치적 신념을 가지고 있었다. 1846년, 요셉 내스트는 란다우를 떠났다. 프랑스 군함에 징발되어서 미국 배 위에 배치되게 된다. 그는 아내와 자식들은 뉴욕 시로 보냈고, 1850년 말에 그곳에서 합류했다.내스트는 뉴욕 시에 있는 학교에 6살의 나이에 입학하여 14살 때 졸업을 하였다. 수업은 형편없었지만, 그림을 그리겠다는 열정만은 어린 나이 때부터 대단하였다. 1854년에, 약 1년의 공부를 위해 알프레드 프레드릭스와 테어도어 카우프만과 함께 등록했다. 그곳에서 국립 디자인 학교를 다닌다. 1856년에 그는 프랭크 레슬리의 일러스트레이티드 뉴스페이퍼를 위해 도제 생활을 하였다. 그의 그림은 1859년 5월 18일 하퍼스 위클리에서 최초로 등장한 것처럼 보인다."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
+  },
   "a-thomas-nast-27-sep-1840-7-dec-1902": {
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-03"
@@ -136828,7 +138319,7 @@
   },
   "a-thomas-stevens": {
     "miss": "9999-12-31",
-    "wiki_fetched": "2026-12-12"
+    "wiki_fetched": "2026-12-13"
   },
   "a-thomas-stothard": {
     "wiki_fetched": "2026-12-03",
@@ -143548,6 +145039,58 @@
     "ko_title": "",
     "en_title": "Willem Cornelisz Duyster",
     "fetched": "2026-12-09"
+  },
+  "a-willem-de-heusch": {
+    "qid": "Q2005598",
+    "facts": {
+      "birth": "1612-09-01",
+      "death": "1692-03-01",
+      "birthplace": "위트레흐트",
+      "deathplace": "위트레흐트",
+      "birth_coord": "Point(5.121666666 52.090833333)",
+      "death_coord": "Point(5.121666666 52.090833333)",
+      "nationality": [
+        "네덜란드 공화국"
+      ],
+      "genres": [
+        "풍경화"
+      ],
+      "teachers": [
+        "얀 디르크스 봇"
+      ],
+      "occupations": [
+        "예술가",
+        "화가",
+        "판화가",
+        "데생화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Willem de Heusch",
+    "fetched": "2026-12-13",
+    "wiki": {
+      "lang": "en",
+      "title": "Willem de Heusch",
+      "url": "https://en.wikipedia.org/wiki/Willem_de_Heusch",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Willem (or Guilliam) de Heusch (c. 1625 – 9 March 1692 (buried)) was a Dutch landscape painter and engraver."
+        },
+        {
+          "h": "Life",
+          "t": "Very little is known about de Heusch's life and training.  De Heusch was born and died in Utrecht.  He likely studied with Jan Both as he later painted entirely in Both's style.\nNothing certain is recorded of him except that he presided over the gild of Utrecht, whilst Cornelis Poelenburg, Jan Both and Jan Weenix formed the council of that body, in 1649.\nOne pupil of de Heusch in Utrecht was his nephew, Jacob de Heusch."
+        },
+        {
+          "h": "Work",
+          "t": "His pictures are signed with the full name, beginning with a monogram combining a G (for Guilliam or Guglielmo), D and H Heusch's etchings, of which thirteen are known, are also in the character of those of Both.\nAlthough the style of Heusch is identical with that of Both, it may be that the two masters during their travels in Italy fell under the influence of Claude Lorrain, whose Arcadian art they imitated. Heusch certainly painted the same effects of evening in wide expanses of country varied by rock formations and lofty thin-leaved arborescence as Both.\nThere is little to distinguish one master from the other, except that of the two Both is perhaps the more delicate colourist. The gild of Utrecht in the middle of the 17th century was composed of artists who clung faithfully to each other. Poelemburg, who painted figures for Jan Both, did the same duty for Heusch. Sometimes Heusch sketched landscapes for the battlepieces of Molenaer.\nThe most important examples of Heusch are in the galleries of The Hague and Rotterdam, in the Belvedere at Vienna, the Städel in Frankfurt, the Louvre and the Israel Museum, Jerusalem."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-13"
   },
   "a-willem-de-poorter": {
     "wiki_fetched": "2026-12-04",
