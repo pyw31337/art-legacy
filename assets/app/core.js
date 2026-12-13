@@ -467,7 +467,7 @@
   /** 액자 배경음악 재생목록: [{title, src}] */
   async function musicQueue() {
     const m = prefs.get().music;
-    const q = BUILTIN_MUSIC.filter((x) => (m.builtin || []).includes(x.id)).map((x) => ({ title: x.title, src: BASE + x.src }));
+    const q = BUILTIN_MUSIC.filter((x) => (m.builtin || []).includes(x.id)).map((x) => ({ title: x.title, src: musicSrc(x) }));
     (m.urls || []).forEach((u) => q.push({ title: u.title || u.src, src: u.src }));
     for (const l of await localMusic.list()) { if (!(m.disabledLocal || []).includes(l.id)) q.push({ title: l.title, local: l.id }); }
     return m.shuffle ? shuffleArr(q) : q;
@@ -1025,6 +1025,8 @@
     const h = (d || new Date()).getHours();
     return MOODS.find((m) => (m.from < m.to ? h >= m.from && h < m.to : h >= m.from || h < m.to)) || MOODS[0];
   }
+  // 배경음악 곡의 실제 주소 — R2 같은 절대주소는 그대로, 저장소 안 상대경로는 BASE 를 붙인다
+  const musicSrc = (t) => (t && /^https?:/i.test(t.src || "") ? t.src : BASE + ((t && t.src) || ""));
   const musicById = (id) => BUILTIN_MUSIC.find((m) => m.id === id);
   const musicShort = (id) => { const m = musicById(id); return m ? m.title.replace(/\s*\(.*\)\s*$/, "") : ""; };
   // 사조별 작가 (facets.artists 의 id). 목록에 없는 id는 자동으로 빠진다
@@ -1106,7 +1108,7 @@
   window.LA = { errorBox, BASE, heroBackdrop, sized, imgFail, resolveSrc, focus, focalOf, cropLayout, fattr, icon, esc, qs, fmt, store, manifest, get, facets, stats, list, work, search, warmSearch, saveOffline, OFFLINE_MAX, frameUrl, workUrl, collectionUrl, img, header, footer, registerSW,
                 searchTopics, searchList, matchConcepts, todayTheme, GENRE_NAMES, ccCredit,
                 prefs, localMusic, musicQueue, BUILTIN_MUSIC,
-                MOODS, moodNow, musicById, musicShort, MOVEMENTS, THEME_GROUPS, themeGroups, seasonNow, fmtDur, dayPick, crc32 };
+                MOODS, moodNow, musicById, musicShort, musicSrc, MOVEMENTS, THEME_GROUPS, themeGroups, seasonNow, fmtDur, dayPick, crc32 };
 })();
 
 /* ==========================================================================

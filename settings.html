@@ -278,7 +278,7 @@
 
           return `
             <div class="track-card ${isPlaying ? 'is-playing' : ''}" id="card-${t.id}">
-              <div class="disc-wrapper" title="클릭하여 미리듣기" data-preview="${esc(LA.BASE + t.src)}" data-track="${t.id}">
+              <div class="disc-wrapper" title="클릭하여 미리듣기" data-preview="${esc(LA.musicSrc(t))}" data-track="${t.id}">
                 ${isLp ? `<div class="vinyl-lp" ${coverStyle}></div>` : `<div class="audio-cd"></div>`}
               </div>
               <div class="track-details">
@@ -290,7 +290,7 @@
                 ${t.story ? `<div class="track-story" title="${esc(t.story)}">${esc(t.story)}</div>` : ''}
               </div>
               <div class="track-actions">
-                <button class="icon-btn" data-preview="${esc(LA.BASE + t.src)}" data-track="${t.id}" aria-label="미리 듣기">
+                <button class="icon-btn" data-preview="${esc(LA.musicSrc(t))}" data-track="${t.id}" aria-label="미리 듣기">
                   ${icon(isPlaying ? "pause" : "play")}
                 </button>
                 <label class="toggle" title="액자 배경음악에 포함">

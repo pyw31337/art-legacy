@@ -257,7 +257,7 @@
     if (pv) {
       const t = LA.musicById(pv.dataset.pv);
       if (previewId === t.id) { preview.pause(); previewId = null; }
-      else { preview.src = LA.BASE + t.src; preview.volume = 0.6; preview.play().catch(() => {}); previewId = t.id; }
+      else { preview.src = LA.musicSrc(t); preview.volume = 0.6; preview.play().catch(() => {}); previewId = t.id; }
       renderTracks(); return;
     }
     const rm = e.target.closest("[data-rm]");
@@ -299,7 +299,7 @@
       let ids = (m.builtin || []).slice();
       if (m.shuffle) ids.sort(() => Math.random() - 0.5);
       if (rec) ids = [rec].concat(ids.filter((x) => x !== rec));
-      return ids.map((id) => LA.musicById(id)).filter(Boolean).map((t) => ({ title: LA.musicShort(t.id), src: LA.BASE + t.src }));
+      return ids.map((id) => LA.musicById(id)).filter(Boolean).map((t) => ({ title: LA.musicShort(t.id), src: LA.musicSrc(t) }));
     }
     const q = (m.urls || []).map((u) => ({ title: u.title || u.src, src: u.src }));
     for (const l of await LA.localMusic.list()) q.push({ title: l.title, local: l.id });
