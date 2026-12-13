@@ -363,10 +363,13 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
             ext = "webp" if media.is_webp(raw) else ("png" if raw[:8] == b"\x89PNG\r\n\x1a\n" else "jpg")
             orig_dst = vault.root / "originals" / "sources" / f"{wid}.{ext}"
             if not orig_dst.exists():
-                orig_dst.parent.mkdir(parents=True, exist_ok=True)
-                tmp = orig_dst.with_suffix(f".{wid}.{ext}.part")
-                tmp.write_bytes(raw)
-                tmp.replace(orig_dst)
+                try:  # 원화 보관은 편의 기능 — 외장하드 사정으로 복사가 안 돼도 이번 작품 처리는 계속한다(다음 회차에 다시 보관)
+                    orig_dst.parent.mkdir(parents=True, exist_ok=True)
+                    tmp = orig_dst.with_suffix(f".{wid}.{ext}.part")
+                    tmp.write_bytes(raw)
+                    tmp.replace(orig_dst)
+                except OSError as e:
+                    print(f"  ! 원화 보관 실패 {wid} ({type(e).__name__}: {e}) — 표시용 이미지는 그대로 저장", file=sys.stderr)
         edge = int(cfg.get("display_max_edge", 1920))
         q = int(cfg.get("display_quality", 70))
         disp, w, h = media.to_webp(raw, edge, q)
