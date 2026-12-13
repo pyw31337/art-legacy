@@ -308,5 +308,25 @@
     "n": 1,
     "at": "2026-12-13T23:19:44+00:00",
     "why": "[Errno 92] Illegal byte sequence: '/Volumes/LETS-Developer/LETS_DATA_VAULT/services/art/originals/sources/emu_PS0100301800100005200000.emu_PS0100301800100005200000.webp.part' -> '/Volumes/LETS-Develop"
+  },
+  "emu_PS0100302200200003200000": {
+    "n": 1,
+    "at": "2026-12-13T23:31:18+00:00",
+    "why": "[Errno 2] No such file or directory: '/Volumes/LETS-Developer/LETS_DATA_VAULT/services/art/originals/sources/emu_PS0100302200200003200000.emu_PS0100302200200003200000.jpg.part' -> '/Volumes/LETS-Devel"
+  },
+  "emu_PS0100303400100006600000": {
+    "n": 1,
+    "at": "2026-12-13T23:32:39+00:00",
+    "why": "[Errno 92] Illegal byte sequence: '/Volumes/LETS-Developer/LETS_DATA_VAULT/services/art/originals/sources/emu_PS0100303400100006600000.emu_PS0100303400100006600000.webp.part' -> '/Volumes/LETS-Develop"
+  },
+  "emu_PS0100304400101003100000": {
+    "n": 1,
+    "at": "2026-12-13T23:33:26+00:00",
+    "why": "[Errno 2] No such file or directory: '/Volumes/LETS-Developer/LETS_DATA_VAULT/services/art/originals/sources/emu_PS0100304400101003100000.emu_PS0100304400101003100000.jpg.part' -> '/Volumes/LETS-Devel"
+  },
+  "emu_PS0100304400101003800000": {
+    "n": 1,
+    "at": "2026-12-13T23:33:28+00:00",
+    "why": "[Errno 2] No such file or directory: '/Volumes/LETS-Developer/LETS_DATA_VAULT/services/art/originals/sources/emu_PS0100304400101003800000.emu_PS0100304400101003800000.jpg.part' -> '/Volumes/LETS-Devel"
   }
 }
