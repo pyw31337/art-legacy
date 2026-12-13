@@ -1,82 +1,36 @@
 {
-<<<<<<< HEAD
-  "built_at": "2026-12-13T23:38:04+00:00",
-  "works": 79737,
-  "photos": 38157,
-  "photos_by_source": {
-    "commons": 28588,
-    "nasa": 4648,
-=======
-  "built_at": "2026-12-13T11:25:33+00:00",
-  "works": 88917,
-  "photos": 39001,
+  "built_at": "2026-12-13T23:56:59+00:00",
+  "works": 89172,
+  "photos": 39151,
   "photos_by_source": {
     "commons": 28733,
-    "nasa": 5344,
->>>>>>> origin/main
+    "nasa": 5494,
     "unsplash": 4605,
     "nps": 319
   },
   "photos_by_tier": {
     "0": 9219,
-<<<<<<< HEAD
-    "1": 4870,
-    "2": 22707,
-    "3": 1361
-  },
-  "with_korean_docent": 11272,
-  "with_wikipedia": 949,
-  "with_voice_audio": 113,
-  "with_videos": 9761,
-  "images_on_r2": 64475,
-  "images_on_r2_original": 56146,
-  "museums": 183,
-  "artists": 5068,
-  "themes": 76,
-  "by_genre": {
-    "modern": 10183,
-    "painting": 38298,
-    "sculpture": 1525,
-    "print": 3849,
-    "object": 20977,
-    "photo_art": 4905,
-    "photo": 36836,
-    "contemporary": 1321
-  },
-  "museums_50plus": 148,
-  "topics": 119,
-  "by_source": {
-    "curated": 33,
-    "wd": 26620,
-    "cma": 4878,
-    "aic": 2609,
-    "met": 12252,
-    "nga": 5429,
-    "eu": 6000,
-    "si": 6000,
-    "emu": 15600,
-=======
-    "1": 5569,
+    "1": 5719,
     "2": 22842,
     "3": 1371
   },
   "with_korean_docent": 15384,
   "with_wikipedia": 953,
-  "with_voice_audio": 138,
-  "with_videos": 9936,
-  "images_on_r2": 72054,
-  "images_on_r2_original": 63725,
+  "with_voice_audio": 130,
+  "with_videos": 9956,
+  "images_on_r2": 72097,
+  "images_on_r2_original": 63768,
   "museums": 195,
-  "artists": 5346,
+  "artists": 5348,
   "themes": 76,
   "by_genre": {
-    "modern": 10648,
-    "painting": 39510,
-    "sculpture": 1596,
-    "print": 4656,
-    "object": 27442,
-    "photo_art": 5065,
-    "photo": 37680,
+    "modern": 10649,
+    "painting": 39512,
+    "sculpture": 1614,
+    "print": 4727,
+    "object": 27595,
+    "photo_art": 5075,
+    "photo": 37830,
     "contemporary": 1321
   },
   "museums_50plus": 153,
@@ -86,108 +40,50 @@
     "wd": 27097,
     "cma": 4878,
     "aic": 2609,
-    "met": 13601,
+    "met": 13856,
     "nga": 5429,
     "eu": 6600,
     "si": 6600,
     "emu": 21754,
->>>>>>> origin/main
     "cm": 316
   },
   "by_rights": {
     "curated": 33,
-<<<<<<< HEAD
-    "open": 5018,
-    "cc0": 29630,
-    "pd": 29454,
-    "kogl": 15602
-=======
     "open": 5337,
-    "cc0": 31790,
+    "cc0": 32045,
     "pd": 30001,
     "kogl": 21756
->>>>>>> origin/main
   },
   "highlights": 633,
   "highlights_unverified": 0,
-<<<<<<< HEAD
-  "objects": 22502,
-  "major_museums": 148,
-  "palettes": 2518,
-  "excluded_unverified": true,
-  "last_collect": {
-    "node": "ci",
-    "started_at": "2026-12-11T13:08:34+00:00",
-=======
-  "objects": 29038,
+  "objects": 29209,
   "major_museums": 153,
   "palettes": 3042,
   "excluded_unverified": true,
   "last_collect": {
     "node": "home-imac",
-    "started_at": "2026-12-13T09:22:02+00:00",
->>>>>>> origin/main
+    "started_at": "2026-12-13T23:22:07+00:00",
     "sources": {
       "aic": {
         "status": "success",
         "new": 0,
-<<<<<<< HEAD
-        "seconds": 11.4
-=======
-        "seconds": 28.6
->>>>>>> origin/main
+        "seconds": 30.0
       },
       "cma": {
         "status": "success",
         "new": 0,
-<<<<<<< HEAD
-        "seconds": 91.6
-      },
-      "nga": {
-        "status": "success",
-        "new": 0,
-        "seconds": 0.0
-      },
-      "si": {
-        "status": "success",
-        "new": 150,
-        "seconds": 5.1
-      },
-      "eu": {
-        "status": "success",
-        "new": 150,
-        "seconds": 2.6
+        "seconds": 166.4
       },
       "met": {
         "status": "partial",
-        "new": 75,
-        "seconds": 285.3,
-        "errors": 10,
-        "error": "요청 실패 10회 (403 차단 8회)"
-      },
-      "wd": {
-        "status": "success",
-        "new": 150,
-        "seconds": 253.9
+        "new": 42,
+        "seconds": 302.2,
+        "errors": 41,
+        "error": "요청 실패 41회 (403 차단 7회)"
       }
     },
-    "finished_at": "2026-12-11T13:19:24+00:00",
-    "total_new": 525,
-    "catalog_total": 79170
-=======
-        "seconds": 61.1
-      },
-      "met": {
-        "status": "partial",
-        "new": 50,
-        "seconds": 311.2,
-        "errors": 36,
-        "error": "요청 실패 36회 (403 차단 5회)"
-      }
-    },
-    "finished_at": "2026-12-13T09:28:43+00:00",
-    "total_new": 50,
-    "catalog_total": 87640
->>>>>>> origin/main
+    "finished_at": "2026-12-13T23:30:25+00:00",
+    "total_new": 42,
+    "catalog_total": 89833
   }
 }
