@@ -843,6 +843,9 @@
     const onScroll = () => h.classList.toggle("is-scrolled", scrollY > (opts.overlay ? 60 : 4));
     addEventListener("scroll", onScroll, { passive: true });
     onScroll();
+    /* 이 화면은 머리말에 자체 검색(.la-search)과 하단 '내 액자' 탭이 있다.
+       통합 계정 바가 검색·마이페이지를 또 그리면 같은 입구가 둘이 된다(2026-12-13). */
+    document.documentElement.setAttribute("data-lets-nosearch", "");
     const tb = document.createElement("nav");
     tb.className = "la-tabbar";
     tb.setAttribute("aria-label", "하단 메뉴");
