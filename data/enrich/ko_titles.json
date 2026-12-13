@@ -3998,7 +3998,44 @@
     "a-pieter-gerardus-van-os": "Q2017560",
     "a-sir-francis-seymour-haden": "Q946578",
     "a-vincenzo-carducci": "Q369521",
-    "a-william-harry-warren-bicknell": "Q22002308"
+    "a-william-harry-warren-bicknell": "Q22002308",
+    "a-e03aeca33b": "Q10310975",
+    "a-joachim-tielke": "Q108461",
+    "a-a5ee30f713": "Q12613059",
+    "a-2292582fcc": "Q12618770",
+    "a-27c443d989": "Q16069496",
+    "a-91b9bebaae": "Q16181911",
+    "a-charles-james-richardson": "Q18783588",
+    "a-pieter-van-der-heyden": "Q2094287",
+    "a-ludwigsburg-porcelain-manufactory": "Q2105490",
+    "a-jan-van-huchtenburgh": "Q324288",
+    "a-pedro-duque-cornejo": "Q3821455",
+    "a-gerrit-jan-michaelis": "Q474158",
+    "a-pierre-joseph-redoute": "Q551638",
+    "a-horatio-ross": "Q5902774",
+    "a-heinrich-aldegrever": "Q62514",
+    "a-99941dabb1": "Q85975156",
+    "a-03dbfbcdb6": "Q4312720",
+    "a-arnold-wiltz": "Q21704661",
+    "a-b63c3c1093": "Q106778909",
+    "a-balthasar-anton-dunker": "Q325117",
+    "a-bertha-e-perrie": "Q21481346",
+    "a-bolton-brown": "Q4940144",
+    "a-cb1bc35cee": "Q16173050",
+    "a-charles-turner": "Q5083052",
+    "a-eleanor-harris": "Q20981193",
+    "a-jan-de-bisschop": "Q12053160",
+    "a-jan-hulswit": "Q18564346",
+    "a-john-l-magee": "Q23892583",
+    "a-kano-seisenin": "Q11571495",
+    "a-kawabata-gyokusho": "Q11479106",
+    "a-lucas-gassel": "Q1873074",
+    "a-niccolo-vicentino": "Q5565479",
+    "a-oliver-ingraham-lay": "Q19917967",
+    "a-sakai-oho": "Q11644287",
+    "a-thomas-girtin": "Q714243",
+    "a-thomas-nast": "Q214957",
+    "a-willem-de-heusch": "Q2005598"
   },
   "works": {
     "a-auguste-renoir": [
@@ -62923,7 +62960,113 @@
     "a-5bb634bd5d": [],
     "a-frances-flora-bond-palmer": [],
     "a-peeter-van-der-borcht": [],
-    "a-johann-gottfried-schadow": []
+    "a-johann-gottfried-schadow": [],
+    "a-99941dabb1": [],
+    "a-2292582fcc": [
+      [
+        "Portrait of Choi Ik-hyeon",
+        [
+          "최익현 초상"
+        ],
+        {
+          "ko": "국립제주박물관",
+          "en": "Jeju National Museum",
+          "qid": "Q6176560"
+        }
+      ],
+      [
+        "Portrait of King Yeongjo",
+        [
+          "영조 어진"
+        ],
+        {
+          "ko": "국립고궁박물관",
+          "en": "National Palace Museum of Korea",
+          "qid": "Q335998"
+        }
+      ],
+      [
+        "Unnangjasang",
+        [
+          "운낭자상"
+        ],
+        {
+          "ko": "국립중앙박물관",
+          "en": "National Museum of Korea",
+          "qid": "Q494407"
+        }
+      ]
+    ],
+    "a-27c443d989": [],
+    "a-horatio-ross": [],
+    "a-91b9bebaae": [
+      [
+        "Portrait of King Yeongjo",
+        [
+          "영조 어진"
+        ],
+        {
+          "ko": "국립고궁박물관",
+          "en": "National Palace Museum of Korea",
+          "qid": "Q335998"
+        }
+      ]
+    ],
+    "a-jan-van-huchtenburgh": [],
+    "a-a5ee30f713": [],
+    "a-b63c3c1093": [],
+    "a-e03aeca33b": [
+      [
+        "",
+        [
+          "백악춘효"
+        ],
+        {
+          "ko": "국립중앙박물관",
+          "en": "National Museum of Korea",
+          "qid": "Q494407"
+        }
+      ]
+    ],
+    "a-niccolo-vicentino": [],
+    "a-gerrit-jan-michaelis": [],
+    "a-jan-hulswit": [],
+    "a-charles-turner": [],
+    "a-pierre-joseph-redoute": [],
+    "a-kano-seisenin": [],
+    "a-thomas-girtin": [],
+    "a-joachim-tielke": [],
+    "a-ludwigsburg-porcelain-manufactory": [],
+    "a-pedro-duque-cornejo": [],
+    "a-heinrich-aldegrever": [],
+    "a-charles-james-richardson": [],
+    "a-pieter-van-der-heyden": [],
+    "a-cb1bc35cee": [],
+    "a-sakai-oho": [],
+    "a-arnold-wiltz": [],
+    "a-bertha-e-perrie": [],
+    "a-eleanor-harris": [],
+    "a-bolton-brown": [],
+    "a-john-l-magee": [],
+    "a-oliver-ingraham-lay": [
+      [
+        "Winslow Homer",
+        [
+          "윈즐로 호머"
+        ],
+        {
+          "en": "National Academy of Design",
+          "qid": "Q502218"
+        }
+      ]
+    ],
+    "a-balthasar-anton-dunker": [],
+    "a-kawabata-gyokusho": [],
+    "a-willem-de-heusch": [],
+    "a-03dbfbcdb6": [],
+    "a-lucas-gassel": [],
+    "a-jan-de-bisschop": [],
+    "a-thomas-nast": []
   },
   "fetched": {
     "a-auguste-renoir": "2026-12-03",
@@ -66924,6 +67067,43 @@
     "a-5bb634bd5d": "2026-12-12",
     "a-frances-flora-bond-palmer": "2026-12-12",
     "a-peeter-van-der-borcht": "2026-12-12",
-    "a-johann-gottfried-schadow": "2026-12-12"
+    "a-johann-gottfried-schadow": "2026-12-12",
+    "a-99941dabb1": "2026-12-13",
+    "a-2292582fcc": "2026-12-13",
+    "a-27c443d989": "2026-12-13",
+    "a-horatio-ross": "2026-12-13",
+    "a-91b9bebaae": "2026-12-13",
+    "a-jan-van-huchtenburgh": "2026-12-13",
+    "a-a5ee30f713": "2026-12-13",
+    "a-b63c3c1093": "2026-12-13",
+    "a-e03aeca33b": "2026-12-13",
+    "a-niccolo-vicentino": "2026-12-13",
+    "a-gerrit-jan-michaelis": "2026-12-13",
+    "a-jan-hulswit": "2026-12-13",
+    "a-charles-turner": "2026-12-13",
+    "a-pierre-joseph-redoute": "2026-12-13",
+    "a-kano-seisenin": "2026-12-13",
+    "a-thomas-girtin": "2026-12-13",
+    "a-joachim-tielke": "2026-12-13",
+    "a-ludwigsburg-porcelain-manufactory": "2026-12-13",
+    "a-pedro-duque-cornejo": "2026-12-13",
+    "a-heinrich-aldegrever": "2026-12-13",
+    "a-charles-james-richardson": "2026-12-13",
+    "a-pieter-van-der-heyden": "2026-12-13",
+    "a-cb1bc35cee": "2026-12-13",
+    "a-sakai-oho": "2026-12-13",
+    "a-arnold-wiltz": "2026-12-13",
+    "a-bertha-e-perrie": "2026-12-13",
+    "a-eleanor-harris": "2026-12-13",
+    "a-bolton-brown": "2026-12-13",
+    "a-john-l-magee": "2026-12-13",
+    "a-oliver-ingraham-lay": "2026-12-13",
+    "a-balthasar-anton-dunker": "2026-12-13",
+    "a-kawabata-gyokusho": "2026-12-13",
+    "a-willem-de-heusch": "2026-12-13",
+    "a-03dbfbcdb6": "2026-12-13",
+    "a-lucas-gassel": "2026-12-13",
+    "a-jan-de-bisschop": "2026-12-13",
+    "a-thomas-nast": "2026-12-13"
   }
 }
