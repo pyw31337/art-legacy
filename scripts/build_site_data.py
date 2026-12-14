@@ -56,6 +56,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from lib import catalog as cat_lib  # noqa: E402
 from lib.r2 import public_url  # noqa: E402
 from lib.blurb import short_blurb  # noqa: E402
+from lib.ko_artists import canon as ko_artist_canon  # noqa: E402
 from collect.photo_collector import PHOTO_THEMES  # noqa: E402
 from lib import unified  # noqa: E402
 PHOTO_THEME_NAMES = {t[0]: (t[1], t[2]) for t in PHOTO_THEMES}
@@ -688,6 +689,9 @@ def main():
         w["year_n"] = year_num(w.get("year"))
         w["artist"] = clean(w.get("artist")) or w.get("artist") or ""   # 원천 작가명의 &middot; 같은 엔티티
         w["artist_en"] = clean(w.get("artist_en")) or w.get("artist_en") or ""
+        _c = ko_artist_canon(w["artist"])
+        if _c:  # 출처마다 다른 한국 화가 표기를 한 작가로 모은다
+            w["artist"], w["artist_en"] = _c
         name_key = w["artist_en"] or w["artist"]
         w["artist_id"] = None if is_unknown(name_key) or is_unknown(w["artist"]) else ("a-" + (slug(name_key) or hashlib.md5(name_key.encode()).hexdigest()[:10]))
         themes = classify(w, w.get("tags", ""))
