@@ -1,36 +1,36 @@
 {
-  "built_at": "2026-12-13T23:56:59+00:00",
-  "works": 89172,
-  "photos": 39151,
+  "built_at": "2026-12-14T05:05:12+00:00",
+  "works": 89251,
+  "photos": 39211,
   "photos_by_source": {
     "commons": 28733,
-    "nasa": 5494,
+    "nasa": 5554,
     "unsplash": 4605,
     "nps": 319
   },
   "photos_by_tier": {
     "0": 9219,
-    "1": 5719,
+    "1": 5779,
     "2": 22842,
     "3": 1371
   },
   "with_korean_docent": 15384,
   "with_wikipedia": 953,
-  "with_voice_audio": 130,
-  "with_videos": 9956,
-  "images_on_r2": 72097,
+  "with_voice_audio": 132,
+  "with_videos": 9963,
+  "images_on_r2": 72133,
   "images_on_r2_original": 63768,
   "museums": 195,
-  "artists": 5348,
+  "artists": 5352,
   "themes": 76,
   "by_genre": {
     "modern": 10649,
-    "painting": 39512,
-    "sculpture": 1614,
-    "print": 4727,
-    "object": 27595,
-    "photo_art": 5075,
-    "photo": 37830,
+    "painting": 39518,
+    "sculpture": 1616,
+    "print": 4771,
+    "object": 27616,
+    "photo_art": 5081,
+    "photo": 37890,
     "contemporary": 1321
   },
   "museums_50plus": 153,
@@ -40,7 +40,7 @@
     "wd": 27097,
     "cma": 4878,
     "aic": 2609,
-    "met": 13856,
+    "met": 13935,
     "nga": 5429,
     "eu": 6600,
     "si": 6600,
@@ -50,40 +50,40 @@
   "by_rights": {
     "curated": 33,
     "open": 5337,
-    "cc0": 32045,
+    "cc0": 32124,
     "pd": 30001,
     "kogl": 21756
   },
   "highlights": 633,
   "highlights_unverified": 0,
-  "objects": 29209,
+  "objects": 29232,
   "major_museums": 153,
   "palettes": 3042,
   "excluded_unverified": true,
   "last_collect": {
     "node": "home-imac",
-    "started_at": "2026-12-13T23:22:07+00:00",
+    "started_at": "2026-12-14T03:22:06+00:00",
     "sources": {
       "aic": {
         "status": "success",
         "new": 0,
-        "seconds": 30.0
+        "seconds": 30.6
       },
       "cma": {
         "status": "success",
         "new": 0,
-        "seconds": 166.4
+        "seconds": 169.1
       },
       "met": {
         "status": "partial",
-        "new": 42,
-        "seconds": 302.2,
-        "errors": 41,
-        "error": "요청 실패 41회 (403 차단 7회)"
+        "new": 29,
+        "seconds": 333.2,
+        "errors": 46,
+        "error": "요청 실패 46회 (403 차단 5회)"
       }
     },
-    "finished_at": "2026-12-13T23:30:25+00:00",
-    "total_new": 42,
-    "catalog_total": 89833
+    "finished_at": "2026-12-14T03:30:59+00:00",
+    "total_new": 29,
+    "catalog_total": 89912
   }
 }
