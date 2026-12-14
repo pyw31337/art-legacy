@@ -192728,6 +192728,2912 @@
           "museumName3": "다산박물관"
         }
       ]
+    },
+    "윤정기": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100304000100415900000",
+          "name": "동환록",
+          "nameKr": "동환록",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "원주역사박물관",
+          "museumName3": "원주"
+        },
+        {
+          "id": "PS0100310900100052900000",
+          "name": "방산유고(舫山遺稿) 권1,2",
+          "nameKr": "방산유고(舫山遺稿) 권1,2",
+          "author": "윤정기(尹廷琦)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100053000000",
+          "name": "방산유고(舫山遺稿) 권3",
+          "nameKr": "방산유고(舫山遺稿) 권3",
+          "author": "윤정기(尹廷琦)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100053100000",
+          "name": "동환록 원형(東寰錄 元亨)",
+          "nameKr": "동환록 원형(東寰錄 元亨)",
+          "author": "윤정기(尹廷琦)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100053200000",
+          "name": "동환록 이정(東寰錄 利貞)",
+          "nameKr": "동환록 이정(東寰錄 利貞)",
+          "author": "윤정기(尹廷琦)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100324400100001000000",
+          "name": "동환록",
+          "nameKr": "동환록",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100001500000",
+          "name": "윤정기 간찰2",
+          "nameKr": "윤정기 간찰2",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100001600000",
+          "name": "윤정기 간찰3",
+          "nameKr": "윤정기 간찰3",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100001900000",
+          "name": "윤정기 병풍",
+          "nameKr": "윤정기 병풍",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100002900000",
+          "name": "쾌설당첩",
+          "nameKr": "쾌설당첩",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100003100000",
+          "name": "윤정기 간찰1",
+          "nameKr": "윤정기 간찰1",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100003800000",
+          "name": "윤정기 병풍2",
+          "nameKr": "윤정기 병풍2",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100004000000",
+          "name": "방산 윤정기 병풍",
+          "nameKr": "방산 윤정기 병풍",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100007300000",
+          "name": "윤정기 지두서",
+          "nameKr": "윤정기 지두서",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100007400000",
+          "name": "윤정기 예서",
+          "nameKr": "윤정기 예서",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100007500000",
+          "name": "윤정기 묵화",
+          "nameKr": "윤정기 묵화",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100007600000",
+          "name": "윤정기 묵화",
+          "nameKr": "윤정기 묵화",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100007700000",
+          "name": "아학편",
+          "nameKr": "아학편",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100008600000",
+          "name": "방산 윤정기 10폭 병풍",
+          "nameKr": "방산 윤정기 10폭 병풍",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012300000",
+          "name": "윤정기 병풍",
+          "nameKr": "윤정기 병풍",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012800000",
+          "name": "윤정기 8곡병",
+          "nameKr": "윤정기 8곡병",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100331911100041100000",
+          "name": "東寰錄一二",
+          "nameKr": "동환록 권 1,2",
+          "nameCn": "東寰錄一二",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물1"
+        },
+        {
+          "id": "PS0100331911100041200000",
+          "name": "東寰錄三四",
+          "nameKr": "동환록 권 3,4",
+          "nameCn": "東寰錄三四",
+          "author": "윤정기",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물1"
+        }
+      ]
+    },
+    "이청": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100100101101980900000",
+          "name": "關聖帝君寶訓像註",
+          "nameKr": "관성제군보훈상주",
+          "nameCn": "關聖帝君寶訓像註",
+          "author": "길단(吉旦, 淸) 撰",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "신수"
+        },
+        {
+          "id": "PS0100100101101982700000",
+          "name": "金石續編",
+          "nameKr": "금석속편",
+          "nameCn": "金石續編",
+          "author": "육요휼(陸燿?, 淸) 纂",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "신수"
+        },
+        {
+          "id": "PS0100100101101988400000",
+          "name": "說文解字注",
+          "nameKr": "설문해자주",
+          "nameCn": "說文解字注",
+          "author": "단옥재(段玉裁, 淸) 注",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "신수"
+        },
+        {
+          "id": "PS0100100101101989500000",
+          "name": "評論出像水滸傳",
+          "nameKr": "평론출상수호전",
+          "nameCn": "評論出像水滸傳",
+          "author": "김성탄(金聖歎, 淸) 編",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "신수"
+        },
+        {
+          "id": "PS0100100101101990500000",
+          "name": "歷代通鑑輯覽",
+          "nameKr": "역대통감집람",
+          "nameCn": "歷代通鑑輯覽",
+          "author": "부항(傅恒, 淸) 等 受命 編",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "신수"
+        },
+        {
+          "id": "PS0100100101101991900000",
+          "name": "飮氷室自由書",
+          "nameKr": "음빙실자유서",
+          "nameCn": "飮氷室自由書",
+          "author": "량치차오(梁啓超, 淸 1873~1929) 著, 전항기(全恒基) 譯",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "신수"
+        },
+        {
+          "id": "PS0100100101600560100000",
+          "name": "海東金石苑",
+          "nameKr": "해동금석원",
+          "nameCn": "海東金石苑",
+          "author": "유희해(柳喜海, 淸, 1794~1852) 編纂, 유승간(劉承幹, 淸, 1882~1983) 校勘再編",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101600589800000",
+          "name": "慶席韻",
+          "nameKr": "경석운",
+          "nameCn": "慶席韻",
+          "author": "신필청(申必淸, 1647~1710) 等外 作",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101600632300000",
+          "name": "演礮圖說輯要",
+          "nameKr": "연포도설집요",
+          "nameCn": "演礮圖說輯要",
+          "author": "정홍진(丁洪辰, 淸) 編著",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101700595100000",
+          "name": "程容伯書簡",
+          "nameKr": "정용백 서간",
+          "nameCn": "程容伯書簡",
+          "author": "程容伯(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700595200000",
+          "name": "李文濤書簡",
+          "nameKr": "이문도 서간",
+          "nameCn": "李文濤書簡",
+          "author": "李文濤(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700595300000",
+          "name": "張丙尖書簡",
+          "nameKr": "장병첨 서간",
+          "nameCn": "張丙尖書簡",
+          "author": "張丙尖(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700595400000",
+          "name": "張丙尖書簡",
+          "nameKr": "장병첨 서간",
+          "nameCn": "張丙尖書簡",
+          "author": "張丙尖(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700595500000",
+          "name": "阮福書簡",
+          "nameKr": "완복 서간",
+          "nameCn": "阮福書簡",
+          "author": "阮福(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700595700000",
+          "name": "鄧傳密書簡, 등전필이 김노경에게 쓴 서간",
+          "nameKr": "등전필 서간",
+          "nameCn": "鄧傳密書簡, 등전필이 김노경에게 쓴 서간",
+          "author": "鄧守之(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700595800000",
+          "name": "許乃安書簡",
+          "nameKr": "허내안 서간",
+          "nameCn": "許乃安書簡",
+          "author": "許乃安(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700595900000",
+          "name": "吳嵩梁書簡",
+          "nameKr": "오숭량 서간",
+          "nameCn": "吳嵩梁書簡",
+          "author": "吳嵩梁(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700596000000",
+          "name": "吳大？書簡",
+          "nameKr": "오대징 서간",
+          "nameCn": "吳大？書簡",
+          "author": "吳大？(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700596100000",
+          "name": "汪喜孫書簡",
+          "nameKr": "왕희손 서간",
+          "nameCn": "汪喜孫書簡",
+          "author": "汪喜孫(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700596200000",
+          "name": "汪喜孫書簡",
+          "nameKr": "왕희손 서간",
+          "nameCn": "汪喜孫書簡",
+          "author": "汪喜孫(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700596300000",
+          "name": "汪喜孫書簡",
+          "nameKr": "왕희손 서간",
+          "nameCn": "汪喜孫書簡",
+          "author": "汪喜孫(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700596400000",
+          "name": "汪喜孫書簡",
+          "nameKr": "왕희손 서간",
+          "nameCn": "汪喜孫書簡",
+          "author": "汪喜孫(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700596500000",
+          "name": "乘？齋書簡",
+          "nameKr": "승부재 서간",
+          "nameCn": "乘？齋書簡",
+          "author": "乘？齋(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700596600000",
+          "name": "汪喜孫書簡",
+          "nameKr": "왕희손 서간",
+          "nameCn": "汪喜孫書簡",
+          "author": "汪喜孫(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700596700000",
+          "name": "汪喜孫書簡",
+          "nameKr": "왕희손 서간",
+          "nameCn": "汪喜孫書簡",
+          "author": "汪喜孫(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700596800000",
+          "name": "羅士琳書簡",
+          "nameKr": "나사림 서간",
+          "nameCn": "羅士琳書簡",
+          "author": "羅士琳(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700597000000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700597100000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700597200000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700597300000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700597400000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700597500000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700597600000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700597700000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700597800000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700597900000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700598000000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700598100000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700598200000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700598300000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700598400000",
+          "name": "印月舫書簡",
+          "nameKr": "인월방 서간",
+          "nameCn": "印月舫書簡",
+          "author": "印月舫(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700598500000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700598600000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700598700000",
+          "name": "周達書簡",
+          "nameKr": "주달 서간",
+          "nameCn": "周達書簡",
+          "author": "周達(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700599300000",
+          "name": "程恭壽書簡",
+          "nameKr": "정공수 서간",
+          "nameCn": "程恭壽書簡",
+          "author": "程恭壽(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700599400000",
+          "name": "程恭壽書簡",
+          "nameKr": "정공수 서간",
+          "nameCn": "程恭壽書簡",
+          "author": "程恭壽(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700599500000",
+          "name": "容伯緘書簡",
+          "nameKr": "용백함 서간",
+          "nameCn": "容伯緘書簡",
+          "author": "容伯緘(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700599600000",
+          "name": "程恭壽書簡",
+          "nameKr": "정공수 서간",
+          "nameCn": "程恭壽書簡",
+          "author": "程恭壽(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700599700000",
+          "name": "程卓山書簡",
+          "nameKr": "정탁산 서간",
+          "nameCn": "程卓山書簡",
+          "author": "程卓山(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700599800000",
+          "name": "程卓山書簡",
+          "nameKr": "정탁산 서간",
+          "nameCn": "程卓山書簡",
+          "author": "程卓山(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700599900000",
+          "name": "程卓山書簡",
+          "nameKr": "정탁산 서간",
+          "nameCn": "程卓山書簡",
+          "author": "程卓山(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700600000000",
+          "name": "張祥河詩",
+          "nameKr": "장상하 시",
+          "nameCn": "張祥河詩",
+          "author": "張祥河(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700600400000",
+          "name": "單爲濂詩",
+          "nameKr": "단위렴 시",
+          "nameCn": "單爲濂詩",
+          "author": "單爲濂(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700753700000",
+          "name": "芥子園畵傳二集·四集",
+          "nameKr": "개자원화전 이집·사집",
+          "nameCn": "芥子園畵傳二集·四集",
+          "author": "왕개(王槪, 淸) 等撰",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700754000000",
+          "name": "增評全圖足本金玉緣",
+          "nameKr": "증평 전도족본 금옥연",
+          "nameCn": "增評全圖足本金玉緣",
+          "author": "조설근(曹雪芹, 淸) 著",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100102401014800000",
+          "name": "唐宋八家文讀本",
+          "nameKr": "당송팔가문독본",
+          "nameCn": "唐宋八家文讀本",
+          "author": "심덕잠(沈德潛, 淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "건희"
+        },
+        {
+          "id": "PS0100100102401059300000",
+          "name": "古文釋義新編",
+          "nameKr": "고문석의신편",
+          "nameCn": "古文釋義新編",
+          "author": "여성(余誠, 淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "건희"
+        },
+        {
+          "id": "PS0100100700101306500000",
+          "name": "進饌儀軌",
+          "nameKr": "진찬의궤",
+          "nameCn": "進饌儀軌",
+          "author": "의궤청",
+          "museumName1": "국립1",
+          "museumName2": "국립청주박물관",
+          "museumName3": "청주"
+        },
+        {
+          "id": "PS0100100700101306600000",
+          "name": "進饌儀軌",
+          "nameKr": "진찬의궤",
+          "nameCn": "進饌儀軌",
+          "author": "의궤청",
+          "museumName1": "국립1",
+          "museumName2": "국립청주박물관",
+          "museumName3": "청주"
+        },
+        {
+          "id": "PS0100100800200157900000",
+          "name": "天承運",
+          "nameKr": "천승운",
+          "nameCn": "天承運",
+          "author": "청(淸) 선종(宣宗)도광제(1820-1850)",
+          "museumName1": "국립1",
+          "museumName2": "국립전주박물관",
+          "museumName3": "황"
+        },
+        {
+          "id": "PS0100100900300036300000",
+          "name": "古唐詩合解",
+          "nameKr": "고당시합해",
+          "nameCn": "古唐詩合解",
+          "author": "王堯衢(淸) 註",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100900300036400000",
+          "name": "傷寒懸解",
+          "nameKr": "상한현해",
+          "nameCn": "傷寒懸解",
+          "author": "黃元御(淸) 著",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100900300037000000",
+          "name": "長沙藥解",
+          "nameKr": "장사약해",
+          "nameCn": "長沙藥解",
+          "author": "黃元御(淸) 著",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100900300038200000",
+          "name": "素靈微蘊",
+          "nameKr": "소령미온",
+          "nameCn": "素靈微蘊",
+          "author": "黃元御(淸) 著",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100900300038300000",
+          "name": "傷寒說意",
+          "nameKr": "상한설의",
+          "nameCn": "傷寒說意",
+          "author": "黃元御(淸) 著",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100900300038400000",
+          "name": "玉楸葯解",
+          "nameKr": "옥추약해",
+          "nameCn": "玉楸葯解",
+          "author": "黃元御(淸) 著",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100900300038800000",
+          "name": "四聖懸樞",
+          "nameKr": "사성현추",
+          "nameCn": "四聖懸樞",
+          "author": "黃元御(淸) 著",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100900300038900000",
+          "name": "四聖心源",
+          "nameKr": "사성심원",
+          "nameCn": "四聖心源",
+          "author": "黃元御(淸) 著",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100900300039000000",
+          "name": "增補百病辨證錄",
+          "nameKr": "증보백병변증록",
+          "nameCn": "增補百病辨證錄",
+          "author": "陳士鐸(淸)",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100900300039100000",
+          "name": "新輯秋水軒尺牘",
+          "nameKr": "신집추수헌척독",
+          "nameCn": "新輯秋水軒尺牘",
+          "author": "許思湄(淸) 著|婁世瑞(?) 注",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100202500100232800000",
+          "name": "信託統治 支持 傳單",
+          "nameKr": "신탁통치 지지 전단",
+          "nameCn": "信託統治 支持 傳單",
+          "author": "전국청총 서울시연맹선전부",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500100234500000",
+          "name": "4黨共同聲明에 대한 謀略을 粉碎하자",
+          "nameKr": "4당공동성명에 대한 모략을 분쇄하자",
+          "nameCn": "4黨共同聲明에 대한 謀略을 粉碎하자",
+          "author": "청총 서울시연맹선전부",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500100533600000",
+          "name": "국토건설청 포스터",
+          "nameKr": "국토건설청 포스터",
+          "author": "국토건설청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500100763300000",
+          "name": "오쿠마 백작 이야기",
+          "nameKr": "大隈伯昔日譚",
+          "nameCn": "오쿠마 백작 이야기",
+          "author": "円城寺清",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500100812500000",
+          "name": "조선근대사",
+          "nameKr": "朝鮮近代史",
+          "nameCn": "조선근대사",
+          "author": "이청원",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500100839500000",
+          "name": "現代의 危機와 佛敎",
+          "nameKr": "현대의 위기와 불교",
+          "nameCn": "現代의 危機와 佛敎",
+          "author": "이청담(李靑潭)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500101106500000",
+          "name": "유엔군 및 공산군 포로 명부 교환",
+          "nameKr": "주간화보 제46호",
+          "nameCn": "유엔군 및 공산군 포로 명부 교환",
+          "author": "부산통신청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500101277100000",
+          "name": "국토건설청 포스터",
+          "nameKr": "솟는 힘 한데뭉처 건설하고 멸공하자 포스터",
+          "nameCn": "국토건설청 포스터",
+          "author": "국토건설청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500101335800000",
+          "name": "조선청년총동맹 전단",
+          "nameKr": "삼상회의의 진의와 우리의 진로!!",
+          "nameCn": "조선청년총동맹 전단",
+          "author": "청총서울시연맹선전부",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500101352100000",
+          "name": "제1회 총인구조사 조사원증",
+          "nameKr": "제1회 총인구조사 조사원증",
+          "author": "충청북도청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500101499600000",
+          "name": "단기4279년 조선해방청 달력",
+          "nameKr": "단기4279년 조선해방청 달력",
+          "author": "조선해방청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500300466800000",
+          "name": "명예 우체국장 임명장",
+          "nameKr": "명예 우체국장 임명장",
+          "author": "서울지방우정청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "수증"
+        },
+        {
+          "id": "PS0100202500302246600000",
+          "name": "慶尙北道主催 中堅靑年講習會 紀念寫眞帖",
+          "nameKr": "경상북도주최 중견청년강습회 기념사진첩",
+          "nameCn": "慶尙北道主催 中堅靑年講習會 紀念寫眞帖",
+          "author": "경상북도청(慶尙北道廳)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "수증"
+        },
+        {
+          "id": "PS0100202500700047300000",
+          "name": "춘천교육지원청 표창패",
+          "nameKr": "춘천교육지원청 표창패",
+          "author": "춘천교육지원청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "평봉"
+        },
+        {
+          "id": "PS0100202500800079100000",
+          "name": "軍事委員會 辦公廳 訓令, 김붕준 관련 자료",
+          "nameKr": "군사위원회 판공청 훈령",
+          "nameCn": "軍事委員會 辦公廳 訓令, 김붕준 관련 자료",
+          "author": "중국 국민당 군사위원회 판공청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500800080700000",
+          "name": "職員離職證明書, 김붕준 관련 자료",
+          "nameKr": "직원이직증명서",
+          "nameCn": "職員離職證明書, 김붕준 관련 자료",
+          "author": "중국 국민당 군사위원회 판공청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500800590300000",
+          "name": "家族送金交付表",
+          "nameKr": "가족송금교부표",
+          "nameCn": "家族送金交付表",
+          "author": "충청남도청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500800839500000",
+          "name": "全國文盲退治 敎育合同指導部 規程, 경상북도훈령 제50호",
+          "nameKr": "전국문맹퇴치 교육합동지도부 규정",
+          "nameCn": "全國文盲退治 敎育合同指導部 規程, 경상북도훈령 제50호",
+          "author": "경상북도청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500801080700000",
+          "name": "警告文",
+          "nameKr": "밀주제조 경고문",
+          "nameCn": "警告文",
+          "author": "부산사세청(釜山司税廳)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500801178900000",
+          "name": "窮民救濟 時局應急 事業道路橋梁寫眞帖",
+          "nameKr": "궁민구제, 시국응급 사업도로교량사진첩",
+          "nameCn": "窮民救濟 時局應急 事業道路橋梁寫眞帖",
+          "author": "경상북도청(慶尙北道廳)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500801223500000",
+          "name": "面制關係法令集",
+          "nameKr": "면제관계법령집",
+          "nameCn": "面制關係法令集",
+          "author": "경상북도청(慶尙北道廳)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500801223600000",
+          "name": "面職員任免規程·諸規程準則",
+          "nameKr": "면직원임면규정·제규정준칙",
+          "nameCn": "面職員任免規程·諸規程準則",
+          "author": "경상북도청(慶尙北道廳)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500801352400000",
+          "name": "國有地小作認許證",
+          "nameKr": "국유지소작인허증",
+          "nameCn": "國有地小作認許證",
+          "author": "예천군청(醴泉郡廳)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500801443900000",
+          "name": "조선민주주의인민공화국의 전모",
+          "nameKr": "朝鮮民主々義人民共和國の全貌",
+          "nameCn": "조선민주주의인민공화국의 전모",
+          "author": "일본 법무성 공안조사청",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100203400600031400000",
+          "name": "女學, 小學, 녀, 쇼",
+          "nameKr": "여학, 소학(필사본)",
+          "nameCn": "女學, 小學, 녀, 쇼",
+          "author": "청(淸) 남정원, 송(宋) 유자징 원저",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400600570600000",
+          "name": "새로운 한글 바로쓰기(부산사세청, 1958)",
+          "nameKr": "새로운 한글 바로쓰기(부산사세청, 1958)",
+          "author": "부산사세청(釜山司稅廳) 편저",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400601274000000",
+          "name": "壬辰衛國戰爭",
+          "nameKr": "임진위국전쟁(신조선사, 1955)",
+          "nameCn": "壬辰衛國戰爭",
+          "author": "이청원(李淸源)",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400700247200000",
+          "name": "(普通學校)新國語讀本教授書 卷三",
+          "nameKr": "(보통학교)신국어독본교수서 권3",
+          "nameCn": "(普通學校)新國語讀本教授書 卷三",
+          "author": "염포훈치(鹽飽訓治)·중미청(中尾淸)·암도일이삼(岩島一二三) 공저",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700477900000",
+          "name": "三國志 卷二, 四~七, 十, 十一, 十五, 十七, 十八",
+          "nameKr": "삼국지 권2, 4~7, 10, 11, 15, 17, 18(목판본, 19세기)",
+          "nameCn": "三國志 卷二, 四~七, 十, 十一, 十五, 十七, 十八",
+          "author": "김성탄(金聖嘆, 청) 편, 모종강(毛宗岡, 청) 평",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700478800000",
+          "name": "白香山詩集",
+          "nameKr": "백향산시집(중국목판본, 1703년 이후)",
+          "nameCn": "白香山詩集",
+          "author": "백거이(당) 저, 왕입명(청) 편",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700478900000",
+          "name": "白香山詩長慶集 卷十一~十五, 白香山詩集",
+          "nameKr": "백향산시장경집 권11~15(중국목판본, 1703년 이후)",
+          "nameCn": "白香山詩長慶集 卷十一~十五, 白香山詩集",
+          "author": "백거이(당) 저, 왕입명(청) 편",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700479000000",
+          "name": "白香山詩後集 卷十六~十七, 別集 卷一, 補遺 上下, 白香山詩集",
+          "nameKr": "백향산시후집 권16~17, 별집 권1, 보유 상하(중국목판본, 1703년 이후)",
+          "nameCn": "白香山詩後集 卷十六~十七, 別集 卷一, 補遺 上下, 白香山詩集",
+          "author": "백거이(당) 저, 왕입명(청) 편",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700480400000",
+          "name": "增補地理直指原真 卷上~下",
+          "nameKr": "증보지리직지원진 권상~하(중국본, 청)",
+          "nameCn": "增補地理直指原真 卷上~下",
+          "author": "여옥철형(청) 원저",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700741000000",
+          "name": "世祖樂譜, 世祖惠莊大王實錄",
+          "nameKr": "세조실록악보(유인본, 1942년)",
+          "nameCn": "世祖樂譜, 世祖惠莊大王實錄",
+          "author": "실록청(조선) 찬, 조선아악연구회 편",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700741100000",
+          "name": "世宗樂譜, 世宗莊憲大王實錄",
+          "nameKr": "세종실록악보(유인본, 1942년)",
+          "nameCn": "世宗樂譜, 世宗莊憲大王實錄",
+          "author": "실록청(조선) 찬, 조선아악연구회 편",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100204100200063800000",
+          "name": "支那文學藝術考",
+          "nameKr": "지나문학예술고",
+          "nameCn": "支那文學藝術考",
+          "author": "靑木正兒",
+          "museumName1": "국립2",
+          "museumName2": "국립국악원",
+          "museumName3": "보유"
+        },
+        {
+          "id": "PS0100204600300033200000",
+          "name": "金丙泰 家族의 保險證券",
+          "nameKr": "김병태 가족의 보험증권",
+          "nameCn": "金丙泰 家族의 保險證券",
+          "author": "일청생명보험주식회사",
+          "museumName1": "국립2",
+          "museumName2": "국립6.25전쟁납북자기념관",
+          "museumName3": "관증"
+        },
+        {
+          "id": "PS0100205700200089800000",
+          "name": "圖說天文講座 東西天文學史",
+          "nameKr": "도설천문강좌 동서천문학사",
+          "nameCn": "圖說天文講座 東西天文學史",
+          "author": "야마모토 잇세이(山本一淸) 編 /恒星社, 厚生閣",
+          "museumName1": "국립2",
+          "museumName2": "국립기상박물관",
+          "museumName3": "기서"
+        },
+        {
+          "id": "PS0100205800000204300000",
+          "name": "韓國光復軍 行動準繩",
+          "nameKr": "한국광복군 행동준승 초안",
+          "nameCn": "韓國光復軍 行動準繩",
+          "author": "판공청(辦公廳)",
+          "museumName1": "국립2",
+          "museumName2": "국립대한민국임시정부기념관",
+          "museumName3": "임구"
+        },
+        {
+          "id": "PS0100300300100096700000",
+          "name": "詩學指南",
+          "nameKr": "시학지남",
+          "nameCn": "詩學指南",
+          "author": "고용진(청) 편",
+          "museumName1": "공립",
+          "museumName2": "밀양시립",
+          "museumName3": "밀양시립박물관"
+        },
+        {
+          "id": "PS0100300300100119100000",
+          "name": "三國志",
+          "nameKr": "삼국지",
+          "nameCn": "三國志",
+          "author": "나관중(원) 저, 김성탄(청)원평",
+          "museumName1": "공립",
+          "museumName2": "밀양시립",
+          "museumName3": "밀양시립박물관"
+        },
+        {
+          "id": "PS0100300300100119200000",
+          "name": "三國志",
+          "nameKr": "삼국지",
+          "nameCn": "三國志",
+          "author": "나관중(원) 저, 김성탄(청)원평, 모종강(청) 평",
+          "museumName1": "공립",
+          "museumName2": "밀양시립",
+          "museumName3": "밀양시립박물관"
+        },
+        {
+          "id": "PS0100300300100119300000",
+          "name": "三國志",
+          "nameKr": "삼국지",
+          "nameCn": "三國志",
+          "author": "나관중(원) 저, 김성탄(청)원평, 모종강(청) 평",
+          "museumName1": "공립",
+          "museumName2": "밀양시립",
+          "museumName3": "밀양시립박물관"
+        },
+        {
+          "id": "PS0100300300100119400000",
+          "name": "三國志",
+          "nameKr": "삼국지",
+          "nameCn": "三國志",
+          "author": "나관중(원) 저, 김성탄(청)원평, 모종강(청) 평",
+          "museumName1": "공립",
+          "museumName2": "밀양시립",
+          "museumName3": "밀양시립박물관"
+        },
+        {
+          "id": "PS0100300400200086300000",
+          "name": "常平通寶",
+          "nameKr": "상평통보",
+          "nameCn": "常平通寶",
+          "author": "경리청",
+          "museumName1": "공립",
+          "museumName2": "강릉시 오죽헌시립박물관",
+          "museumName3": "시박"
+        },
+        {
+          "id": "PS0100303900200002100000",
+          "name": "機械設計製圖演習",
+          "nameKr": "機械設計製圖演習",
+          "author": "大西淸 외/오우무출판사",
+          "museumName1": "공립",
+          "museumName2": "문경석탄박물관",
+          "museumName3": "도서"
+        },
+        {
+          "id": "PS0100303900200003900000",
+          "name": "新機械製圖學",
+          "nameKr": "新機械製圖學",
+          "author": "淸家正/日干工業新聞社",
+          "museumName1": "공립",
+          "museumName2": "문경석탄박물관",
+          "museumName3": "도서"
+        },
+        {
+          "id": "PS0100309800100022100000",
+          "name": "尺文",
+          "nameKr": "척문",
+          "nameCn": "尺文",
+          "author": "호위청",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100309800100049600000",
+          "name": "合格證",
+          "nameKr": "합격증",
+          "nameCn": "合格證",
+          "author": "외자청 대전사무소",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100316704200020100000",
+          "name": "금궤옥함경이주(金匱玉函經二註)",
+          "nameKr": "금궤옥함경이주(金匱玉函經二註)",
+          "author": "趙以德(元) 衍義 ; 周揚俊(淸) 補註",
+          "museumName1": "공립",
+          "museumName2": "제천의병",
+          "museumName3": "박태기"
+        },
+        {
+          "id": "PS0100316704200034800000",
+          "name": "대육임(大六壬)",
+          "nameKr": "대육임(大六壬)",
+          "author": "郭載騋(淸) 著 ; 郭御靑(淸) 較訂",
+          "museumName1": "공립",
+          "museumName2": "제천의병",
+          "museumName3": "박태기"
+        },
+        {
+          "id": "PS0100316704200054600000",
+          "name": "복서정종(卜筮正宗)",
+          "nameKr": "복서정종(卜筮正宗)",
+          "author": "王維德(淸) 編",
+          "museumName1": "공립",
+          "museumName2": "제천의병",
+          "museumName3": "박태기"
+        },
+        {
+          "id": "PS0100316704200056400000",
+          "name": "사대기서제일종(四大奇書第一種)",
+          "nameKr": "사대기서제일종(四大奇書第一種)",
+          "author": "毛宗崗(淸) 評",
+          "museumName1": "공립",
+          "museumName2": "제천의병",
+          "museumName3": "박태기"
+        },
+        {
+          "id": "PS0100316704200095200000",
+          "name": "신간교정증석합병마의선생인상편(新刊校正增釋合倂麻衣先生人相編)",
+          "nameKr": "신간교정증석합병마의선생인상편(新刊校正增釋合倂麻衣先生人相編)",
+          "author": "陸位崇(淸) 校篇 ; 唐鯉耀(淸) 繡梓",
+          "museumName1": "공립",
+          "museumName2": "제천의병",
+          "museumName3": "박태기"
+        },
+        {
+          "id": "PS0100319100101039400000",
+          "name": "까치호랑이그림",
+          "nameKr": "까치호랑이그림",
+          "author": "청광 김용대",
+          "museumName1": "공립",
+          "museumName2": "제주민속자연사박물관",
+          "museumName3": "역사·민속"
+        },
+        {
+          "id": "PS0100324400100001200000",
+          "name": "이학래 천관랑서",
+          "nameKr": "이학래 천관랑서",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100001300000",
+          "name": "이학래 기미서찰",
+          "nameKr": "이학래 기미서찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100001400000",
+          "name": "이학래 기묘서찰",
+          "nameKr": "이학래 기묘서찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100003000000",
+          "name": "이학래 위현서찰",
+          "nameKr": "이학래 위현서찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100003300000",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100004200000",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100000",
+          "name": "이학래 간찰 첩",
+          "nameKr": "이학래 간찰 첩",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100001",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100002",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100003",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100004",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100005",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100006",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100007",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100008",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100009",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012100010",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100013300000",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100014200000",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100015000000",
+          "name": "이학래 간찰",
+          "nameKr": "이학래 간찰",
+          "author": "이청",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100330200100043400000",
+          "name": "찻주전자",
+          "nameKr": "찻주전자",
+          "author": "샘 청  (Sam CHUNG)",
+          "museumName1": "공립",
+          "museumName2": "경기도자미술관",
+          "museumName3": "이천-소장"
+        },
+        {
+          "id": "PS0100330200100252000000",
+          "name": "구름 병 A",
+          "nameKr": "구름 병 A",
+          "author": "새뮤얼 청  (Samuel Chung)",
+          "museumName1": "공립",
+          "museumName2": "경기도자미술관",
+          "museumName3": "이천-소장"
+        },
+        {
+          "id": "PS0100331500300897500000",
+          "name": "無形文化財 保有團體 申請書",
+          "nameKr": "무형문화재 보유단체 신청서",
+          "nameCn": "無形文化財 保有團體 申請書",
+          "author": "경상북도청",
+          "museumName1": "공립",
+          "museumName2": "예천박물관",
+          "museumName3": "기탁"
+        },
+        {
+          "id": "PS0100331911100011900000",
+          "name": "修了證",
+          "nameKr": "수료증",
+          "nameCn": "修了證",
+          "author": "경기도 제11청 훈별과합동훈련소장",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물1"
+        },
+        {
+          "id": "PS0100331911100077400000",
+          "name": "萬德寺志",
+          "nameKr": "만덕사지",
+          "nameCn": "萬德寺志",
+          "author": "이청(李晴)",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물1"
+        },
+        {
+          "id": "PS0100331911200035400000",
+          "name": "朝鮮の在來農具",
+          "nameKr": "조선의 재래농구",
+          "nameCn": "朝鮮の在來農具",
+          "author": "조선청독부 권업모범장",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물2"
+        },
+        {
+          "id": "PS0100331911200436500000",
+          "name": "우편엽서",
+          "nameKr": "우편엽서",
+          "author": "청광당(光堂堂)",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물2"
+        },
+        {
+          "id": "PS0100331911200436900000",
+          "name": "우편엽서",
+          "nameKr": "우편엽서",
+          "author": "청광당(淸光堂)",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물2"
+        },
+        {
+          "id": "PS0100331911200437000000",
+          "name": "우편엽서",
+          "nameKr": "우편엽서",
+          "author": "청광당(淸光堂)",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물2"
+        },
+        {
+          "id": "PS0100331911200437200000",
+          "name": "우편엽서",
+          "nameKr": "우편엽서",
+          "author": "청광당(淸光堂)",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물2"
+        },
+        {
+          "id": "PS0100331911200442300000",
+          "name": "우편엽서",
+          "nameKr": "우편엽서",
+          "author": "청광당(淸光堂)",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물2"
+        },
+        {
+          "id": "PS0100342400300316300000",
+          "name": "교과서",
+          "nameKr": "고등학교 공통사회 (한국지리)",
+          "nameCn": "교과서",
+          "author": "장재훈 · 이청일",
+          "museumName1": "공립",
+          "museumName2": "대구교육박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100343000100031000000",
+          "name": "이청준 소설",
+          "nameKr": "당신들의 천국",
+          "nameCn": "이청준 소설",
+          "author": "이청준",
+          "museumName1": "공립",
+          "museumName2": "송파책박물관",
+          "museumName3": "송파"
+        },
+        {
+          "id": "PS0100347300100113300000",
+          "name": "소비에트여행기",
+          "nameKr": "ソヴエト旅行記",
+          "nameCn": "소비에트여행기",
+          "author": "앙드레 지드(Andre Gide) 저, 코마츠 키요시(小松淸) 역",
+          "museumName1": "공립",
+          "museumName2": "김해한글박물관",
+          "museumName3": "한박소장"
+        },
+        {
+          "id": "PS0100347300100277000000",
+          "name": "新韓國文學全集.34: 中短篇選集 7(신한국문학전집.34: 중단편선집 7)",
+          "nameKr": "新韓國文學全集.34: 中短篇選集 7(신한국문학전집.34: 중단편선집 7)",
+          "author": "김용운·박태순·송기숙·안장환·유금호·유우희·윤정규·이동희·이병주·이청준·최인호·홍성원",
+          "museumName1": "공립",
+          "museumName2": "김해한글박물관",
+          "museumName3": "한박소장"
+        },
+        {
+          "id": "PS0100391800100181200000",
+          "name": "治山必携(設計·法規편)",
+          "nameKr": "治山必携(設計·法規편)",
+          "author": "임야청",
+          "museumName1": "공립",
+          "museumName2": "경상북도산림과학박물관",
+          "museumName3": "경북산림"
+        },
+        {
+          "id": "PS0100415500100191000000",
+          "name": "공통사회 (하) 한국지리",
+          "nameKr": "공통사회 (하) 한국지리",
+          "author": "장재훈, 이청일",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100196200000",
+          "name": "세계지리",
+          "nameKr": "세계지리",
+          "author": "장재훈, 이청일",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100196300000",
+          "name": "지리부도",
+          "nameKr": "지리부도",
+          "author": "장재훈, 이청일, 신중성, 노명균, 용대영",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500200096200000",
+          "name": "算術新書 一",
+          "nameKr": "산술신서 1",
+          "nameCn": "算術新書 一",
+          "author": "野淸 원저",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "고서"
+        },
+        {
+          "id": "PS0100415500200096300000",
+          "name": "算術新書 二",
+          "nameKr": "산술신서 2",
+          "nameCn": "算術新書 二",
+          "author": "野淸 원저",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "고서"
+        },
+        {
+          "id": "PS0100415500200137200000",
+          "name": "中等實用物理學",
+          "nameKr": "중등실용물리학",
+          "nameCn": "中等實用物理學",
+          "author": "중촌청이",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "고서"
+        },
+        {
+          "id": "PS0100506300100059600000",
+          "name": "昌寧曺氏 派譜",
+          "nameKr": "창녕조씨 파보",
+          "nameCn": "昌寧曺氏 派譜",
+          "author": "창녕조씨 파보청",
+          "museumName1": "학교",
+          "museumName2": "전주대",
+          "museumName3": "박물"
+        },
+        {
+          "id": "PS0100507500101553300000",
+          "name": "三訂 中等新物理學(乙表準據)",
+          "nameKr": "삼정 중등신물리학(을표준거)",
+          "nameCn": "三訂 中等新物理學(乙表準據)",
+          "author": "中村淸二",
+          "museumName1": "학교",
+          "museumName2": "한국교원대학교 교육박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100507500101981000000",
+          "name": "新制 朝鮮 公民科 提要 全",
+          "nameKr": "신제 조선 공민과 제요 전",
+          "nameCn": "新制 朝鮮 公民科 提要 全",
+          "author": "松月秀雄, 淸宮四郞",
+          "museumName1": "학교",
+          "museumName2": "한국교원대학교 교육박물관",
+          "museumName3": "구입"
+        }
+      ]
+    },
+    "허목": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100100100500091900003",
+          "name": "眉叟 許穆 筆 詩句",
+          "nameKr": "미수 허목이 쓴 글씨",
+          "nameCn": "眉叟 許穆 筆 詩句",
+          "author": "허목(許穆, 1595-1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "덕수"
+        },
+        {
+          "id": "PS0100100100500168200000",
+          "name": "墨竹圖",
+          "nameKr": "대나무",
+          "nameCn": "墨竹圖",
+          "author": "허목(許穆, 1595-1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "덕수"
+        },
+        {
+          "id": "PS0100100100500402200000",
+          "name": "許穆筆書帖",
+          "nameKr": "허목필서첩",
+          "nameCn": "許穆筆書帖",
+          "author": "허목(許穆)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "덕수"
+        },
+        {
+          "id": "PS0100100100900333300000",
+          "name": "海東墨蹟, 이금산수, 泥金山水, 허목 글씨, 김수증 글씨",
+          "nameKr": "해동묵적",
+          "nameCn": "海東墨蹟, 이금산수, 泥金山水, 허목 글씨, 김수증 글씨",
+          "author": "許穆",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "동원"
+        },
+        {
+          "id": "PS0100100100900342800000",
+          "name": "眉叟書帖",
+          "nameKr": "미수 서첩",
+          "nameCn": "眉叟書帖",
+          "author": "허목(許穆, 1595-1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "동원"
+        },
+        {
+          "id": "PS0100100100900360500000",
+          "name": "許穆筆東海碑拓本",
+          "nameKr": "허목 필 동해비 탁본",
+          "nameCn": "許穆筆東海碑拓本",
+          "author": "許穆",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "동원"
+        },
+        {
+          "id": "PS0100100100900376000000",
+          "name": "許穆筆篆書, 미수 체전, 眉叟體篆",
+          "nameKr": "허목 필 전서",
+          "nameCn": "許穆筆篆書, 미수 체전, 眉叟體篆",
+          "author": "許穆",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "동원"
+        },
+        {
+          "id": "PS0100100101101061000000",
+          "name": "보물 허목 수고본-동해비첩(1975), 許穆 手稿本, 許穆手筆東海碑帖",
+          "nameKr": "허목 수필 동해비첩",
+          "nameCn": "보물 허목 수고본-동해비첩(1975), 許穆 手稿本, 許穆手筆東海碑帖",
+          "author": "허목(許穆)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "신수"
+        },
+        {
+          "id": "PS0100100101101061100000",
+          "name": "보물 허목 수고본-금석운부(1975), (許穆手稿本), 許穆手稿本金石韻府",
+          "nameKr": "허목 수고본 금석운부",
+          "nameCn": "보물 허목 수고본-금석운부(1975), (許穆手稿本), 許穆手稿本金石韻府",
+          "author": "허목(許穆)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "신수"
+        },
+        {
+          "id": "PS0100100101101061200000",
+          "name": "보물 허목 수고본-고문운부(1975), 許穆手稿本, 許穆手稿本古文韻府",
+          "nameKr": "허목 수고본 고문운부",
+          "nameCn": "보물 허목 수고본-고문운부(1975), 許穆手稿本, 許穆手稿本古文韻府",
+          "author": "허목(許穆)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "신수"
+        },
+        {
+          "id": "PS0100100101101062500000",
+          "name": "圖書諸體帖, 미수 허목의 인보첩, 許穆 印譜帖",
+          "nameKr": "도서제체첩",
+          "nameCn": "圖書諸體帖, 미수 허목의 인보첩, 許穆 印譜帖",
+          "author": "허목",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "신수"
+        },
+        {
+          "id": "PS0100100101600409700000",
+          "name": "眉叟記言",
+          "nameKr": "미수기언",
+          "nameCn": "眉叟記言",
+          "author": "허목",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101600411900000",
+          "name": "經禮類纂",
+          "nameKr": "경례유찬",
+          "nameCn": "經禮類纂",
+          "author": "허목",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101600528900000",
+          "name": "陟州東海碑拓本帖",
+          "nameKr": "척주 동해비 탑본첩",
+          "nameCn": "陟州東海碑拓本帖",
+          "author": "허목(許穆, 1595~1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101600529000000",
+          "name": "陟州東海碑拓本帖",
+          "nameKr": "척주 동해비 탑본첩",
+          "nameCn": "陟州東海碑拓本帖",
+          "author": "허목(許穆, 1595~1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101600707800000",
+          "name": "許穆書藝, 허목 서예",
+          "nameKr": "허목글씨",
+          "nameCn": "許穆書藝, 허목 서예",
+          "author": "허목(許穆, 1595-1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101600753000000",
+          "name": "經禮類纂",
+          "nameKr": "경례유찬",
+          "nameCn": "經禮類纂",
+          "author": "허목(許穆, 1595-1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101600753100000",
+          "name": "記言",
+          "nameKr": "기언",
+          "nameCn": "記言",
+          "author": "허목(許穆, 1595~1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101600753200000",
+          "name": "古文韵律",
+          "nameKr": "고문운율",
+          "nameCn": "古文韵律",
+          "author": "허목(許穆, 1595~1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101600753300000",
+          "name": "古文韵部",
+          "nameKr": "고문운부",
+          "nameCn": "古文韵部",
+          "author": "허목(許穆, 1595~1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100101601000900000",
+          "name": "許穆筆 白雲山水記",
+          "nameKr": "허목 필 백운산수기",
+          "nameCn": "許穆筆 白雲山水記",
+          "author": "허목(許穆,1595-1682)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "구"
+        },
+        {
+          "id": "PS0100100102400384700000",
+          "name": "희로지계",
+          "nameKr": "희로지계",
+          "author": "허목",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "건희"
+        },
+        {
+          "id": "PS0100100102400723900000",
+          "name": "記言",
+          "nameKr": "기언",
+          "nameCn": "記言",
+          "author": "허목",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "건희"
+        },
+        {
+          "id": "PS0100100102400724000000",
+          "name": "記言",
+          "nameKr": "기언",
+          "nameCn": "記言",
+          "author": "허목",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "건희"
+        },
+        {
+          "id": "PS0100100102400724100000",
+          "name": "記言",
+          "nameKr": "기언",
+          "nameCn": "記言",
+          "author": "허목",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "건희"
+        },
+        {
+          "id": "PS0100100900300032500000",
+          "name": "記言別集",
+          "nameKr": "기언별집",
+          "nameCn": "記言別集",
+          "author": "許穆(朝鮮) 著",
+          "museumName1": "국립1",
+          "museumName2": "국립대구박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100200100107957600000",
+          "name": "허목(許穆)",
+          "nameKr": "미수서법(眉叟書法)",
+          "nameCn": "허목(許穆)",
+          "author": "허목(許穆)",
+          "museumName1": "국립2",
+          "museumName2": "국립민속박물관",
+          "museumName3": "민속"
+        },
+        {
+          "id": "PS0100203400600085800000",
+          "name": "竹泉行錄",
+          "nameKr": "죽천행록(필사본,19세기)",
+          "nameCn": "竹泉行錄",
+          "author": "허목 원저",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100206400100079800000",
+          "name": "Letter (Ganchal) from Heo Mok to Yi Daerae",
+          "nameKr": "허목이 이대래에게 보낸 간찰",
+          "nameCn": "Letter (Ganchal) from Heo Mok to Yi Daerae",
+          "author": "허목(許穆)",
+          "museumName1": "국립2",
+          "museumName2": "국립세계문자박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100300300100100500000",
+          "name": "記言目錄",
+          "nameKr": "기언목록",
+          "nameCn": "記言目錄",
+          "author": "허목(조선) 저",
+          "museumName1": "공립",
+          "museumName2": "밀양시립",
+          "museumName3": "밀양시립박물관"
+        },
+        {
+          "id": "PS0100300400200116100000",
+          "name": "許穆簡札",
+          "nameKr": "허목간찰",
+          "nameCn": "許穆簡札",
+          "author": "허목(1595~1682)",
+          "museumName1": "공립",
+          "museumName2": "강릉시 오죽헌시립박물관",
+          "museumName3": "시박"
+        },
+        {
+          "id": "PS0100300400200191500000",
+          "name": "許穆簡札",
+          "nameKr": "허목간찰",
+          "nameCn": "許穆簡札",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "강릉시 오죽헌시립박물관",
+          "museumName3": "시박"
+        },
+        {
+          "id": "PS0100300400200246100000",
+          "name": "許穆筆蹟",
+          "nameKr": "허목필적",
+          "nameCn": "許穆筆蹟",
+          "author": "허목(1595~1682)",
+          "museumName1": "공립",
+          "museumName2": "강릉시 오죽헌시립박물관",
+          "museumName3": "시박"
+        },
+        {
+          "id": "PS0100300500100606900000",
+          "name": "간찰(미수 허목)",
+          "nameKr": "간찰(미수 허목)",
+          "author": "미수 허목",
+          "museumName1": "공립",
+          "museumName2": "부산광역시립박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100300500100840500000",
+          "name": "미수시첩",
+          "nameKr": "미수시첩",
+          "author": "미수 허목(1595 ~ 1682)",
+          "museumName1": "공립",
+          "museumName2": "부산광역시립박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100303400100028500000",
+          "name": "眉？先生筆帖",
+          "nameKr": "미수선생필첩",
+          "nameCn": "眉？先生筆帖",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100100800000",
+          "name": "허목簡札",
+          "nameKr": "간찰",
+          "nameCn": "허목簡札",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100101000000",
+          "name": "衡山神禹碑 拓本",
+          "nameKr": "형산신우비 탁본",
+          "nameCn": "衡山神禹碑 拓本",
+          "author": "미수 허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100101100000",
+          "name": "衡山神禹碑 拓本",
+          "nameKr": "형산신우비 탁본",
+          "nameCn": "衡山神禹碑 拓本",
+          "author": "미수 허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100149900000",
+          "name": "허목서",
+          "nameKr": "하홍도묘비탁본집",
+          "nameCn": "허목서",
+          "author": "미수 허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100155600000",
+          "name": "陟州東海碑 拓本",
+          "nameKr": "척주동해비 탁본",
+          "nameCn": "陟州東海碑 拓本",
+          "author": "미수 허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100155700000",
+          "name": "大韓平水土贊碑 拓本",
+          "nameKr": "대한평수토찬비 탁본",
+          "nameCn": "大韓平水土贊碑 拓本",
+          "author": "미수 허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100155900000",
+          "name": "陟州東海碑 拓本",
+          "nameKr": "척주동해비 탁본",
+          "nameCn": "陟州東海碑 拓本",
+          "author": "미수 허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100156100000",
+          "name": "大韓平水土贊碑 拓本",
+          "nameKr": "대한평수토찬비 탁본",
+          "nameCn": "大韓平水土贊碑 拓本",
+          "author": "미수 허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100165800000",
+          "name": "簡札帖",
+          "nameKr": "간찰첩",
+          "nameCn": "簡札帖",
+          "author": "허목외 33",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100169800000",
+          "name": "記言",
+          "nameKr": "기언",
+          "nameCn": "記言",
+          "author": "미수 허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100303400100290700000",
+          "name": "陟州東海碑文",
+          "nameKr": "척주동해비문(금분실크인쇄본)",
+          "nameCn": "陟州東海碑文",
+          "author": "미수 허목",
+          "museumName1": "공립",
+          "museumName2": "삼척시립박물관",
+          "museumName3": "삼척시립"
+        },
+        {
+          "id": "PS0100309800200017500000",
+          "name": "죽천행록",
+          "nameKr": "죽천행록",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100310900100015400000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언 범례(記言 凡例)",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100015500000",
+          "name": "허목 기언 1책(許穆 記言 一冊)",
+          "nameKr": "기언 1책(記言 一冊)",
+          "nameCn": "허목 기언 1책(許穆 記言 一冊)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100015600000",
+          "name": "허목 기언 2책(許穆 記言 二冊)",
+          "nameKr": "기언 2책(記言 二冊)",
+          "nameCn": "허목 기언 2책(許穆 記言 二冊)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100015700000",
+          "name": "허목기언 3책(許穆 記言 三冊)",
+          "nameKr": "기언 3책(記言 三冊)",
+          "nameCn": "허목기언 3책(許穆 記言 三冊)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100015800000",
+          "name": "허목기언 4책(許穆 記言 四冊)",
+          "nameKr": "기언 4책(記言 四冊)",
+          "nameCn": "허목기언 4책(許穆 記言 四冊)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100015900000",
+          "name": "허목 기언 5책(許穆 記言 五冊)",
+          "nameKr": "기언 5책(記言 五冊)",
+          "nameCn": "허목 기언 5책(許穆 記言 五冊)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100016000000",
+          "name": "허목 기언 6책(許穆 記言 六冊)",
+          "nameKr": "기언 6책(記言 六冊)",
+          "nameCn": "허목 기언 6책(許穆 記言 六冊)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100016100000",
+          "name": "허목 기언 7책(許穆 記言 七冊)",
+          "nameKr": "기언 7책(記言 七冊）",
+          "nameCn": "허목 기언 7책(許穆 記言 七冊)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100016200000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언 속집１책(記言 續集 一冊）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100016300000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언 속집２책(記言 續集 二冊）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100016400000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언 속집３책(記言 續集 三冊）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100016500000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언습유(記言拾遺）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100016600000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언 별집 １책(記言 別集 一冊）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100016700000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언별집 ２책(記言別集 二冊）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100016800000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언별집 3책(記言別集 三冊）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100016900000",
+          "name": "허목 기언( 許穆 記言)",
+          "nameKr": "기언별집 4책(記言別集 四冊）",
+          "nameCn": "허목 기언( 許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100017000000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언별집 5책(記言別集 五冊）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100017100000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언별집 6책(記言別集 六冊）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100017200000",
+          "name": "허목(許穆)/기언(記言)",
+          "nameKr": "기언별집 7책(記言別集 七冊）",
+          "nameCn": "허목(許穆)/기언(記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100017300000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언별집 8책(記言別集 八冊）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100017400000",
+          "name": "허목 기언(許穆 記言)",
+          "nameKr": "기언별집 9책(記言別集 九冊）",
+          "nameCn": "허목 기언(許穆 記言)",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100058400000",
+          "name": "척주 동해비 탁본((陟州 東海碑 拓本))",
+          "nameKr": "척주 동해비 탁본((陟州 東海碑 拓本))",
+          "author": "허목(許穆)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100059000000",
+          "name": "경례유찬(經禮類纂) 2책",
+          "nameKr": "경례유찬(經禮類纂) 2책",
+          "author": "허목(許穆)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100059100000",
+          "name": "경례유찬(經禮類纂) 3책",
+          "nameKr": "경례유찬(經禮類纂) 3책",
+          "author": "허목(許穆)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100059200000",
+          "name": "경례유찬(經禮類纂) 4책",
+          "nameKr": "경례유찬(經禮類纂) 4책",
+          "author": "허목(許穆)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100069700000",
+          "name": "경례유찬(經禮類纂 ) 仁",
+          "nameKr": "경례유찬(經禮類纂 ) 仁",
+          "author": "허목(許穆)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100069800000",
+          "name": "경례유찬(經禮類纂 ) 義",
+          "nameKr": "경례유찬(經禮類纂 ) 義",
+          "author": "허목(許穆)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100069900000",
+          "name": "경례유찬(經禮類纂 ) 禮",
+          "nameKr": "경례유찬(經禮類纂 ) 禮",
+          "author": "허목(許穆)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100310900100070000000",
+          "name": "경례유찬(經禮類纂) 智",
+          "nameKr": "경례유찬(經禮類纂) 智",
+          "author": "허목(許穆)",
+          "museumName1": "공립",
+          "museumName2": "성호박물관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100316704200021500000",
+          "name": "기언(記言)",
+          "nameKr": "기언(記言)",
+          "author": "許穆(朝鮮) 撰",
+          "museumName1": "공립",
+          "museumName2": "제천의병",
+          "museumName3": "박태기"
+        },
+        {
+          "id": "PS0100316704200021600000",
+          "name": "기언(記言)",
+          "nameKr": "기언(記言)",
+          "author": "許穆(朝鮮) 著",
+          "museumName1": "공립",
+          "museumName2": "제천의병",
+          "museumName3": "박태기"
+        },
+        {
+          "id": "PS0100316704200021700000",
+          "name": "기언별집(記言別集)",
+          "nameKr": "기언별집(記言別集)",
+          "author": "許穆(朝鮮) 著",
+          "museumName1": "공립",
+          "museumName2": "제천의병",
+          "museumName3": "박태기"
+        },
+        {
+          "id": "PS0100324400100001800000",
+          "name": "허목 간찰",
+          "nameKr": "허목 간찰",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100325100100040900000",
+          "name": "기언집",
+          "nameKr": "기언집",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "창원시립마산박물관",
+          "museumName3": "창원시립마산박물관"
+        },
+        {
+          "id": "PS0100325100100069300000",
+          "name": "미수선생연부",
+          "nameKr": "미수선생연부",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "창원시립마산박물관",
+          "museumName3": "창원시립마산박물관"
+        },
+        {
+          "id": "PS0100325100100069400000",
+          "name": "기언",
+          "nameKr": "기언",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "창원시립마산박물관",
+          "museumName3": "창원시립마산박물관"
+        },
+        {
+          "id": "PS0100329800100013600000",
+          "name": "기언집",
+          "nameKr": "기언집",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "삼성현역사문화관",
+          "museumName3": "삼성현"
+        },
+        {
+          "id": "PS0100331911200446000000",
+          "name": "미수 허목 탁본첩",
+          "nameKr": "미수 허목 탁본첩",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "구입유물2"
+        },
+        {
+          "id": "PS0100331920100008900000",
+          "name": "서간",
+          "nameKr": "서간",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "한국서예 소장품"
+        },
+        {
+          "id": "PS0100331920100087400000",
+          "name": "척주동해비",
+          "nameKr": "척주동해비",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "한국서예 소장품"
+        },
+        {
+          "id": "PS0100331999900101800000",
+          "name": "孟子 萬章 上",
+          "nameKr": "맹자 만장 상",
+          "nameCn": "孟子 萬章 上",
+          "author": "허목",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "홈페이지"
+        },
+        {
+          "id": "PS0100333300300007500000",
+          "name": "기언속집(記言續集)",
+          "nameKr": "기언속집(記言續集)",
+          "author": "허목(許穆)",
+          "museumName1": "공립",
+          "museumName2": "포천역사문화관",
+          "museumName3": "포천소장"
+        },
+        {
+          "id": "PS0100333300300008800000",
+          "name": "허목의 서예",
+          "nameKr": "허목의 서예",
+          "author": "허목(許穆)",
+          "museumName1": "공립",
+          "museumName2": "포천역사문화관",
+          "museumName3": "포천소장"
+        },
+        {
+          "id": "PS0100500300100190100000",
+          "name": "許穆筆篆書",
+          "nameKr": "허목 필 전서",
+          "nameCn": "許穆筆篆書",
+          "author": "허목(許穆)",
+          "museumName1": "학교",
+          "museumName2": "서울대학교박물관",
+          "museumName3": "역"
+        }
+      ]
+    },
+    "김익연": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100309800100031800000",
+          "name": "上書",
+          "nameKr": "상서",
+          "nameCn": "上書",
+          "author": "김익연",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100309800100031900000",
+          "name": "上書",
+          "nameKr": "상서",
+          "nameCn": "上書",
+          "author": "김익연",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        }
+      ]
+    },
+    "이상봉": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100202500801134600000",
+          "name": "통신의 주역을 차지하는 전화교환양들 사진 위문엽서",
+          "nameKr": "국군 위문엽서",
+          "nameCn": "통신의 주역을 차지하는 전화교환양들 사진 위문엽서",
+          "author": "이상봉",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100309800100032000000",
+          "name": "上書",
+          "nameKr": "상서",
+          "nameCn": "上書",
+          "author": "이상봉",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100309800100032300000",
+          "name": "上書",
+          "nameKr": "상서",
+          "nameCn": "上書",
+          "author": "이상봉",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100413200101121000000",
+          "name": "상의(男)",
+          "nameKr": "상의(男)",
+          "author": "이상봉",
+          "museumName1": "법인/사립",
+          "museumName2": "경운박물관",
+          "museumName3": "경운박물관"
+        },
+        {
+          "id": "PS0100415500100553300000",
+          "name": "기술·가정1",
+          "nameKr": "기술·가정1",
+          "author": "정성봉, 이상봉, 이종성, 이창종, 이혜자, 나현주, 모태화, 천혜정",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100553400000",
+          "name": "기술·가정2",
+          "nameKr": "기술·가정2",
+          "author": "정성봉, 이상봉, 이종성, 이창종, 이혜자, 나현주, 모태화, 천혜정",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        }
+      ]
+    },
+    "유하원": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100324400100002300000",
+          "name": "유하원 상소문",
+          "nameKr": "유하원 상소문",
+          "author": "유하원",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100008300000",
+          "name": "유하원 상소문",
+          "nameKr": "유하원 상소문",
+          "author": "유하원",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        }
+      ]
+    },
+    "정문섭": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100324400100006000000",
+          "name": "정문섭 서간",
+          "nameKr": "정문섭 서간",
+          "author": "정문섭",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100006900000",
+          "name": "정문섭 서간",
+          "nameKr": "정문섭 서간",
+          "author": "정문섭",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        }
+      ]
     }
   },
   "matches": {
@@ -196436,6 +199342,96 @@
       "name": "최영수 아내와 작은아들 사진",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100204600200025700000"
     },
+    "emu_PS0100324400100001500000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100001500000",
+      "name": "윤정기 간찰2",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100001500000"
+    },
+    "emu_PS0100324400100001600000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100001600000",
+      "name": "윤정기 간찰3",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100001600000"
+    },
+    "emu_PS0100324400100002900000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100002900000",
+      "name": "쾌설당첩",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100002900000"
+    },
+    "emu_PS0100324400100003100000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100003100000",
+      "name": "윤정기 간찰1",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100003100000"
+    },
+    "emu_PS0100324400100003800000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100003800000",
+      "name": "윤정기 병풍2",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100003800000"
+    },
+    "emu_PS0100324400100004000000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100004000000",
+      "name": "방산 윤정기 병풍",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100004000000"
+    },
+    "emu_PS0100324400100007300000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100007300000",
+      "name": "윤정기 지두서",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100007300000"
+    },
+    "emu_PS0100324400100007400000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100007400000",
+      "name": "윤정기 예서",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100007400000"
+    },
+    "emu_PS0100324400100007700000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100007700000",
+      "name": "아학편",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100007700000"
+    },
+    "emu_PS0100324400100008600000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100008600000",
+      "name": "방산 윤정기 10폭 병풍",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100008600000"
+    },
     "emu_PS0100328800200029100000": {
       "museum": "한국만화박물관",
       "group": "공립",
@@ -197614,6 +200610,42 @@
       "id": "PS0100308700100003900000",
       "name": "오동상감팔모장도",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100308700100003900000"
+    },
+    "emu_PS0100324400100001200000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100001200000",
+      "name": "이학래 천관랑서",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100001200000"
+    },
+    "emu_PS0100324400100001300000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100001300000",
+      "name": "이학래 기미서찰",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100001300000"
+    },
+    "emu_PS0100324400100001400000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100001400000",
+      "name": "이학래 기묘서찰",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100001400000"
+    },
+    "emu_PS0100324400100003000000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100003000000",
+      "name": "이학래 위현서찰",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100003000000"
     },
     "emu_PS0100302200200033600000": {
       "museum": "한밭교육박물관",
@@ -200056,6 +203088,15 @@
       "id": "PS0100302200200038900000",
       "name": "전통문화의 수용과 활성화를 위한 누리단 활동의 효율적 운영",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100302200200038900000"
+    },
+    "emu_PS0100303400100028500000": {
+      "museum": "삼척시립박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100303400100028500000",
+      "name": "미수선생필첩",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100303400100028500000"
     },
     "emu_PS0100304000100021500000": {
       "museum": "원주역사박물관",

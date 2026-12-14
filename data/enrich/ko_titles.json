@@ -4080,7 +4080,9 @@
     "a-philippe-laurent-roland": "Q3379186",
     "a-theodorescu-sion-ion": "Q3154105",
     "a-torii-kiyonobu-i": "Q3179022",
-    "a-wolf-traut": "Q16058601"
+    "a-wolf-traut": "Q16058601",
+    "a-e3c15b19bf": "Q10310975",
+    "a-the-australian-ballet": "Q2872164"
   },
   "works": {
     "a-auguste-renoir": [
@@ -63156,7 +63158,21 @@
     "a-torii-kiyonobu-i": [],
     "a-franz-joachim-beich": [],
     "a-domenico-quaglio-ii": [],
-    "a-peter-aubry-ii": []
+    "a-peter-aubry-ii": [],
+    "a-e3c15b19bf": [
+      [
+        "",
+        [
+          "백악춘효"
+        ],
+        {
+          "ko": "국립중앙박물관",
+          "en": "National Museum of Korea",
+          "qid": "Q494407"
+        }
+      ]
+    ],
+    "a-the-australian-ballet": []
   },
   "fetched": {
     "a-auguste-renoir": "2026-12-03",
@@ -67239,6 +67255,8 @@
     "a-torii-kiyonobu-i": "2026-12-14",
     "a-franz-joachim-beich": "2026-12-14",
     "a-domenico-quaglio-ii": "2026-12-14",
-    "a-peter-aubry-ii": "2026-12-14"
+    "a-peter-aubry-ii": "2026-12-14",
+    "a-e3c15b19bf": "2026-12-14",
+    "a-the-australian-ballet": "2026-12-14"
   }
 }

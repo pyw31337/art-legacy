@@ -35968,7 +35968,22 @@
   },
   "a-e3c15b19bf": {
     "wiki_fetched": "2026-12-05",
-    "miss": "2026-12-11"
+    "qid": "Q10310975",
+    "facts": {
+      "birth": "1861-08-28",
+      "death": "1919-11-02",
+      "birthplace": "서울특별시",
+      "birth_coord": "Point(126.99 37.56)",
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "안중식",
+    "en_title": "An Chungsik",
+    "fetched": "2026-12-14"
   },
   "a-e3f8bd2eec": {
     "miss": "2026-12-13",
@@ -137581,7 +137596,14 @@
   },
   "a-the-australian-ballet": {
     "wiki_fetched": "2026-12-06",
-    "miss": "2026-12-11"
+    "qid": "Q2872164",
+    "facts": {},
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "The Australian Ballet",
+    "fetched": "2026-12-14"
   },
   "a-the-beardsley-limner": {
     "wiki_fetched": "2026-12-05",
