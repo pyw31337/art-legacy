@@ -1,18 +1,18 @@
 {
   "aic": {
     "after_id": 0,
-    "updated_at": "2026-12-13T09:01:36+00:00"
+    "updated_at": "2026-12-14T05:55:26+00:00"
   },
   "cma": {
     "skip": 0,
-    "updated_at": "2026-12-13T09:03:01+00:00"
+    "updated_at": "2026-12-14T05:55:47+00:00"
   },
   "met": {
-    "next": 18,
+    "next": 20,
     "streams": {
       "topics": {
-        "word": 124,
-        "got": 637
+        "word": 194,
+        "got": 712
       },
       "paintings:21": {
         "offset": 700,
@@ -85,11 +85,23 @@
         "offset": 416,
         "total": 416,
         "got": 0
+      },
+      "paintings:8": {
+        "offset": 39,
+        "total": 39,
+        "done": true,
+        "got": 0
+      },
+      "highlights:11": {
+        "offset": 125,
+        "total": 125,
+        "done": true,
+        "got": 0
       }
     },
-    "works": 637,
-    "done_streams": 10,
-    "updated_at": "2026-12-13T09:08:30+00:00"
+    "works": 712,
+    "done_streams": 12,
+    "updated_at": "2026-12-14T06:00:14+00:00"
   },
   "wd": {
     "count": {
@@ -125,36 +137,36 @@
       "mauritshuis": 513,
       "frans_hals": 294,
       "ghent": 484,
-      "khm": 464,
-      "belvedere": 255,
+      "khm": 466,
+      "belvedere": 257,
       "lenbachhaus": 160,
       "fine_arts_belgium": 443,
-      "bstgs": 454,
-      "gemaeldegalerie": 500,
-      "alte_nationalgalerie": 433,
-      "staedel": 460,
-      "skd": 462,
+      "bstgs": 455,
+      "gemaeldegalerie": 525,
+      "alte_nationalgalerie": 447,
+      "staedel": 485,
+      "skd": 479,
       "kunsthalle_hamburg": 342,
       "kunstmuseum_basel": 332,
-      "oslo": 447,
-      "wallraf": 360,
+      "oslo": 455,
+      "wallraf": 361,
       "glyptotek": 83,
-      "nationalmuseum_se": 468,
+      "nationalmuseum_se": 493,
       "hermitage": 475,
-      "smk": 407,
+      "smk": 408,
       "russian_museum": 404,
       "tretyakov": 402,
       "pushkin": 277,
-      "budapest": 447,
-      "fng": 449,
+      "budapest": 448,
+      "fng": 474,
       "hungarian_ng": 397,
       "warsaw": 401,
       "freer": 135,
-      "mfa_boston": 475,
+      "mfa_boston": 476,
       "philadelphia": 453,
       "moma": 188,
-      "saam": 448,
-      "ycba": 462,
+      "saam": 449,
+      "ycba": 463,
       "brooklyn": 273,
       "dia": 525,
       "clark": 456,
@@ -176,7 +188,7 @@
       "npm_taipei": 300,
       "palace_museum": 46
     },
-    "idx": 33,
+    "idx": 63,
     "exhausted": {
       "vatican": 0,
       "sansevero": 0,
@@ -204,7 +216,7 @@
       "seokguram": 0,
       "korean_masters": 0
     },
-    "updated_at": "2026-12-13T09:13:49+00:00"
+    "updated_at": "2026-12-14T06:02:48+00:00"
   },
   "nga": {
     "per_class": {
@@ -214,7 +226,7 @@
       "Photograph": 1500
     },
     "next_check": "2026-12-17T09:19:49.669216+00:00",
-    "updated_at": "2026-12-13T09:03:01+00:00"
+    "updated_at": "2026-12-14T05:55:47+00:00"
   },
   "eu": {
     "what:painting": {
@@ -289,7 +301,7 @@
       "cursor": "AoREQnyf94S/lwM/Cy8xMTcvXzEwZDM5MDVhX2U3ZGZfNGM2YV84NDZiX2EzMWE4NGNlNGUzMg==",
       "done": false
     },
-    "rr": 98,
+    "rr": 101,
     "topic:seollal": {
       "cursor": "*",
       "done": true
@@ -610,14 +622,26 @@
       "cursor": "AoRDQXHE9dnzhAM6LzkxNjE3L3VwbXVfcGhvdG9fVUIwMjQ1NzY=",
       "done": false
     },
-    "updated_at": "2026-12-13T09:03:08+00:00"
+    "topic:spring": {
+      "cursor": "AoREQ3Pekv69iAM/FS85NTEvQ3VsdHVyYWxpYV82MTA2MzIwY183OTFmXzQyMzRfOGQzNl9iODRhYjg5YWUyNDM=",
+      "done": false
+    },
+    "topic:summer": {
+      "cursor": "AoREQ3nJq7+jkQM5LzExOTAvSU5QX3Bvc3RjYXJkc18xMDA2NA==",
+      "done": false
+    },
+    "topic:autumn": {
+      "cursor": "AoREQ3r827+ohwM/FS85MzYvQ3VsdHVyYWxpYV9mM2I4ZWY3OV81OTQ3XzQxM2FfYmFjMl8zMDE4YmI5YmQxZjI=",
+      "done": false
+    },
+    "updated_at": "2026-12-14T05:55:56+00:00"
   },
   "si": {
     "unit:SAAM": {
-      "start": 2800
+      "start": 2900
     },
     "unit:NPG": {
-      "start": 2800
+      "start": 2900
     },
     "unit:FSG": {
       "start": 100,
@@ -652,6 +676,6 @@
     "topicu:umbrella": {
       "start": 200
     },
-    "updated_at": "2026-12-13T09:03:04+00:00"
+    "updated_at": "2026-12-14T05:55:51+00:00"
   }
 }

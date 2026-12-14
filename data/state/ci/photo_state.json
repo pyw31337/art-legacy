@@ -168,7 +168,7 @@
         "done": true
       },
       "earth from space": {
-        "page": 45,
+        "page": 46,
         "done": false
       },
       "star cluster": {
@@ -194,7 +194,7 @@
     },
     "p-sea": {
       "sea coast": {
-        "offset": 2250,
+        "offset": 2300,
         "done": false
       },
       "beach sunset": {
@@ -222,7 +222,7 @@
     },
     "p-waterfall": {
       "waterfall": {
-        "offset": 2250,
+        "offset": 2300,
         "done": false
       },
       "river canyon": {
@@ -246,7 +246,7 @@
     },
     "p-sky": {
       "sunset clouds": {
-        "offset": 2200,
+        "offset": 2250,
         "done": false
       },
       "sunrise landscape": {
@@ -330,7 +330,7 @@
     }
   },
   "nps": {
-    "fetched": "2026-12-13",
+    "fetched": "2026-12-14",
     "left": 0,
     "seen": [
       "nps_0042923eb57c186c",
@@ -558,6 +558,7 @@
       "nps_1290ddd2033ba4f7",
       "nps_12a731c0e961f60e",
       "nps_12b4d237fa6cb4c4",
+      "nps_12dd01c1267e0e21",
       "nps_12f1a27d5bdfd409",
       "nps_131f6050646d27dd",
       "nps_134c5335588e1e49",
@@ -1947,6 +1948,7 @@
       "nps_8915c6e553949c99",
       "nps_896160b2d320f59c",
       "nps_898c23f6237f9b2e",
+      "nps_89aabc6327a7c2a2",
       "nps_89bca0c7d2771686",
       "nps_89f02b7164532f92",
       "nps_8a062539ba9fddf7",
@@ -2379,6 +2381,7 @@
       "nps_af562d4830cf1987",
       "nps_af57a6d5e7868303",
       "nps_af8eb70e5429714c",
+      "nps_af925e91eb30d7a1",
       "nps_afa9796c67a7514a",
       "nps_b0045469d4e3a964",
       "nps_b018b42dbbb69bb1",
@@ -2751,6 +2754,7 @@
       "nps_d1cf9d60f0b850b9",
       "nps_d1eba19f2a51d40b",
       "nps_d1ec6b9c531c6f14",
+      "nps_d201ab948d2c300d",
       "nps_d21f23d2f28b3db6",
       "nps_d21f3987416c9be5",
       "nps_d23442920a810dfe",
@@ -3063,6 +3067,7 @@
       "nps_ed5321d53bb74d97",
       "nps_ed577c48c9fc8ed7",
       "nps_ed7d5e6dce534644",
+      "nps_edd18a0b51f5a868",
       "nps_edd5720297a1fca6",
       "nps_ee1a7f4283285f96",
       "nps_ee23a7292fcdfbbd",
