@@ -25,6 +25,10 @@
     },
     "wiki_fetched": "2026-12-01"
   },
+  "a-0271415fdd": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-0289f77852": {
     "wiki_fetched": "2026-12-01"
   },
@@ -277,6 +281,10 @@
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
   },
+  "a-08dd7341ae": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-093feb7538": {
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
@@ -292,6 +300,10 @@
   "a-0a0f1051aa": {
     "wiki_fetched": "2026-12-10",
     "miss": "2026-12-11"
+  },
+  "a-0a30132ed8": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-0afc5cbb6a": {
     "wiki_fetched": "2026-12-06",
@@ -311,6 +323,10 @@
   "a-0c061b8957": {
     "miss": "2026-12-11",
     "wiki_fetched": "2026-12-11"
+  },
+  "a-0c47bf2cda": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-0cdfb6ed36": {
     "wiki_fetched": "2026-12-01"
@@ -638,6 +654,10 @@
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-11"
   },
+  "a-14191db0c1": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-1474f33980": {
     "miss": "2026-12-08",
     "wiki_fetched": "2026-12-08"
@@ -645,6 +665,10 @@
   "a-148c322ffd": {
     "miss": "2026-12-11",
     "wiki_fetched": "2026-12-11"
+  },
+  "a-14e7b36544": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-1576ca113d": {
     "miss": "2026-12-11",
@@ -680,6 +704,10 @@
     "wiki_fetched": "2026-12-07",
     "miss": "2026-12-11"
   },
+  "a-1886-1965": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-18a83e24bb": {
     "wiki_fetched": "2026-12-01"
   },
@@ -705,6 +733,10 @@
   "a-1c394e2a58": {
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-03"
+  },
+  "a-1d38f5d143": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-1dc5754ba8": {
     "miss": "2026-12-11",
@@ -812,6 +844,10 @@
   },
   "a-26bd24a7c4": {
     "wiki_fetched": "2026-12-01"
+  },
+  "a-270bd401b2": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-278-person": {
     "wiki_fetched": "2026-12-05",
@@ -1174,6 +1210,14 @@
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-07"
   },
+  "a-398403ce77": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
+  "a-39fdc06acb": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-3bc0a73d6f": {
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-11"
@@ -1352,6 +1396,10 @@
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
   },
+  "a-4991f90914": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-49ca61461c": {
     "miss": "2026-12-11",
     "wiki_fetched": "2026-12-11"
@@ -1396,6 +1444,10 @@
   "a-4df2619f4c": {
     "miss": "2026-12-13",
     "wiki_fetched": "2026-12-13"
+  },
+  "a-4e0b689191": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-4e1ad78f4e": {
     "wiki_fetched": "2026-12-01"
@@ -1519,6 +1571,10 @@
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
   },
+  "a-5042ccf4d3": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-508ed0a480": {
     "miss": "2026-12-10",
     "wiki_fetched": "2026-12-10"
@@ -1536,6 +1592,61 @@
   "a-52c298a4af": {
     "miss": "2026-12-10",
     "wiki_fetched": "2026-12-10"
+  },
+  "a-52d54510d8": {
+    "qid": "Q12586847",
+    "facts": {
+      "birth": "1930-01-10",
+      "death": "2010-01-30",
+      "nationality": [
+        "대한민국"
+      ],
+      "occupations": [
+        "만화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "길창덕",
+    "en_title": "",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "ko",
+      "title": "길창덕",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B8%B8%EC%B0%BD%EB%8D%95",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "길창덕(吉昌悳, 1930년 1월 10일 ~ 2010년 1월 30일)은 대한민국의 만화가이다. 대표적인 1세대 만화가로, 단순한 그림체와 유쾌한 내용으로 명랑만화의 대부라 불리기도 한다. 본관은 해평 길씨."
+        },
+        {
+          "h": "생애",
+          "t": "평안북도 선천군 동림면(現 동면)에서 태어나 선천(善川)의 보통학교와 정주(定州)의 조일(朝日)고등보통학교를 졸업하였고, 1950년 1 · 4후퇴 때에 월남하였다.\n1955년에 서울신문에 『머지않은 장래의 남녀상』으로 데뷔하였으며, 1960년대 중반 이후로 어린이를 대상으로 한 만화를 그리기 시작하였다. 《재동이》, 《순악질 여사》, 《꺼벙이》가 가장 유명하다.\n1980년에 이화여대에서 5백 명의 초등학생을 대상으로 한 설문조사에서는 어린이들이 가장 선호하는 만화가로 발표되었다. 어린이들에게 웃음과 감동을 준 공로로 1981년 색동회상을 수상하는 등 여러 상을 수상하였으며, 1983년부터 한국방송공사에서 방영된 사랑방 중계에 수년간 고정출연하기도 했다.\n1997년에 폐암 판정으로 현대정공(현 현대모비스, 현대로템) 사보의 《미스터 현정》을 끝으로 집필을 중단하였고, 2004년에는 부천만화정보센터 주최로 「길창덕 만화세계 50년, 꺼벙이전(展)」이 열렸다.\n2001년 그의 만화 캐릭터 ‘꺼벙이’가 우표로 발행되었다. 2004년 부천만화정보센터 주최로 ‘길창덕의 만화세계 50년 꺼벙이 전’이 열리기도 했다. 2006년 SICAF AWARD 코믹부문 대상을 수상하였다.\n2009년에는 한국만화 100주년 위원회 고문직을 맡기도 하였는데  90년대 들어서면서 일본 만화가 유입되어 일본산 개그만화가 독자들을 잠식했으며 이 과정에서 명랑만화를 자리를 잃고 서서히 사라졌으며 본인(길창덕) 등 명랑만화가들은 만화잡지를 떠나 학습만화와 사보로 자리를 옮겨갔다."
+        },
+        {
+          "h": "별세",
+          "t": "2010년 1월 30일, 길창덕은 향년 81세의 나이에 노환으로 별세하였다. 이에 네이버의 웹툰 만화가들은 그를 추모하며 릴레이 추모 웹툰을 그렸다.\n슬하에 자녀는 딸만 3명으로 첫째는 혜정, 혜연, 혜경이다."
+        },
+        {
+          "h": "작품",
+          "t": "1955년부터 1988년까지 여러 작품을 남겼다. 길창덕은 ‘만화는 문학적인 여건 위에서, 문학과 같은 차원에서 만들어져야 한다.’고 주장하기도 하였다."
+        },
+        {
+          "h": "꺼벙이",
+          "t": "만화왕국에 2년, 소년중앙에 4년간 연재되었다. 연재 종료 후에도 꺼벙이와 꺼실이, 4컷 만화(소년조선일보 연재) 등으로 연재가 이어지기도 하였다.\n1999년에 부천 만화정보센터에서 명예의 전당 캐릭터로 선정되었다."
+        },
+        {
+          "h": "기타 작품",
+          "t": "《거북이》 - 8컷만화. 《경향신문》에 연재\n《고집세》 - 《어깨동무》에 연재\n《덜렁이》\n《만복이》\n《멀건이》\n《박달도사》 - 1975년 《새소년》에 연재\n《선달이 여행기》 - 《새소년》에 연재\n《신판보물섬》 - 1974년 《새소년》에 연재\n《이웃집 돌네》\n《쭉쟁이》 - 《소년中央》에 연재\n《코미디 홍길동》"
+        },
+        {
+          "h": "수상",
+          "t": "1953년 : 화랑무공훈장\n1955년 : 서울신문에 《머지않은 장래의 남녀상》으로 데뷔\n1973년 : 중앙일보 편집위원\n1974년 : 서울시 어린이 애호공로상 수상\n1979년 : 한국 만화가협회 자문위원\n1981년 : 색동회상 수상\n2001년 : 〈꺼벙이〉 만화우표 발행, 제1회 SICAF 어워드 만화부문 공로상 시상\n2002년 : 대한민국출판만화대상 공로상\n2003년 : 문화체육관광부 문화훈장 보관문화훈장\n2006년 : SICAF AWARD 코믹부문 대상"
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
   },
   "a-536-person": {
     "wiki_fetched": "2026-12-05",
@@ -1644,6 +1755,10 @@
   },
   "a-5756d6858d": {
     "wiki_fetched": "2026-12-01"
+  },
+  "a-5886b05977": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-58d873c855": {
     "miss": "2026-12-11",
@@ -1831,6 +1946,10 @@
   "a-66bf8585a5": {
     "wiki_fetched": "2026-12-01"
   },
+  "a-66eb8e95ba": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-67f7a63bfc": {
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-11"
@@ -1842,6 +1961,10 @@
   "a-693-person": {
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-11"
+  },
+  "a-69abee4889": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-6bd54698f0": {
     "miss": "2026-12-12",
@@ -2041,6 +2164,49 @@
     },
     "wiki_fetched": "2026-12-01"
   },
+  "a-752e70fa83": {
+    "qid": "Q16181461",
+    "facts": {
+      "birth": "1899-03-19",
+      "death": "1976-02-17",
+      "nationality": [
+        "대한민국"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "변관식",
+    "en_title": "",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "ko",
+      "title": "변관식",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B3%80%EA%B4%80%EC%8B%9D",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "변관식(卞寬植, 1899년 3월 19일~1976년 2월 17일)은 대한민국의 화가이다. 호는 소정(小亭)이다."
+        },
+        {
+          "h": "생애",
+          "t": "황해남도 옹진군 출신으로, 외할아버지가 유명한 서화가인 조석진이다. 조선총독부가 관립으로 설립한 공업전습소의 도기과를 거쳐, 조석진이 강사로 활동하던 조선서화미술회 강습소에서 동양화를 공부했다. 서화미술회에서 함께 수학한 화가로는 김은호, 노수현, 이상범 등이 있다.\n1921년에 서화협회 회원으로 협회전에 출품하였고, 다음해 신구화도의 연구를 목적으로 ‘동연사(同硯社)’라는 동인 그룹을 조직했다. 1925년에는 일본의 도쿄 미술학교에서 청강생으로 공부하기도 했다.\n1922년에서 1929년까지 선제 제1,2,3,4,6,7,8회에 계속 출품하여 입선하였다. 1946년에 조선미술협회 회원이 되었으며, 1949년에서 1957년까지 국전 제1,2,5회의 심사위원을 역임하였다. 1954년에 개인전을 가졌다."
+        },
+        {
+          "h": "평가",
+          "t": "그는 전통적인 남종화 계통의 화가로 평가되기도 한다.\n그의 산수화는 전반적으로 힘차고 굳센 이미지를 주기 때문에, 부드럽고 온화하여 여성적인 분위기를 내는 이상범의 화풍과는 대조를 이룬다. '금강산의 화가'라는 별칭이 있을 정도로 금강산을 자주 그렸는데, 금강산의 기개를 적묵과 파묵 기법을 이용하여 박진감 있게 표현하였다.\n전국을 직접 답사하면서 현장 사생을 기초로 산수화를 그려 관념성이 배제되고 현장감이 넘치는 것도 특징이다. 다각적인 방향에서 시점을 종합하여 압축적인 구성을 선보이는 점은 입체주의 화풍과 유사한 면이 있다. 웅혼하고 강인한 느낌과 함께 이런 특징으로 독특한 화풍을 구축했다.\n대한민국미술전람회에도 초기에 잠시 참여한 것 외에는 가담하지 않으면서 평생 제도권 미술계 바깥에서 야인으로 활동하였다. 이 때문에 '반골 작가'라고도 불린다."
+        },
+        {
+          "h": "작품",
+          "t": "유명한 작품으로 금강산을 묘사한 산수화인 《외금강 삼선암》, 《내금강 진주담》, 《옥류청풍》 등이 있고, 잉어 등 물고기도 그렸다.\n변관식 필 영도교 - 부산광역시 문화재자료 제28호"
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
+  },
   "a-755171dfc3": {
     "qid": "Q379655",
     "facts": {
@@ -2119,6 +2285,10 @@
   "a-75efa6a304": {
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
+  },
+  "a-764254170e": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-77-south-central-u-s-a": {
     "wiki_fetched": "2026-12-03",
@@ -2444,6 +2614,10 @@
   "a-8148ec6a6a": {
     "wiki_fetched": "2026-12-01"
   },
+  "a-82229c1cc3": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-8234398966": {
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
@@ -2599,6 +2773,10 @@
   "a-8f7af7fe82": {
     "miss": "2026-12-13",
     "wiki_fetched": "2026-12-13"
+  },
+  "a-8f896dbbbe": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-912b2f28af": {
     "miss": "2026-12-14",
@@ -2925,6 +3103,10 @@
     "wiki_fetched": "2026-12-08",
     "miss": "2026-12-11"
   },
+  "a-97dc2125cf": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-99941dabb1": {
     "wiki": {
       "lang": "ko",
@@ -2966,11 +3148,19 @@
     "wiki_fetched": "2026-12-10",
     "miss": "2026-12-11"
   },
+  "a-9bebe84dc2": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-9c35d66a67": {
     "wiki_fetched": "2026-12-01"
   },
   "a-9c604bf1c0": {
     "wiki_fetched": "2026-12-01"
+  },
+  "a-9cb7f7f661": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-9db72d0304": {
     "wiki": {
@@ -3019,6 +3209,45 @@
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-11"
   },
+  "a-9edf1791f0": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
+  "a-9fa0ef445e": {
+    "qid": "Q16177747",
+    "facts": {
+      "birth": "1897-09-21",
+      "death": "1972-05-14",
+      "nationality": [
+        "대한민국"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "이상범 (화가)",
+    "en_title": "",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "ko",
+      "title": "이상범 (화가)",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%83%81%EB%B2%94_(%ED%99%94%EA%B0%80)",
+      "sections": [
+        {
+          "h": "개요",
+          "t": "이상범(李象範, 1897년 9월 21일~1972년 5월 14일)은 대한민국의 화가이다. 아호는 청전(靑田)이다. 김은호와 함께 대한민국 동양화 분야의 토대를 닦은 거장이다. 청전(靑田)은 그의 스승 안중식이 자신의 호 심전(心田)을 따 청년 심전이라는 뜻으로 지어준 것이다."
+        },
+        {
+          "h": "생애",
+          "t": "생애\n충청남도 공주 출신이다. 일제강점기인 1914년에서 1918년까지 옛 조선 왕가에 부설된 미술 교육 기관인 조선서화미술회 강습소에서 미술을 공부했다. 안중식과 조석진에게 사사하고 1918년 서화미술회를 졸업한 뒤 동양화가로 활동했다. 1919년에서 1945년까지 서화협회 회원이었고, 1925년부터 조선미술전람회에서 10회 연속 특선을 차지할 만큼 실력을 인정받았다.\n1931년 제10회 조선전람회에서는 창덕궁상(昌德宮賞)을 수상하였으며, 1935년에는 조선전람회 추천작가가 되었다. 1933년에서 1945년에는 ‘청전화숙(靑田畵塾)’을 설립하여 후진 양성에 힘썼다. 1927년에서 1937년까지 동아일보 미술기자로 활동하기도 했다.\n광복 후 조선미술협회에 참여해 우익 미술인으로 활동했으며, 1949년에서 1961년까지 홍익대학교 교수를 지내면서 동양화단에 많은 영향을 미쳤다.\n1949년에 국전 추천작가가 되었고, 1953년에서 1960년까지 국전 심사위원을 역임했다. 1954년 대한민국 예술원 회원이 되었고, 1957년 예술원상(예술 공로상)을 수상하였다. 1962년에는 문화훈장(대통령상)을 받았다. 1963년에는 3·1문화상을 수상했다.\n화풍\n그는 한국의 새로운 남종화의 방향을 개척한 화가로 평가되기도 한다. 초기 화풍은 안중식의 산수화 중 남북종을 절충한 형태와 유사했으나, 차츰 독특한 구도를 선보이는 등 독자적인 세계로 진입했다. 흔히 고요한 향토색을 드러내는 작품이라고 표현하며, 변관식과 함께 한국적인 산수화를 개척한 것으로 평가받는다. 그러나 황량한 분위기나 짧은 붓질이 일본의 남화풍과 유사하다는 지적도 있다.\n항일과 친일 논란\n동아일보에서 삽화를 그리는 미술 담당 기자로 근무하던 1936년, 일장기 말소 사건에 연루되어 고초를 겪었다. 그는 이길용의 일장기 말소 제안에 동조하여 손기정의 사진에서 일장기를 처음 삭제한 사람으로 알려져 있다.\n일제강점기 말기에 조선미술가협회 일본화부에 가담하고, 반도총후미술전람회 심사위원을 지내는 등 국방헌금을 모금하기 위한 국책 기획전에 참가하여 친일 행위를 한 바 있다. 《매일신보》에 징병제 실시를 축하하며 기고한 삽화 〈나팔수〉 등 친일 작품도 남아 있다.\n2008년 민족문제연구소가 친일인명사전에 수록하기 위해 정리한 친일인명사전 수록예정자 명단 미술 부문에 월북 화가인 장남 이건영과 함께 선정되었다."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
+  },
   "a-a-f": {
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-08"
@@ -3038,6 +3267,10 @@
   "a-a1d9dd436c": {
     "wiki_fetched": "2026-12-10",
     "miss": "2026-12-11"
+  },
+  "a-a20ee3c745": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-a2391a78e3": {
     "miss": "2026-12-10",
@@ -3074,6 +3307,10 @@
   },
   "a-a4ab662e45": {
     "wiki_fetched": "2026-12-01"
+  },
+  "a-a4ae2086ec": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-a5ee30f713": {
     "qid": "Q15732855",
@@ -4287,6 +4524,10 @@
     "en_title": "Adam Willaerts",
     "fetched": "2026-12-04"
   },
+  "a-ade80370c3": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-adelaide-labille-guiard": {
     "qid": "Q235647",
     "facts": {
@@ -4739,6 +4980,59 @@
       ]
     },
     "wiki_fetched": "2026-12-03"
+  },
+  "a-adolphe-appian": {
+    "qid": "Q365656",
+    "facts": {
+      "birth": "1818-08-23",
+      "death": "1898-04-29",
+      "birthplace": "리옹",
+      "deathplace": "5th arrondissement of Lyon",
+      "birth_coord": "Point(4.835 45.7675)",
+      "death_coord": "Point(4.799044444 45.75845)",
+      "nationality": [
+        "프랑스"
+      ],
+      "movements": [
+        "바르비종 화파"
+      ],
+      "genres": [
+        "초상"
+      ],
+      "occupations": [
+        "화가",
+        "그래픽 예술가",
+        "에칭화가",
+        "동판화가",
+        "데생화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Adolphe_Appian.jpg/1280px-Adolphe_Appian.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolphe%20Appian.jpg",
+    "sig": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Signature_Adolphe_Appian_%281818-1898%29.png/500px-Signature_Adolphe_Appian_%281818-1898%29.png",
+    "ko_title": "",
+    "en_title": "Adolphe Appian",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Adolphe Appian",
+      "url": "https://en.wikipedia.org/wiki/Adolphe_Appian",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Adolphe Appian (born as Jacques Barthelemy Adolphe Appian; 28 August 1819 – 29 April 1898) was a French landscape painter and etcher."
+        },
+        {
+          "h": "Early life",
+          "t": "Appian was born in Lyon and changed his name to Adolphe Appian at age fifteen. At the age of fifteen Appian attended the Ecole des Beaux-Arts at Lyon which was an art school which specialized in training to decorate fabrics by a local silk industry. He studied under Jean-Michel Grobon and Augustin Alexandre Thierrat. Later he opened a studio in Lyon and worked as a graphic designer. He travelled to Paris to finish his studies and after he had exhibited a painting and a charcoal drawing in the Salon of 1853 he became friends with Camille Corot and Charles-François Daubigny who greatly influenced his style. Appian was elected a Chevalier of the Legion of Honour."
+        },
+        {
+          "h": "Works",
+          "t": "In 1866, Appian's two works that he exhibited in Paris were bought by Napoleon III and by princess Mathilde. He painted at the beginning of his career atmospheric pictures in a monochromatic palette of the riverside of the Rhone and the south of France. In 1870 he changed his style to use brilliant and striking color in his paintings but he still continued to make charcoal drawings as well as small etchings of landscapes in the Barbizon style.\nAs an etcher, he had a distinct influence on the American artist, Stephen Parrish.\nAppian died in Lyon on 29 April 1898."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
   },
   "a-adolphe-bernard": {
     "wiki_fetched": "2026-12-04",
@@ -5816,6 +6110,10 @@
     "en_title": "Adrien Moreau",
     "fetched": "2026-12-10"
   },
+  "a-ae11201f4b": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-ae35cdb34c": {
     "miss": "2026-12-11",
     "wiki_fetched": "2026-12-11"
@@ -6346,6 +6644,73 @@
       ]
     },
     "wiki_fetched": "2026-12-01"
+  },
+  "a-aime-jules-dalou": {
+    "qid": "Q551648",
+    "facts": {
+      "birth": "1838-12-31",
+      "death": "1902-04-15",
+      "birthplace": "파리",
+      "deathplace": "파리",
+      "birth_coord": "Point(2.352222222 48.856666666)",
+      "death_coord": "Point(2.352222222 48.856666666)",
+      "nationality": [
+        "프랑스"
+      ],
+      "movements": [
+        "사실주의"
+      ],
+      "genres": [
+        "초상"
+      ],
+      "occupations": [
+        "예술가",
+        "조각가",
+        "파리 코뮌 지지자"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Dalou_dans_son_atelier.jpg/1280px-Dalou_dans_son_atelier.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Dalou%20dans%20son%20atelier.jpg",
+    "sig": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Autographe_Dalou.jpg/500px-Autographe_Dalou.jpg",
+    "ko_title": "",
+    "en_title": "Jules Dalou",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Jules Dalou",
+      "url": "https://en.wikipedia.org/wiki/Jules_Dalou",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Aimé-Jules Dalou (French: [ɛme ʒyl dalu]; 31 December 1838 – 15 April 1902) was a 19th-century French sculptor, admired for his perceptiveness, execution, and unpretentious realism."
+        },
+        {
+          "h": "Early life",
+          "t": "Born in Paris to a working-class family of Huguenot background, he was raised in an atmosphere of secularity and Republican socialism. He was the pupil of Jean-Baptiste Carpeaux, who sponsored him for the Petite École (future École nationale supérieure des arts décoratifs), where he sympathized with Alphonse Legros and Fantin-Latour.\nIn 1854, he attended the École des Beaux-Arts de Paris in the François-Joseph Duret classroom.  He combined the vivacity and richness of Carpeaux, for \"he was, technically, one of the most distinguished modellers of his time\", with the academic insistence on harmonious outlines and scholarly familiarity with the work of Giambologna, Pierre Puget, Peter Paul Rubens and others."
+        },
+        {
+          "h": "Career",
+          "t": "Dalou first exhibited at the Paris Salon in 1861, but he made no secret of his working-class sympathies. His politics obstructed his career under the Second Empire: he was repeatedly refused the Prix de Rome that opened sculptors' careers to future official commissions. He started to work for decorators, and through this work met Auguste Rodin and began their friendship.\nHe made a quiet living providing decorative sculpture for the structures that lined Paris's new boulevards and providing wax models for jewelry. He married Irma Vuillier, a partnership that sustained him throughout his life. They had one daughter, Georgette, who was mentally handicapped and required constant care. Dalou's Daphnis and Chloe shown at the Paris Salon of 1869, was purchased by the State.\nHaving identified himself too publicly with the Paris Commune of 1871, as curator at the Musée du Louvre under Gustave Courbet, he took refuge in England in July 1871, staying at first with his friend the painter and engraver Alphonse Legros. He rapidly made a name through his appointment teaching at the South London Technical Art School and the South Kensington School of Art, also in London."
+        },
+        {
+          "h": "English exile",
+          "t": "In his eight-year English exile, Dalou's association with City and Guilds of London Art School, the National Art Training School and the artists of the New Sculpture movement laid the foundation for new developments in the post-classical British school of sculpture. He also recommended his friend and colleague Édouard Lantéri to move from France to England.  At the same time Dalou executed a remarkable series of terracotta statuettes and groups, such as A French Peasant Woman and The Reader; a series of Boulogne women, such as A Woman of Boulogne telling her Beads; and a series of informal terracotta portrait busts of friends and acquaintances, rarely signed. He was commissioned to produce the large public fountain called Charity, erected at the back of the Royal Exchange (1878), and for Queen Victoria a monument to two young granddaughters in her private chapel at Windsor (1878)."
+        },
+        {
+          "h": "Return to France",
+          "t": "He returned to France in 1879, after the declaration of amnesty, and produced a number of masterpieces. His great relief of Mirabeau replying to Dreux-Brézé illustrating an encounter of 23 June 1789, which was exhibited in 1883 and later at the Palais Bourbon, and the highly decorative panel Fraternity were followed in 1885 by The Triumph of Silenus. For the city of Paris he executed his most elaborate piece, The Triumph of the Republic, erected after twenty years of work in the Place de la Nation, showing a symbolical figure of the Republic, aloft on her car, drawn by lions led by Liberty, attended by Labour and Justice, and followed by Abundance."
+        },
+        {
+          "h": "Death and legacy",
+          "t": "Dalou died in Paris on 15 April 1902, aged 63, and was interred in the Cimetière du Montparnasse in Paris.  His auction record, set at Sotheby's on 21 May 2014 is £362,500 for Boulonnaise Allaitant Son Enfant (a young mother from Boulogne feeding her child)."
+        },
+        {
+          "h": "Other works",
+          "t": "Antoine-Laurent Lavoisier, National Gallery of Scotland 1866\nFunerary monument to Auguste Blanqui, Père-Lachaise, 1885\nMonument to Victor Noir, Père-Lachaise, 1891\nMonument to Léon Gambetta, Bordeaux, completed after his death by Camille Lefèvre and installed in 1904\nBust of Alfred Roll, ca 1895, terracotta model for the monument to Jean-Charles Adolphe Alphand, Paris, Musée du Petit Palais\nFame, 1886, bronze, Bayonne, Musée Bonnat\nNational Museum of Serbia\nSeating Male Figure, bronze, c.1885\nMusée d'Orsay, Paris\nFemme nue lisant dans un fauteuil, bronze, 1878\nGrand Paysan, bronze, 197 x 70 x 68 cm\nLiseuse, vers 1875, bronze\nCouseuse\nTravailleur debout tenant une bêche, bronze\nTonnelier avec des cordes, bronze, for a projected Monument to Labour\nRebatteur de faux, bronze, for the Monument to Labour"
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
   },
   "a-akan-artist": {
     "miss": "2026-12-03",
@@ -7685,6 +8050,10 @@
     },
     "wiki_fetched": "2026-12-01"
   },
+  "a-alessandro-paganino": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-alessandro-turchi": {
     "wiki": {
       "lang": "en",
@@ -8159,6 +8528,10 @@
     "ko_title": "알렉산드르 안드레예비치 이바노프",
     "en_title": "Alexander Andreyevich Ivanov",
     "fetched": "2026-12-03"
+  },
+  "a-alexander-jackson-davis": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-alexander-pope": {
     "wiki_fetched": "2026-12-04",
@@ -13042,6 +13415,10 @@
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-03"
   },
+  "a-anonymous-italian-18th-century": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-anonymous-italian-19th-century": {
     "wiki_fetched": "2026-12-10",
     "miss": "2026-12-11"
@@ -15363,6 +15740,26 @@
   "a-antwerp-16th-century": {
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-10"
+  },
+  "a-aoki-shukuya": {
+    "qid": "Q60686375",
+    "facts": {
+      "birth": "1737",
+      "death": "1802",
+      "nationality": [
+        "일본"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "",
+    "fetched": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-apollinary-vasnetsov": {
     "wiki_fetched": "2026-12-03",
@@ -22503,6 +22900,40 @@
     "miss": "2026-12-12",
     "wiki_fetched": "2026-12-12"
   },
+  "a-c0720d4fb5": {
+    "qid": "Q18380716",
+    "facts": {
+      "birth": "1935-10-08",
+      "nationality": [
+        "대한민국"
+      ],
+      "occupations": [
+        "만화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "김기백 (만화가)",
+    "en_title": "",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "ko",
+      "title": "김기백 (만화가)",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EA%B8%B0%EB%B0%B1_(%EB%A7%8C%ED%99%94%EA%B0%80)",
+      "sections": [
+        {
+          "h": "생애",
+          "t": "1935년 부산 동래에서 태어났다. 1956년 부산공업고등학교를 졸업한 뒤 한양공과대학 전기공학과에 합격했으나 등록을 포기하고, 서라벌예술대학 연극영화과에 입학하였다. 그러나 서라벌예대 역시 약 1년간 수학한 뒤 중퇴하였다.\n1961년 명동의 한 다방에서 캐리커처를 그리던 모습을 《전남매일신문》 기자가 눈여겨보면서 만화가로 데뷔하였다. 네 칸 만화 〈나비영감〉을 《전남매일신문》에 연재하였다. 그러나 철도청의 철도요금 인상을 풍자·비판한 내용으로 인해 신문 연재를 중단하게 되었다.\n이후 대한문화공사에서 약 1년간 편집장으로 근무한 뒤 그만두고, 1963년 동원문고에서 단행본 《날라리 어사》를 출간하면서 본격적으로 만화 창작 활동을 시작하였다.\n하고명, 임창 등과 함께 만화방을 중심으로 유통되던 명랑만화의 계보를 이어간 대표적인 작가로 활동하였다. 1966년부터 '오성문고'를 통해 작품을 발표했으며, 1973년부터는 '소년한국일보사'를 통해 다양한 만화 작품을 선보였다. 1990년대 말까지 약 300여 편의 작품을 발표한 것으로 알려져 있다.\n대표작으로는 〈행운아〉, 〈대성공 시리즈〉, 〈인생 마라톤 시리즈〉, 〈태양열 시대〉 등이 있으며, 이 작품들은 당시 어린이 독자들에게 큰 인기를 얻었다. 특히 일상적인 소재와 유쾌한 이야기, 익살스러운 그림체를 바탕으로 어린이들에게 친숙하게 다가갔다.\n1969년에는 당시 여성 만화가로 활동하던 민애니와 결혼하였다. 두 사람 사이에는 3남 1녀가 있으며, 1980년대 후반에는 함께 행진만화학원을 운영하기도 했다.\n한국만화가협회 소속 만화가 김기백의 사망 여부는 현재 확인되지 않고 있다."
+        },
+        {
+          "h": "작품 활동",
+          "t": "1962《나비영감》\n1965《고물딱지》\n1966《행운아》\n1970《대성공 광부들》,《새해의 종소리》\n1975《고거창의 빨간바지》,《소년 학도병》\n1976《창경원 호랑이와 인정의 울타리》\n1977《친구를 찾아라》,《우정의 현해탄》,《우정 어린 약속》\n1979《청색별에서 온 소년》,《우주 표류자》\n1980《개구장이 방송국》,《심술작전》\n1988《자린고비 청춘》\n1989《작은 악마의 불시착》\n1993《맹물신랑과 원더풀새댁》\n2008《형아, 영어 수업 어떻게 해?》"
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
+  },
   "a-c0ba924cef": {
     "miss": "2026-12-13",
     "wiki_fetched": "2026-12-13"
@@ -22573,6 +23004,10 @@
     },
     "wiki_fetched": "2026-12-01"
   },
+  "a-c2357212eb": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-c2452503bc": {
     "qid": "Q44007",
     "facts": {
@@ -22632,6 +23067,10 @@
   },
   "a-c271fd8ee9": {
     "wiki_fetched": "2026-12-01"
+  },
+  "a-c2a704afb8": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-c2c4b59f6e": {
     "wiki_fetched": "2026-12-08",
@@ -25309,6 +25748,10 @@
   "a-cd9a85aede": {
     "wiki_fetched": "2026-12-06",
     "miss": "2026-12-11"
+  },
+  "a-cda56e388c": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-ce435c1e91": {
     "miss": "2026-12-03",
@@ -30261,6 +30704,10 @@
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-04"
   },
+  "a-condorhuasi-alamito-artist": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-conrad-faber-von-creuznach": {
     "qid": "Q1126773",
     "facts": {
@@ -30566,6 +31013,52 @@
       ]
     },
     "wiki_fetched": "2026-12-08"
+  },
+  "a-constantin-guys": {
+    "qid": "Q662943",
+    "facts": {
+      "birth": "1802-12-03",
+      "death": "1892-03-13",
+      "birthplace": "Vlissingen",
+      "deathplace": "파리",
+      "birth_coord": "Point(3.57361 51.4425)",
+      "death_coord": "Point(2.352222222 48.856666666)",
+      "nationality": [
+        "프랑스"
+      ],
+      "occupations": [
+        "삽화가",
+        "화가",
+        "언론인",
+        "데생화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/F%C3%A9lix_Nadar_1820-1910_Constantin_Guys.jpg/1280px-F%C3%A9lix_Nadar_1820-1910_Constantin_Guys.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Nadar%201820-1910%20Constantin%20Guys.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Constantin Guys",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Constantin Guys",
+      "url": "https://en.wikipedia.org/wiki/Constantin_Guys",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Constantin Guys (born Ernest-Adolphe Guys de Saint-Hélène, December 3, 1802 – December 13, 1892) was a French Crimean War correspondent, water color painter and illustrator for British and French newspapers."
+        },
+        {
+          "h": "Biography",
+          "t": "Guys was born and baptized in Vlissingen, the son of François Lazare Guys and his second wife, Elisabeth Bétin. His father had been appointed civilian chief of the French Navy in Rochefort in 1796 and was stationed in Vlissingen from 1800 until 1805, after which the family moved to Calais. At the age of 20, Constantin served in the cavalry, but only a little later toured in Greece with Lord Byron. His career as an artist didn't start until he was about 40.\nBaudelaire called him the \"painter of modern life,\" and wrote a long essay on Guys called “Le Peintre de la vie moderne” (1863), in which he extensively praised his works, under the pseudonym \"Monsieur G\". In this essay the poet postulated two quintessentially “modern” subjects for an artist to address: the brothel and the procession of carriage folk in the Bois. Robert de Montesquiou wrote a review of Guys that acknowledged Baudelaire's essay, compared Guys favorably to Whistler, and emphasized his portrayal of details of women's clothing, and horse carriages. Gustave Geffroy wrote a book about Constantin Guys titled \"Constantin Guys, l'historien du Second Empire\" (Constantin Guys, the Historian of the Second Empire)."
+        },
+        {
+          "h": "Works",
+          "t": "Les Champs Élysées, 1922, Pavillon de Marsan du musée du Louvre, L'Illustration n°4123, 10/06/1922.\nPromenade en carosse, ca.1863, pen and ink with watercolor, Museo Cantonale d'Arte de Lugano"
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
   },
   "a-constantin-hansen": {
     "wiki": {
@@ -32237,8 +32730,24 @@
     "wiki_fetched": "2026-12-01"
   },
   "a-d3e5e1adaf": {
-    "miss": "2026-12-13",
-    "wiki_fetched": "2026-12-13"
+    "wiki_fetched": "2026-12-13",
+    "qid": "Q16181911",
+    "facts": {
+      "birth": "1853",
+      "death": "1920",
+      "nationality": [
+        "한국"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "조석진",
+    "en_title": "",
+    "fetched": "2026-12-14"
   },
   "a-d4383794eb": {
     "wiki_fetched": "2026-12-01"
@@ -32307,7 +32816,25 @@
   },
   "a-d9ce4ad820": {
     "wiki_fetched": "2026-12-10",
-    "miss": "2026-12-11"
+    "qid": "Q5103329",
+    "facts": {
+      "birth": "1921-05-02",
+      "death": "2003-03-08",
+      "birthplace": "안성시",
+      "birth_coord": "Point(127.279722222 37.007777777)",
+      "nationality": [
+        "대한민국"
+      ],
+      "occupations": [
+        "시인"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "조병화",
+    "en_title": "Cho Byung-hwa",
+    "fetched": "2026-12-14"
   },
   "a-d9d86ca019": {
     "miss": "2026-12-12",
@@ -33836,6 +34363,10 @@
   "a-deb3c38e65": {
     "wiki_fetched": "2026-12-10",
     "miss": "2026-12-11"
+  },
+  "a-dedham-pottery": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-deedd47a05": {
     "miss": "2026-12-14",
@@ -35429,6 +35960,62 @@
     "en_title": "Dora Wahlroos",
     "fetched": "2026-12-10"
   },
+  "a-doris-ulmann": {
+    "qid": "Q388471",
+    "facts": {
+      "birth": "1882-05-29",
+      "death": "1934-08-28",
+      "birthplace": "뉴욕",
+      "deathplace": "뉴욕",
+      "birth_coord": "Point(-74.006111111 40.712777777)",
+      "death_coord": "Point(-74.006111111 40.712777777)",
+      "nationality": [
+        "미국"
+      ],
+      "occupations": [
+        "사진가",
+        "예술가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Doris_Ulmann.jpg/1280px-Doris_Ulmann.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Doris%20Ulmann.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Doris Ulmann",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Doris Ulmann",
+      "url": "https://en.wikipedia.org/wiki/Doris_Ulmann",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Doris Ulmann (May 29, 1882 – August 28, 1934) was an American photographer, best known for her portraits of the people of Appalachia, particularly craftsmen and musicians, made between 1928 and 1934. She collaborated with writer Julia Peterkin on Roll, Jordan, Roll."
+        },
+        {
+          "h": "Early life and education",
+          "t": "Doris Ulmann was a native of New York City, the daughter of Bernhard and Gertrude (Mass) Ulmann. Educated at the Ethical Culture Fieldston School, a socially liberal organization that championed individual worth regardless of ethnic background or economic condition and Columbia University, she intended to become a teacher of psychology. Her interest in photography was at first a hobby but after 1918 she devoted herself to the art professionally.\nShe practiced Pictorialism and was a member of the Pictorial Photographers of America. Ulmann documented the rural people of the South, particularly the mountain peoples of Appalachia and the Gullahs of the Sea Islands, with a profound respect for her sitters and an ethnographer's eye for culture. Ulmann was trained as a pictorialist and graduated from the Clarence H. White School of Modern Photography. Other students of the school who went on to become notable photographers include Margaret Bourke-White, Anne Brigman, Dorothea Lange, Paul Outerbridge, and Karl Struss. Her work was exhibited in various New York galleries, and published in Theatre Arts Monthly, Mentor, Scribner's Magazine, and Survey Graphic."
+        },
+        {
+          "h": "Career",
+          "t": "Ulmann was married for a time to Dr. Charles H. Jaeger, a fellow Pictorialist photographer and an orthopedic surgeon on the staff of Columbia University Medical School and a likely connection for her 1920 Hoeber publication The Faculty of the College of Physicians & Surgeons, Columbia University in the City of New York: Twenty-Four portraits. This was followed in 1922 by the publication of her Book of Portraits of the Medical Faculty of the Johns Hopkins University; the 1925 A Portrait Gallery of American Editors, and in 1933, Roll, Jordan Roll, the text by Julia Peterkin. The fine art edition of Roll, Jordan Roll is considered to be one of the more beautiful books ever produced.\nIn an interview with Dale Warren of Bookman, Doris Ulmann referred to her particular interest in portraits. \"The faces of men and women in the street are probably as interesting as literary faces, but my particular human angle leads me to men and women who write. I am not interested exclusively in literary faces, because I have been more deeply moved by some of my mountaineers than by any literary person."
+        },
+        {
+          "h": "Death and legacy",
+          "t": "In failing health, Ulmann  collapsed in August 1934 while working near Asheville, North Carolina, and returned to New York. Ulmann died August 28, 1934.\nUpon Ulmann's death, a foundation she had established took custody of her images. Allen Eaton, John Jacob Niles, Olive Dame Campbell (of the John C. Campbell Folk School in Brasstown, North Carolina), Ulmann's brother-in-law Henry L. Necarsulmer, and Berea schoolteacher Helen Dingman were named trustees. Samuel H. Lifshey, a New York commercial photographer, developed the negatives Ulmann had exposed during her final trip, and then made proof prints from the vast archive of more than 10,000 glass plate negatives. (Lifshey also developed the 2,000 exposed negatives from Ulmann's last expedition, and produced the prints for Eaton's book.) The proof prints were mounted into albums, which were annotated by John Jacob Niles and Allen Eaton, chair of the foundation and another noted folklorist, to indicate names of the sitters and dates of capture."
+        },
+        {
+          "h": "Published in Ulmann's lifetime",
+          "t": "Ulmann, D. (1919). The faculty of the College of Physicians & Surgeons, Columbia University in the City of New York. New York, Hoeber.\nUlmann, D. (1920). The faculty of the College of Physicians & Surgeons, Columbia University in the City of New York: twenty-four portraits. New York, Hoeber.\nUlmann, D. et al. (1922). A book of portraits of the faculty of the Medical Department of the Johns Hopkins University, Baltimore. Baltimore, Johns Hopkins Press.\nUlmann, D. (1925). A portrait gallery of American editors. New York, W.E. Rudge.\nUlmann, D. (1928). \"Among the Southern mountaineers: camera portraits of types of character reproduced from photographs recently made in the highlands of the South,\" The Mentor, v.16 pp. 23–32. New York, N.Y., Crowell Pub. Co.\nPeterkin, J. M., D. Ulmann, et al. (1933). Roll, Jordan, roll. Indianapolis, Bobbs-Merrill.\n[unattributed] (1930). \"The stuff of American drama in photographs by Doris Ulmann,\" Theatre Arts Monthly, v. 14 pp. 132–146. New York, NY: Theatre Arts, Inc."
+        },
+        {
+          "h": "Later works",
+          "t": "Eaton, A. H., D. Ulmann, et al. (1937). Handicrafts of the Southern highlands; with an account of the rural handicraft movement in the United States and suggestions for the wider use of handicrafts in adult education and in recreation. New York, Russell Sage Foundation.\nUlmann, D. (1971). The Appalachian photographs of Doris Ulmann. Penland, N.C. Jargon Society.\nUlmann, D., R. Coles, et al. (1974). The darkness and the light. [New York] Aperture.\nUlmann, D., J. J. Niles, et al. (1976). The Appalachian photographs. Highlands, N.C., Jargon Society.\nUlmann, D. (1976). Photographs of Appalachian craftsmen: a retrospective exhibition, April 6-May 1, 1976. Cullowhee, N.C., Western Carolina University.\nUlmann, D., et al. (1978). An exhibition for the dedication of the Traylor Art Building, Berea College, Berea, Kentucky: Doris Ulmann's photographs; ritual clay: Walter Hyleck; the Berea College collection. Berea, Ky., Berea College.\nUlmann, D. and D. Willis-Thomas (1981). Photographs by Doris Ulmann: the Gullah people [exhibition] June 1-July 31, 1981, Schomburg Center for Research in Black Culture, The New York Public Library Astor Lenox and Tilden Foundations."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
+  },
   "a-doris-ulmann-29-may-1882-28-aug-1934": {
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-04"
@@ -36001,12 +36588,24 @@
     "miss": "2026-12-14",
     "wiki_fetched": "2026-12-14"
   },
+  "a-e5657835e5": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
+  "a-e5f8c61840": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-e610719d62": {
     "wiki_fetched": "2026-12-01"
   },
   "a-e62d40b7fc": {
     "miss": "2026-12-06",
     "wiki_fetched": "2026-12-06"
+  },
+  "a-e6fa16157a": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-e8238f4c6c": {
     "wiki_fetched": "2026-12-01"
@@ -36154,6 +36753,14 @@
   },
   "a-eb3740d38f": {
     "wiki_fetched": "2026-12-01"
+  },
+  "a-ec7d19067b": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
+  "a-ed0aab63b1": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-edae2e4d0b": {
     "miss": "2026-12-14",
@@ -40651,6 +41258,68 @@
     "en_title": "Enguerrand Quarton",
     "fetched": "2026-12-10"
   },
+  "a-ennemond-alexandre-petitot": {
+    "qid": "Q1130091",
+    "facts": {
+      "birth": "1727-02-17",
+      "death": "1801-02-03",
+      "birthplace": "리옹",
+      "deathplace": "Marore",
+      "birth_coord": "Point(4.835 45.7675)",
+      "death_coord": "Point(10.356611111 44.773472222)",
+      "nationality": [
+        "프랑스"
+      ],
+      "occupations": [
+        "건축가",
+        "조각사",
+        "그래픽 예술가",
+        "데생화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/F.Gabbi_Ennemond_Petitot.jpg/1280px-F.Gabbi_Ennemond_Petitot.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/F.Gabbi%20Ennemond%20Petitot.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Ennemond Alexandre Petitot",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Ennemond Alexandre Petitot",
+      "url": "https://en.wikipedia.org/wiki/Ennemond_Alexandre_Petitot",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Ennemond Alexandre Petitot (17 February 1727 – 3 February 1801) was a French-born architect, mainly active in the Duchy of Parma. His projects envisioning updating the Duchy along the lines of the Neoclassical style regnant in France."
+        },
+        {
+          "h": "Biography",
+          "t": "He was born in Lyon in 1727, and by 1741, he had joined the studio of the architect Jacques Soufflot. From there he moved to study at the Académie royale d'architecture in Paris. In 1745 he won the Prix de Rome and left Paris for a five-year stay in the eternal city. In Rome, Petitot was recruited by the prime minister Guillaume du Tillot to become the architect of the recently installed Bourbon Dukes in Parma."
+        },
+        {
+          "h": "In Parma",
+          "t": "Petitot was charged with several construction projects in the duchy. In the early 1750s, he renovated the Ducal Palace of Colorno with its gardens. From 1754 he worked on the Ducal Garden of Parma, in collaboration with the French sculptor Jean Baptiste Boudard (1710-1768). In 1767, he designed the tempietto inside the park, in honor of Ferdinand of Bourbon and Maria Amalia of Habsburg-Lorraine, the new reigning couple."
+        },
+        {
+          "h": "1760s",
+          "t": "In the 1760s, Petitot was mainly occupied in transforming the appearance of Parma by redecorating the façades of various major buildings. In the Piazza Grande he worked on the façades of San Pietro Apostolo (1760–62), using a design based on the Trevi Fountain in Rome and the façade of Saint-Roch, Paris (by Jacques Lemercier, 1740), and the Governor’s Palace (1760).\nIn 1763–4 he redesigned the façade of the Casino dei Nobili in a 16th-century revival style filtered through French Baroque classicism. He was also active at that time in constructing one of the first examples in Italy of the French boulevard – the Stradone, which terminates at the elegant Casino del Caffè dello Stradone, designed in the style of contemporary French buildings by Ange-Jacques Gabriel and Soufflot. At the Western end of the Stradone, at the intersection with Strada Firini, he erected the Colonna Borbone (Bourbon column), a 90-foot monumental free-standing doric column topped by Bourbon coat of arms\nAmong Petitot’s unrealized projects was one for a grandiose new Ducal Palace (1765–8), which would have completely disrupted the urban grain of one part of the city; this was abandoned through lack of funds."
+        },
+        {
+          "h": "Fall from grace",
+          "t": "When Du Tillot, his chief supporter at the court in Parma, lost favour in 1771, Petitot took refuge in the field of imaginary architecture (or was relegated to it). He still held the title of First Architect to the Duke, but his activity was limited to having a share in the Congregazione degli Edili and in the Academy of Fine Arts of Parma (he was one of the founders), where he conducted a renowned school of architecture. With the dislocations occurring Northern Italy after the French Revolution, the influence and scope of commissions for Petitot waned. He died in his villa in Marore, where he had built a small private theater (teatrino)."
+        },
+        {
+          "h": "Legacy",
+          "t": "Petitot's refined taste, which expressed a moment of transition between the styles of Louis XV and Louis XVI, Kings of France, placed him at the forefront of artistic culture in contemporary Italy and gave him an easy predominance over local artists. This taste later spread to all of northern Italy, partly through the influence of his pupils at the Accademia di Belle Arti."
+        },
+        {
+          "h": "Select works",
+          "t": "Venaria (Ducal hunting lodge) at Colorno (1753)\nApartments and Staircase of Honour for the Ducal Palace of Colorno (1755)\nSculptural Vases for the Ducal Garden in Parma, similar to those found in the Gardens of Versailles (1754)\nLoggia of the theater of the Ducal Palace of Parma (with Boudard; 1760)\nA design for the reconstruction of the Ducal Palace of Parma, started but not completed (1766-1769)\nFaçade of the church of San Pietro (1761-1762)\nAra Amicitiae (1769, since destroyed)\nDesigns for the Biblioteca Palatina (1766)\nTemple of Arcadia in the Dukes' Gardens of Parma"
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
+  },
   "a-enoch-wood-perry": {
     "wiki_fetched": "2026-12-05",
     "qid": "Q5379343",
@@ -40883,6 +41552,26 @@
     "ko_title": "",
     "en_title": "Erik Werenskiold",
     "fetched": "2026-12-03"
+  },
+  "a-ernest-benecke": {
+    "qid": "Q110581541",
+    "facts": {
+      "birth": "1828",
+      "death": "1884",
+      "nationality": [
+        "영국"
+      ],
+      "occupations": [
+        "사진가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "",
+    "fetched": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-ernest-c-peixotto": {
     "wiki_fetched": "2026-12-03",
@@ -42699,6 +43388,10 @@
     "miss": "2026-12-10",
     "wiki_fetched": "2026-12-10"
   },
+  "a-f1f1977072": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-f1fc7735da": {
     "wiki_fetched": "2026-12-10",
     "miss": "2026-12-11"
@@ -43363,6 +44056,34 @@
     "ko_title": "",
     "en_title": "Federico de Madrazo y Kuntz",
     "fetched": "2026-12-08"
+  },
+  "a-federico-de-vinciolo": {
+    "qid": "Q5441081",
+    "facts": {
+      "death": "1622",
+      "occupations": [
+        "디자이너",
+        "데생화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Federico de Vinciolo",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Federico de Vinciolo",
+      "url": "https://en.wikipedia.org/wiki/Federico_de_Vinciolo",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Federico de Vinciolo or Federico Vinciolo was a sixteenth-century lace-maker and pattern designer attached to the court of Henry II of France.  He was granted a monopoly on manufacturing lace ruffs in France.\nHis book of needlework patterns, Les Singuliers et Nouveaux Pourtaicts, was published in many editions between 1587 and 1623.\nAn unabridged reprint of a 1909 facsimile of this book was issued by Dover Books as Renaissance Patterns for Lace, Embroidery and Needlepoint in 1971."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
   },
   "a-federiko-benkovic": {
     "wiki_fetched": "2026-12-04",
@@ -47258,6 +47979,49 @@
     "ko_title": "",
     "en_title": "Francis Swaine",
     "fetched": "2026-12-10"
+  },
+  "a-francis-towne": {
+    "qid": "Q5482614",
+    "facts": {
+      "birth": "1739-08-19",
+      "death": "1816-07-07",
+      "birthplace": "엑서터",
+      "deathplace": "런던",
+      "birth_coord": "Point(-3.526944444 50.725555555)",
+      "death_coord": "Point(-0.1275 51.507222222)",
+      "nationality": [
+        "그레이트브리튼 아일랜드 연합왕국"
+      ],
+      "genres": [
+        "풍경화"
+      ],
+      "occupations": [
+        "화가",
+        "수채화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Francis Towne",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Francis Towne",
+      "url": "https://en.wikipedia.org/wiki/Francis_Towne",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Francis Towne (1739 – 7 July 1816) was a British watercolour painter of landscapes that range from the English Lake District to Naples and Rome. After a long period of obscurity, his work has been increasingly recognised from the early 20th century onwards."
+        },
+        {
+          "h": "Biography",
+          "t": "Towne was born in Isleworth in Middlesex, the son of a corn chandler.  In 1752 he was apprenticed to a leading coach painter in London, Thomas Brookshead. In 1759 he won a design prize from the Society of Arts, and studied for a while at St Martin's Lane Academy; according to his pupil John White Abbott many years later, around this time he also studied under the court portraitist John Shackleton.\nIn 1763 Towne was employed by a coach painter called Thomas Watson in Long Acre, and went to Exeter on business, where he soon settled.  He had already begun painting in oils and also taught drawing, and now he began to accept commissions from wealthy families in Devon.  After a tour of north Wales in 1777, undertaken with his friend, the Exeter lawyer James White (1744–1825), he began to specialize in watercolours.\nIn 1780 he travelled to Rome, where he knew, and painted with, John \"Warwick\" Smith, who had been there since 1776, and William Pars, a friend from London.  He spent a month in Naples in March 1781, staying with Thomas Jones.  After returning to Rome, and excursions to Tivoli and other nearby areas, he travelled home to England with Smith, passing over the Alps."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
   },
   "a-francis-wheatley": {
     "wiki_fetched": "2026-12-03",
@@ -54777,8 +55541,31 @@
     "wiki_fetched": "2026-12-03"
   },
   "a-george-overbury-pop-hart": {
-    "miss": "2026-12-14",
-    "wiki_fetched": "2026-12-14"
+    "wiki_fetched": "2026-12-14",
+    "qid": "Q16029197",
+    "facts": {
+      "birth": "1868-05-10",
+      "death": "1933-09-09",
+      "birthplace": "케어로",
+      "deathplace": "포트리",
+      "birth_coord": "Point(-89.180277777 37.013055555)",
+      "death_coord": "Point(-73.97 40.850833333)",
+      "nationality": [
+        "미국"
+      ],
+      "occupations": [
+        "화가",
+        "수채화가",
+        "에칭화가",
+        "데생화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Pop_Hart_-_Happy_days_%28self-portrait%29_LCCN2003666038_%28cropped%29.jpg/1280px-Pop_Hart_-_Happy_days_%28self-portrait%29_LCCN2003666038_%28cropped%29.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Pop%20Hart%20-%20Happy%20days%20%28self-portrait%29%20LCCN2003666038%20%28cropped%29.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Pop Hart",
+    "fetched": "2026-12-14"
   },
   "a-george-p-a-healy": {
     "wiki_fetched": "2026-12-03",
@@ -65129,6 +65916,48 @@
     "fetched": "2026-12-01",
     "wiki_fetched": "2026-12-01"
   },
+  "a-haviland-co": {
+    "wiki": {
+      "lang": "en",
+      "title": "Haviland & Co.",
+      "url": "https://en.wikipedia.org/wiki/Haviland_%26_Co.",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Haviland & Co. is a manufacturer of Limoges porcelain in France, begun in the 1840s by the American Haviland family, importers of porcelain to the U.S., which has always been the main market. Its finest period is generally accepted to be the late 19th century, when it tracked wider artistic styles in innovative designs in porcelain, as well as stoneware and sometimes other ceramics."
+        },
+        {
+          "h": "History",
+          "t": "American David Haviland was a New York–based importer/exporter who imported French porcelains.Charles Haviland explained his father's history as such:\n\"In 1839, my father was an importer of English Porcelain and earthenware in New York, when he happened to see a French porcelain tea service that had, I know not how, found its way across the Atlantic. My father found the material of this service quite superior to that of the English porcelain and earthenware that had been the object of his trade and thought it would be a good thing to be the first in America to introduce tableware very superior to that in use in his country at that time...he went to France with his samples, asking anyone he thought might know, in what locality they had been made. Finally, in Paris, he was told it had to be Limoges porcelain.\"\nWhile others were selling French wares, David Haviland recognized the quality of French wares and pivoted his importing business to center around French porcelains. Initially, he moved to France in 1842 and by sold wares directly to his brothers who remained in New York. Soon after beginning operations, he decided to open his own manufacturing factory."
+        },
+        {
+          "h": "Today",
+          "t": "Haviland & Co. is operating as Haviland Company, though the facilities are now modernized and now sell silverware, crystal, and giftware in addition to porcelain."
+        },
+        {
+          "h": "Porcelain",
+          "t": "Many of the older pieces are still in existence and are desirable as an antique or collectable. It is estimated that there are as many as 60,000 Haviland porcelain patterns, though it is difficult to determine as many of the patterns have never been formally named or catalogued, and factory records are incomplete. Attempts to catalogue the pieces have resulted in several systems, including the creation of Schleiger numbers, and informal naming by collectors."
+        },
+        {
+          "h": "Schleiger Numbers",
+          "t": "This numbering system was developed by Arlene Schleiger beginning in the 1930s and was published in 6 volumes, and covered approximately 4000 examples of Haviland & Co. porcelain. 34372"
+        },
+        {
+          "h": "Prominent examples",
+          "t": "Haviland has produced many prominent pieces, including:\nA \"solferino\" (purple bordered) hard-paste service in 1861 for use in the White House during the administration of Abraham Lincoln."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14",
+    "qid": "Q3128706",
+    "facts": {},
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Haviland & Co.",
+    "fetched": "2026-12-14"
+  },
   "a-hayley-lever-american-b-adelaide-australia-18761958": {
     "wiki_fetched": "2026-12-05",
     "miss": "2026-12-06"
@@ -67084,6 +67913,31 @@
       ]
     },
     "wiki_fetched": "2026-12-01"
+  },
+  "a-henri-simon-thomassin": {
+    "qid": "Q3132017",
+    "facts": {
+      "birth": "1687-02-25",
+      "death": "1741",
+      "birthplace": "파리",
+      "deathplace": "파리",
+      "birth_coord": "Point(2.352222222 48.856666666)",
+      "death_coord": "Point(2.352222222 48.856666666)",
+      "nationality": [
+        "프랑스"
+      ],
+      "occupations": [
+        "판화가",
+        "동판화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Henry_Simon_Thomassin%2C_PA08493.jpg/1280px-Henry_Simon_Thomassin%2C_PA08493.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Simon%20Thomassin%2C%20PA08493.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "",
+    "fetched": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-henri-victor-regnault": {
     "wiki_fetched": "2026-12-06",
@@ -90564,6 +91418,24 @@
     "en_title": "John Thomson (photographer)",
     "fetched": "2026-12-11"
   },
+  "a-john-townsend": {
+    "qid": "Q105529702",
+    "facts": {
+      "nationality": [
+        "영국"
+      ],
+      "occupations": [
+        "화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "",
+    "fetched": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-john-trumbull": {
     "wiki": {
       "lang": "ko",
@@ -91549,8 +92421,32 @@
     "fetched": "2026-12-07"
   },
   "a-joris-van-der-haagen": {
-    "miss": "2026-12-13",
-    "wiki_fetched": "2026-12-13"
+    "wiki_fetched": "2026-12-13",
+    "qid": "Q1912387",
+    "facts": {
+      "birth": "1615",
+      "death": "1669-05-23",
+      "birthplace": "아른험",
+      "deathplace": "헤이그",
+      "birth_coord": "Point(5.916666666 51.983333333)",
+      "death_coord": "Point(4.31 52.08)",
+      "nationality": [
+        "네덜란드 공화국"
+      ],
+      "genres": [
+        "풍경화"
+      ],
+      "occupations": [
+        "화가",
+        "예술가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Beaux-Arts_de_Carcassonne_-_Environs_d%27Arnhem_-_Joris_van_der_Haagen.jpg/1280px-Beaux-Arts_de_Carcassonne_-_Environs_d%27Arnhem_-_Joris_van_der_Haagen.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Beaux-Arts%20de%20Carcassonne%20-%20Environs%20d%27Arnhem%20-%20Joris%20van%20der%20Haagen.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Joris van der Haagen",
+    "fetched": "2026-12-14"
   },
   "a-jose-antolinez": {
     "wiki_fetched": "2026-12-03",
@@ -91816,6 +92712,65 @@
     "ko_title": "",
     "en_title": "Josef Rebell",
     "fetched": "2026-12-04"
+  },
+  "a-josefa-de-obidos": {
+    "qid": "Q269338",
+    "facts": {
+      "birth": "1630-02-20",
+      "death": "1684-07-22",
+      "birthplace": "세비야",
+      "deathplace": "오비두스",
+      "birth_coord": "Point(-5.995 37.388611111)",
+      "death_coord": "Point(-9.157131 39.361952)",
+      "nationality": [
+        "포르투갈 왕국",
+        "스페인"
+      ],
+      "genres": [
+        "정물화"
+      ],
+      "influenced_by": [
+        "프란시스코 데 수르바란"
+      ],
+      "occupations": [
+        "예술가",
+        "화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Virgem_com_o_Menino_%28c.1680%29_-_Josepha_Ayala_%281630-1684%29_%2850416949808%29.jpg/1280px-Virgem_com_o_Menino_%28c.1680%29_-_Josepha_Ayala_%281630-1684%29_%2850416949808%29.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgem%20com%20o%20Menino%20%28c.1680%29%20-%20Josepha%20Ayala%20%281630-1684%29%20%2850416949808%29.jpg",
+    "sig": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Assinatura_de_Josefa_de_%C3%93bidos.jpg/500px-Assinatura_de_Josefa_de_%C3%93bidos.jpg",
+    "ko_title": "",
+    "en_title": "Josefa de Óbidos",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Josefa de Óbidos",
+      "url": "https://en.wikipedia.org/wiki/Josefa_de_%C3%93bidos",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Josefa de Óbidos (Portuguese: [ʒuˈzɛfɐ ð(j) ˈɔβiðuʃ]; c. 1630 – 22 July 1684) was a Spanish-born Portuguese painter. Her birth name was Josefa de Ayala Figueira, but she signed her work as \"Josefa em Óbidos\" or \"Josefa de Ayalla\". All of her work was executed in Portugal, her father's native country, where she lived from the age of four. Approximately 150 works of art have been attributed to Josefa de Óbidos, making her one of the most prolific Baroque artists in Portugal."
+        },
+        {
+          "h": "Biography",
+          "t": "Josefa de Óbidos was baptized in Seville, Spain, on 20 February 1630; her godfather was the notable Sevillian painter Francisco de Herrera the Elder. Her father, Baltazar Gomes Figueira, was a Portuguese painter from the village of Óbidos. He went to Seville in the 1620s to improve his painting technique and, while there, married Catarina de Ayala y Cabrera, a native Andalusian, who would become the mother of Josefa. By 3 May 1634, the family is recorded living in Figueira's native Óbidos on the occasion of the baptism of their first son, Francisco.\nIn 1644, Josefa is documented as a boarder at the Augustinian Convent of Santa Ana in Coimbra, while her father was in nearby Santa Cruz, working on an altarpiece for the church of Nossa Senhora da Graça. While in residence at this convent in 1646, Josefa made engravings of St. Catherine and St. Peter, her earliest signed extant works. Josefa's first signed painting dates to 1647, a small Mystical Marriage of St. Catherine on copper (Museu Nacional de Arte Antiga, Lisbon), completed for the Augustinian Monastery of Santa Cruz in Coimbra."
+        },
+        {
+          "h": "Works",
+          "t": "In the course of her career, Josefa de Óbidos received many important public commissions for altarpieces and other paintings to be displayed in churches and monasteries throughout central Portugal. Examples include the six canvases for the Saint Catherine altarpiece for the church of Santa Maria de Óbidos in 1661, six paintings representing Saint Theresa of Ávila (1672–1673) for the Carmelite Convent of Cascais, an Adoration of the Shepherds for the convent of Santa Madalena in Alcobaça (1669), and four paintings for the Casa de Misericórdia of Peniche (1679).\nMany of her still-life paintings, considered her specialty, are now preserved in the Museu Nacional de Arte Antiga in Lisbon. Among her most famous still lifes are a series of paintings of the months of the year, painted in collaboration with her father and now dispersed among various private collections; each of these paintings consists of a landscape background with a still life in the foreground, composed of the animals, fruits, and vegetables consumed in that month."
+        },
+        {
+          "h": "Historiography",
+          "t": "Josefa de Óbidos was included in several treatises and collections of biographies of artists written in the seventeenth through nineteenth centuries. Vitor Serrão has noted that in many of these writings, \"Josefa de Ayala took on mythic proportions by authors awed by the fact that the artist was a woman.\" In his 1696 treatise on painting, Félix da Costa Meesen counted Josefa among the most important Portuguese artists, writing that she was \"acclaimed far and wide, especially in the neighboring countries...\" In 1736, Damião de Froes Perym praised her \"talent, beauty, and honesty,\" as well as her \"attractiveness.\" In the nineteenth-century unpublished text Memorias historicas e diferentes apontamentos acerca das antiguidades de Óbidos, by an anonymous author, Josefa is described as being \"well known in and outside the kingdom for her paintings, in which she was unique during the time she flourished, as someone who practiced the perfections of art to notable applause and honest praise, living all her life in chaste celibacy.\" This text also describes how Josefa had a close relationship with the queen of Portugal, D."
+        },
+        {
+          "h": "Exhibitions",
+          "t": "Exposição das pinturas de Josefa de Óbidos (Ayala), Museu Nacional de Arte Antiga, Lisbon, 1949\nJosefa de Óbidos e o tempo barroco, Galeria de Pintura do Rei D. Luis, Lisbon, 1991\nThe Sacred and the Profane: Josefa de Óbidos of Portugal, The National Museum of Women in the Arts, Washington, DC, 1997\nJosefa de Óbidos e a invenção do Barroco Português, Museu Nacional de Arte Antiga, Lisbon, 2015\nThe National Gallery, London held a conference 3 July 2026 to highlight the work of Josepha de Obridos in international collections.[1]"
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
   },
   "a-joseph-anton-koch": {
     "wiki": {
@@ -98176,7 +99131,14 @@
   },
   "a-kim-jun-geun": {
     "wiki_fetched": "2026-12-11",
-    "miss": "2026-12-11"
+    "qid": "Q85975156",
+    "facts": {},
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "김준근",
+    "en_title": "",
+    "fetched": "2026-12-14"
   },
   "a-kim-myeong-guk": {
     "qid": "Q626139",
@@ -98620,6 +99582,10 @@
     "ko_title": "",
     "en_title": "",
     "fetched": "2026-12-07"
+  },
+  "a-kolman-helmschmid": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-kongo-artist": {
     "wiki_fetched": "2026-12-03",
@@ -108543,6 +109509,24 @@
     "en_title": "Master of Hoogstraeten",
     "fetched": "2026-12-05"
   },
+  "a-master-of-la-merced": {
+    "qid": "Q110228466",
+    "facts": {
+      "nationality": [
+        "미국"
+      ],
+      "occupations": [
+        "조각가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "",
+    "fetched": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
+  },
   "a-master-of-marradi": {
     "wiki_fetched": "2026-12-03",
     "qid": "Q1689515",
@@ -117022,6 +118006,44 @@
     "en_title": "Okumura Masanobu",
     "fetched": "2026-12-04"
   },
+  "a-okumura-toshinobu": {
+    "qid": "Q3350115",
+    "facts": {
+      "birth": "1709",
+      "death": "1750",
+      "birthplace": "일본",
+      "birth_coord": "Point(136.0 35.0)",
+      "nationality": [
+        "일본"
+      ],
+      "occupations": [
+        "예술가",
+        "우키요에 화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MET_DP136959.jpg/1280px-MET_DP136959.jpg",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP136959.jpg",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Okumura Toshinobu",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Okumura Toshinobu",
+      "url": "https://en.wikipedia.org/wiki/Okumura_Toshinobu",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Okumura Toshinobu (奥村 利信; birth and death dates unknown) was a Japanese ukiyo-e artist.  He is the only known student of Okumura Masanobu; many of his works nonetheless appeared from publishers other than Masanobu. Toshinobu, who was active from 1717 to 1750, first under the gō Bunzen and later as Kakugetsudō, was certainly related to his teacher in some family capacity; historians are divided between those who consider him an adopted son of Masanobu and those who see him instead as a younger brother.\nThe majority of Toshinobu's works come from the Genbun era (1716–1741), and are mostly prints in the beni-e (\"red picture[s]\") and urushi-e (\"lacquer picture[s]\") styles.  Many of his works depict people selling things.  Toshinobu also made yakusha-e portraits of kabuki actors; in contrast to the Torii school, rather than heroics, Toshionobu tended to depict scenes of romance."
+        },
+        {
+          "h": "Works cited",
+          "t": "Japan Ukiyo-e Association (1982). Genshoku Ukiyo-e Dai-Hyakka Jiten 原色 浮世絵大百科事典 第６巻 [Original Colour Grand Ukiyo-e Encyclopaedia]. Vol. 6. Taishūkan Publishing.\nMilone, Marco (2022). Ukiyo-e (in Italian). L'Erudita. ISBN 9788867707270."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
+  },
   "a-olavi-linnamies": {
     "wiki_fetched": "2026-12-03",
     "miss": "2026-12-03"
@@ -125066,6 +126088,39 @@
     "en_title": "Pieter Gerritsz van Roestraten",
     "fetched": "2026-12-09"
   },
+  "a-pieter-huys": {
+    "qid": "Q1973000",
+    "facts": {
+      "birth": "1519",
+      "death": "1584",
+      "birthplace": "안트베르펜",
+      "deathplace": "안트베르펜",
+      "birth_coord": "Point(4.399722222 51.221111111)",
+      "death_coord": "Point(4.399722222 51.221111111)",
+      "occupations": [
+        "화가",
+        "판화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Pieter Huys",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Pieter Huys",
+      "url": "https://en.wikipedia.org/wiki/Pieter_Huys",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Pieter Huys (c.1519 – c.1584) was a Flemish Renaissance painter.\nHe is known of his early life, and though he was mostly active in Antwerp, his place of birth and death is not certain. He became a master in the Antwerp Guild of St. Luke in 1545, and his last dated work is from 1577. He is known as a follower of Jheronimus Bosch."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
+  },
   "a-pieter-isaacsz": {
     "wiki_fetched": "2026-12-04",
     "qid": "Q1780756",
@@ -126745,6 +127800,51 @@
       ]
     },
     "wiki_fetched": "2026-12-08"
+  },
+  "a-preston-dickinson": {
+    "qid": "Q3402687",
+    "facts": {
+      "birth": "1889-09-09",
+      "death": "1930-11-25",
+      "birthplace": "뉴욕",
+      "deathplace": "이룬",
+      "birth_coord": "Point(-74.006111111 40.712777777)",
+      "death_coord": "Point(-1.788806 43.337806)",
+      "nationality": [
+        "미국"
+      ],
+      "occupations": [
+        "화가",
+        "수채화가",
+        "데생화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Preston Dickinson",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Preston Dickinson",
+      "url": "https://en.wikipedia.org/wiki/Preston_Dickinson",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "William Preston Dickinson (September 9, 1889 – November 25, 1930) was an American modern artist, best known for his paintings of industrial subjects in the Precisionist style."
+        },
+        {
+          "h": "Biography",
+          "t": "William Preston Dickinson was born on September 9, 1889, in New York City, a third-generation American in a working-class family.  His father was an amateur painter who made a living as a calligrapher and interior decorator; he died when Preston was only eleven years old.  By 1906, his family had relocated to Suffern, New York.\nDickinson studied between 1906 and 1910 at the Art Students League of New York under William Merritt Chase, as well as under Ernest Lawson.  His tuition at the art school was paid by philanthropist and art patron Henry Barbey.  Barbey and art dealer Charles Daniel also financed Dickinson's trip to Europe.  From 1910 to 1914, he lived in Paris, where he studied at the Académie Julian and École des Beaux-Arts, and exhibited his work at the Paris Salon and the Salon des Indépendants.\nAfter the start of World War I, Dickinson returned to the U.S. in September 1914.  Lacking resources, he moved in with his mother, widowed sister and her son in the Bronx.  He shortly participated in several group exhibitions at the Daniel Gallery, ultimately receiving his first solo gallery show there in 1923."
+        },
+        {
+          "h": "Work",
+          "t": "Dickinson was one of the first American artists to focus on industrial subjects.  He was working in the Precisionist mode by at least 1915, and his depictions of factories and granaries predate those of fellow Precisionists Charles Sheeler and Charles Demuth.  Dickinson was motivated by a reverence for the benefits of technology and industry to humanity, as well as an interest in its formal qualities.  Many of his industrial scenes were imaginary (such as Factory (c. 1920), pictured at right),  though his work later shifted towards a greater realism.  Dickinson also produced many landscapes, depicting the Harlem River at many times during his life, though he was most interested in the cut-stone architecture that lined and crossed the river.  He painted numerous still lifes of man-made objects, with table-top settings depicting \"simple dining\" being a recurring theme.\nExperimenting with a variety of techniques and styles, his work showed influence from a number of avant-garde art movements, such as Cubism, Futurism, Fauvism, and Synchromism.  His use of color was expressive, showing his influence by the Post-Impressionists and Fauves."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
   },
   "a-priamo-della-quercia": {
     "wiki_fetched": "2026-12-04",
@@ -128525,6 +129625,45 @@
     "fetched": "2026-12-01",
     "wiki_fetched": "2026-12-01"
   },
+  "a-rene-boyvin": {
+    "qid": "Q325354",
+    "facts": {
+      "birth": "1525",
+      "death": "1580",
+      "birthplace": "앙제",
+      "deathplace": "앙제",
+      "birth_coord": "Point(-0.551944444 47.471111111)",
+      "death_coord": "Point(-0.551944444 47.471111111)",
+      "nationality": [
+        "프랑스"
+      ],
+      "occupations": [
+        "삽화가",
+        "메달 제작자",
+        "에칭화가",
+        "동판화가",
+        "데생화가"
+      ]
+    },
+    "p18": "",
+    "p18_orig": "",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "René Boyvin",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "René Boyvin",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Boyvin",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "René Boyvin (1525–1598) was a French engraver who lived in Angers."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
+  },
   "a-rene-lalique": {
     "wiki_fetched": "2026-12-01"
   },
@@ -128918,6 +130057,54 @@
     "ko_title": "",
     "en_title": "Richard Dadd",
     "fetched": "2026-12-05"
+  },
+  "a-richard-doyle": {
+    "qid": "Q325027",
+    "facts": {
+      "birth": "1824-09-18",
+      "death": "1883-12-10",
+      "birthplace": "런던",
+      "deathplace": "런던",
+      "birth_coord": "Point(-0.1275 51.507222222)",
+      "death_coord": "Point(-0.1275 51.507222222)",
+      "nationality": [
+        "그레이트브리튼 아일랜드 연합왕국"
+      ],
+      "movements": [
+        "요정화"
+      ],
+      "occupations": [
+        "예술가",
+        "삽화가",
+        "화가"
+      ]
+    },
+    "p18": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Portrait_of_Richard_Doyle_.PNG/1280px-Portrait_of_Richard_Doyle_.PNG",
+    "p18_orig": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Richard%20Doyle%20.PNG",
+    "sig": "",
+    "ko_title": "",
+    "en_title": "Richard Doyle (illustrator)",
+    "fetched": "2026-12-14",
+    "wiki": {
+      "lang": "en",
+      "title": "Richard Doyle (illustrator)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Doyle_(illustrator)",
+      "sections": [
+        {
+          "h": "Overview",
+          "t": "Richard Doyle (18 September 1824 – 10 December 1883) was a British illustrator of the Victorian era. His work frequently appeared, amongst other places, in Punch magazine; he drew the cover of the first issue, and designed the magazine's masthead, a design that was used for over a century."
+        },
+        {
+          "h": "Biography",
+          "t": "Born at 17 Cambridge Terrace, London, one of seven children of Irish cartoonist John Doyle (known as 'H.B'), a noted political caricaturist, Doyle had three brothers, James, Charles and Henry Edward Doyle, who were also artists. The young Doyle had no formal art training other than his father's studio, but from an early age displayed a gifted ability to depict scenes of the fantastic and grotesque. Throughout his life he was fascinated by fairy tales. He produced his first complete illustrated book, Home for the Holidays, when he was twelve; it was published posthumously in 1887.\nHe joined the staff of Punch in 1843 aged 19, remaining there for seven years.\nHe was the uncle of Sir Arthur Conan Doyle, author of the  Sherlock Holmes stories."
+        },
+        {
+          "h": "Career",
+          "t": "Doyle's first published illustrations appeared in The Eglinton Tournament (1840), a humour book set in the Middle Ages, which met with commercial success.\nDoyle collaborated with John Leech, W. C. Stanfield and other artists to co-illustrate three Charles Dickens Christmas books, The Chimes (1844), The Cricket on the Hearth (1845) and The Battle of Life (1846).\nIn 1846 Doyle's illustrations for The Fairy Ring (a new translation of Grimm's tales), first made his name as a fairytale illustrator. Following this in 1849 he produced Fairy Tales from All Nations (compiled by 'Anthony R. Montalba', which proved a tremendous success. Doyle was able to fully explore his love of fairy mythology with his many illustrations and borders filled with elves, pixies and other mythical creatures.\nFollowing this success Doyle illustrated a string of fantasy titles: The Enchanted Doll by Mark Lemon (1849), The Story of Jack and the Giants (1850), and John Ruskin's The King of the Golden River (1850), which went through three editions in its first year of publication.\nEdward Ellice was a serial host for notable visitors to Scotland."
+        }
+      ]
+    },
+    "wiki_fetched": "2026-12-14"
   },
   "a-richard-edward-miller": {
     "wiki_fetched": "2026-12-04",
@@ -132030,6 +133217,10 @@
     "ko_title": "새뮤얼 모스",
     "en_title": "Samuel Morse",
     "fetched": "2026-12-04"
+  },
+  "a-samuel-gragg": {
+    "miss": "2026-12-14",
+    "wiki_fetched": "2026-12-14"
   },
   "a-samuel-halpert": {
     "wiki_fetched": "2026-12-04",

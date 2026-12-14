@@ -4082,7 +4082,35 @@
     "a-torii-kiyonobu-i": "Q3179022",
     "a-wolf-traut": "Q16058601",
     "a-e3c15b19bf": "Q10310975",
-    "a-the-australian-ballet": "Q2872164"
+    "a-the-australian-ballet": "Q2872164",
+    "a-doris-ulmann": "Q388471",
+    "a-52d54510d8": "Q12586847",
+    "a-9fa0ef445e": "Q12611642",
+    "a-george-overbury-pop-hart": "Q16029197",
+    "a-c0720d4fb5": "Q16067558",
+    "a-752e70fa83": "Q16181461",
+    "a-d3e5e1adaf": "Q16181911",
+    "a-joris-van-der-haagen": "Q1912387",
+    "a-pieter-huys": "Q1973000",
+    "a-josefa-de-obidos": "Q269338",
+    "a-haviland-co": "Q3128706",
+    "a-okumura-toshinobu": "Q3350115",
+    "a-preston-dickinson": "Q3402687",
+    "a-adolphe-appian": "Q365656",
+    "a-d9ce4ad820": "Q5103329",
+    "a-francis-towne": "Q5482614",
+    "a-aime-jules-dalou": "Q551648",
+    "a-kim-jun-geun": "Q85975156",
+    "a-aoki-shukuya": "Q60686375",
+    "a-constantin-guys": "Q662943",
+    "a-ennemond-alexandre-petitot": "Q1130091",
+    "a-ernest-benecke": "Q110581541",
+    "a-federico-de-vinciolo": "Q5441081",
+    "a-henri-simon-thomassin": "Q3132017",
+    "a-john-townsend": "Q105529702",
+    "a-master-of-la-merced": "Q110228466",
+    "a-rene-boyvin": "Q325354",
+    "a-richard-doyle": "Q325027"
   },
   "works": {
     "a-auguste-renoir": [
@@ -63172,7 +63200,59 @@
         }
       ]
     ],
-    "a-the-australian-ballet": []
+    "a-the-australian-ballet": [],
+    "a-c0720d4fb5": [],
+    "a-52d54510d8": [],
+    "a-9fa0ef445e": [],
+    "a-752e70fa83": [],
+    "a-federico-de-vinciolo": [],
+    "a-aoki-shukuya": [],
+    "a-john-townsend": [],
+    "a-preston-dickinson": [
+      [
+        "Still Life with Vegetables",
+        [
+          "정물화"
+        ],
+        {
+          "ko": "콜럼버스 미술관",
+          "en": "Columbus Museum of Art",
+          "qid": "Q5935366"
+        }
+      ]
+    ],
+    "a-pieter-huys": [],
+    "a-adolphe-appian": [],
+    "a-josefa-de-obidos": [],
+    "a-aime-jules-dalou": [],
+    "a-ennemond-alexandre-petitot": [],
+    "a-okumura-toshinobu": [],
+    "a-haviland-co": [],
+    "a-doris-ulmann": [],
+    "a-master-of-la-merced": [],
+    "a-d9ce4ad820": [],
+    "a-kim-jun-geun": [],
+    "a-george-overbury-pop-hart": [],
+    "a-joris-van-der-haagen": [],
+    "a-d3e5e1adaf": [
+      [
+        "Portrait of King Yeongjo",
+        [
+          "영조 어진"
+        ],
+        {
+          "ko": "국립고궁박물관",
+          "en": "National Palace Museum of Korea",
+          "qid": "Q335998"
+        }
+      ]
+    ],
+    "a-francis-towne": [],
+    "a-ernest-benecke": [],
+    "a-rene-boyvin": [],
+    "a-constantin-guys": [],
+    "a-henri-simon-thomassin": [],
+    "a-richard-doyle": []
   },
   "fetched": {
     "a-auguste-renoir": "2026-12-03",
@@ -67257,6 +67337,34 @@
     "a-domenico-quaglio-ii": "2026-12-14",
     "a-peter-aubry-ii": "2026-12-14",
     "a-e3c15b19bf": "2026-12-14",
-    "a-the-australian-ballet": "2026-12-14"
+    "a-the-australian-ballet": "2026-12-14",
+    "a-c0720d4fb5": "2026-12-14",
+    "a-52d54510d8": "2026-12-14",
+    "a-9fa0ef445e": "2026-12-14",
+    "a-752e70fa83": "2026-12-14",
+    "a-federico-de-vinciolo": "2026-12-14",
+    "a-aoki-shukuya": "2026-12-14",
+    "a-john-townsend": "2026-12-14",
+    "a-preston-dickinson": "2026-12-14",
+    "a-pieter-huys": "2026-12-14",
+    "a-adolphe-appian": "2026-12-14",
+    "a-josefa-de-obidos": "2026-12-14",
+    "a-aime-jules-dalou": "2026-12-14",
+    "a-ennemond-alexandre-petitot": "2026-12-14",
+    "a-okumura-toshinobu": "2026-12-14",
+    "a-haviland-co": "2026-12-14",
+    "a-doris-ulmann": "2026-12-14",
+    "a-master-of-la-merced": "2026-12-14",
+    "a-d9ce4ad820": "2026-12-14",
+    "a-kim-jun-geun": "2026-12-14",
+    "a-george-overbury-pop-hart": "2026-12-14",
+    "a-joris-van-der-haagen": "2026-12-14",
+    "a-d3e5e1adaf": "2026-12-14",
+    "a-francis-towne": "2026-12-14",
+    "a-ernest-benecke": "2026-12-14",
+    "a-rene-boyvin": "2026-12-14",
+    "a-constantin-guys": "2026-12-14",
+    "a-henri-simon-thomassin": "2026-12-14",
+    "a-richard-doyle": "2026-12-14"
   }
 }
