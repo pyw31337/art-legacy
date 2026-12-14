@@ -879,3 +879,19 @@
 {"aid":"a-horace-vernet","kind":"timeline","key":"1844","src":"6c5065f5489a","text":"그는 작품을 썼다","model":"apple","node":"home-imac","at":"2026-12-12T03:41:06+00:00"}
 {"aid":"a-horace-vernet","kind":"timeline","key":"1848","src":"c414c72037c1","text":"혁명으로 군주제가 무너졌다","model":"apple","node":"home-imac","at":"2026-12-12T03:41:06+00:00"}
 {"aid":"a-thomas-rowlandson","kind":"summary","key":"","src":"83da5116b030","text":"토마스 롤랜드슨은 영국의 화가이다. 그는 사회적이고 정치적인 캐리커처를 그렸다.","model":"apple","node":"home-imac","at":"2026-12-12T13:17:02+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"summary","key":"","src":"d66eecde5b8f","text":"김정희는 조선 후기의 대표적인 서예가, 화가, 실학자이다. 한국 금석학의 개조로 여겨진다.","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"chapter","key":"출생과 가계","src":"36b1bcf3c4ca","text":"영조의 딸 화순옹주의 집안에서 태어났다. 그의 집안은 명필이 많았다.","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"chapter","key":"청소년기","src":"d27bd26ffcb0","text":"흥선대원군은 여러 어려움 속에서 교육을 받으며 성장을 한다.","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"chapter","key":"학문과 사상 형성","src":"d8b7a933457a","text":"그는 북학사상과 청나라 고증학에 영향을 받아 성리학에 대한 고정관념을 버렸다.","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"chapter","key":"청나라 왕래","src":"b99ce5fbde7c","text":"청나라에서 학문을 배우고 고증학을 익힌 후 북학의 학문적 수준을 높였다.","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"chapter","key":"과거 급제와 세자의 사부","src":"c26baf01ecf2","text":"효명세자를 가르쳤으나 탄핵되어 파면되었다.","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"chapter","key":"유배 생활","src":"67372ab35a9c","text":"김정희는 제주도로 유배를 가게 된다. 그곳에서 한국의 서법을 연구하여 추사체를 만들었다.","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"timeline","key":"1800","src":"b390d5f23762","text":"그해 정조가 승하하고, 그의 증대고모뻘인 김대비가 수렴청정을 하였다","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"timeline","key":"1805","src":"25f156d6637e","text":"대왕대비가 승하했다","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"timeline","key":"1809","src":"001767ea88e8","text":"생원이 되었다","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"timeline","key":"1810","src":"b3cc3cdfd823","text":"자제군관이 아버지의 시중을 드는 자로 따라갔다","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"timeline","key":"1816","src":"d037ba443dee","text":"김정희가 비문에 적힌 구절을 통해 진흥왕의 순수비라는 것을 밝혀냈다","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"timeline","key":"1823","src":"bce19a306af9","text":"규장각대교가 되었다","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"timeline","key":"1836","src":"59eff614501e","text":"그는 성균관대사성과 병조참판, 이조참판 등을 역임하였다","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"timeline","key":"1840","src":"dcf2f171a697","text":"김정희가 윤상도의 옥에 관련되어 제주도로 유배를 간다","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
+{"aid":"a-kim-jeong-hui","kind":"timeline","key":"1842","src":"2680f95c2b32","text":"부인이 세상을 떠났다","model":"apple","node":"home-imac","at":"2026-12-14T01:33:10+00:00"}
