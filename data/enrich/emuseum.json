@@ -190725,6 +190725,2009 @@
           "museumName3": "기증"
         }
       ]
+    },
+    "허백련": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100100100900279300000",
+          "name": "許百鍊筆山水圖",
+          "nameKr": "허백련 필 산수도",
+          "nameCn": "許百鍊筆山水圖",
+          "author": "許百鍊",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "동원"
+        },
+        {
+          "id": "PS0100100100900279400000",
+          "name": "許百鍊筆山水圖, 허백련(의재도인) 필 산수도, 許百鍊(毅齋道人)筆山水圖",
+          "nameKr": "허백련 필 산수도",
+          "nameCn": "許百鍊筆山水圖, 허백련(의재도인) 필 산수도, 許百鍊(毅齋道人)筆山水圖",
+          "author": "許百鍊",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "동원"
+        },
+        {
+          "id": "PS0100100100900282300000",
+          "name": "許百鍊筆秋景山水圖",
+          "nameKr": "허백련 필 추경산수도",
+          "nameCn": "許百鍊筆秋景山水圖",
+          "author": "許百鍊",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "동원"
+        },
+        {
+          "id": "PS0100100100900288700000",
+          "name": "許百鍊筆山水圖, 허백련 필 산수도",
+          "nameKr": "산수화",
+          "nameCn": "許百鍊筆山水圖, 허백련 필 산수도",
+          "author": "허백련(許百鍊)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "동원"
+        },
+        {
+          "id": "PS0100100100900289000000",
+          "name": "許百鍊筆釣漁山水圖, 許百鍊筆漁父圖, 허백련 필 어부도",
+          "nameKr": "허백련 필 조어산수도",
+          "nameCn": "許百鍊筆釣漁山水圖, 許百鍊筆漁父圖, 허백련 필 어부도",
+          "author": "許百鍊",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "동원"
+        },
+        {
+          "id": "PS0100100100900327000000",
+          "name": "許百鍊筆山水圖, 허백련(의재도인) 필 산수도, 許百鍊(毅齋道人)筆山水圖",
+          "nameKr": "허백련 필 산수도",
+          "nameCn": "許百鍊筆山水圖, 허백련(의재도인) 필 산수도, 許百鍊(毅齋道人)筆山水圖",
+          "author": "許百鍊",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "동원"
+        },
+        {
+          "id": "PS0100100101700903400000",
+          "name": "許百鍊筆 山水畵",
+          "nameKr": "허백련필 산수화",
+          "nameCn": "許百鍊筆 山水畵",
+          "author": "허백련(許百鍊, 1891~1977)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700933700000",
+          "name": "許百鍊筆書藝對聯",
+          "nameKr": "허백련필 서예대련",
+          "nameCn": "許百鍊筆書藝對聯",
+          "author": "허백련許百鍊(1891~1977)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700933800000",
+          "name": "여름산수, 許百鍊筆扇面夏景山水圖",
+          "nameKr": "허백련필 선면 하경산수도",
+          "nameCn": "여름산수, 許百鍊筆扇面夏景山水圖",
+          "author": "허백련許百鍊(1891~1977)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700933900000",
+          "name": "가을산수, 許百鍊筆扇面秋景山水圖",
+          "nameKr": "허백련필 선면 추경산수도",
+          "nameCn": "가을산수, 許百鍊筆扇面秋景山水圖",
+          "author": "허백련許百鍊(1891~1977)",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100500102009900000",
+          "name": "毅齋許百鍊筆 書窓淸供圖",
+          "nameKr": "의재허백련필 서창청공도",
+          "nameCn": "毅齋許百鍊筆 書窓淸供圖",
+          "author": "허백련",
+          "museumName1": "국립1",
+          "museumName2": "국립광주박물관",
+          "museumName3": "광주"
+        },
+        {
+          "id": "PS0100100500110175200000",
+          "name": "四季山水圖",
+          "nameKr": "사계산수도",
+          "nameCn": "四季山水圖",
+          "author": "허백련",
+          "museumName1": "국립1",
+          "museumName2": "국립광주박물관",
+          "museumName3": "광주"
+        },
+        {
+          "id": "PS0100100500500093100000",
+          "name": "四君子圖",
+          "nameKr": "사군자도",
+          "nameCn": "四君子圖",
+          "author": "허백련",
+          "museumName1": "국립1",
+          "museumName2": "국립광주박물관",
+          "museumName3": "광주기증"
+        },
+        {
+          "id": "PS0100100800200157100000",
+          "name": "毅齊許百鍊筆\"止於至善\"額子",
+          "nameKr": "의재 허백련이 쓴 \"지어지선\" 액자",
+          "nameCn": "毅齊許百鍊筆\"止於至善\"額子",
+          "author": "허백련(1891-1977)",
+          "museumName1": "국립1",
+          "museumName2": "국립전주박물관",
+          "museumName3": "황"
+        },
+        {
+          "id": "PS0100200100109948900000",
+          "name": "설경산수(雪景山水)",
+          "nameKr": "설경산수(雪景山水)",
+          "author": "의재 허백련(毅齋 許百鍊)",
+          "museumName1": "국립2",
+          "museumName2": "국립민속박물관",
+          "museumName3": "민속"
+        },
+        {
+          "id": "PS0100200100109973100000",
+          "name": "쌍송공수(雙松供壽)",
+          "nameKr": "쌍송공수(雙松供壽)",
+          "author": "의재 허백련(毅齋 許百鍊)",
+          "museumName1": "국립2",
+          "museumName2": "국립민속박물관",
+          "museumName3": "민속"
+        },
+        {
+          "id": "PS0100200100109973600000",
+          "name": "노포추용(老圃秋容)",
+          "nameKr": "노포추용(老圃秋容)",
+          "author": "의재 허백련(毅齋 許百鍊)",
+          "museumName1": "국립2",
+          "museumName2": "국립민속박물관",
+          "museumName3": "민속"
+        },
+        {
+          "id": "PS0100200100110586700000",
+          "name": "산수화(山水畵)",
+          "nameKr": "사계산수도 10폭 병풍(四季山水圖十幅屛風)",
+          "nameCn": "산수화(山水畵)",
+          "author": "의재 허백련(毅齋 許百鍊)",
+          "museumName1": "국립2",
+          "museumName2": "국립민속박물관",
+          "museumName3": "민속"
+        },
+        {
+          "id": "PS0100202500100898900000",
+          "name": "許百鍊 揮毫 弘益人間",
+          "nameKr": "허백련 휘호 홍익인간",
+          "nameCn": "許百鍊 揮毫 弘益人間",
+          "author": "허백련(許百鍊)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100300500200830000000",
+          "name": "毅齋 許百鍊",
+          "nameKr": "허백련 필 산수도",
+          "nameCn": "毅齋 許百鍊",
+          "author": "허백련(1891~1977)",
+          "museumName1": "공립",
+          "museumName2": "부산광역시립박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100300500200830100000",
+          "name": "毅齋 許百鍊",
+          "nameKr": "허백련 필 산수도",
+          "nameCn": "毅齋 許百鍊",
+          "author": "허백련(1891~1977)",
+          "museumName1": "공립",
+          "museumName2": "부산광역시립박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100300500201121700000",
+          "name": "許百鍊筆墨竹圖",
+          "nameKr": "허백련 필 묵죽도",
+          "nameCn": "許百鍊筆墨竹圖",
+          "author": "허백련(許百鍊, 1897~1977)",
+          "museumName1": "공립",
+          "museumName2": "부산광역시립박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100301300100764600000",
+          "name": "의재 서예",
+          "nameKr": "의재 서예",
+          "author": "의재 허백련",
+          "museumName1": "공립",
+          "museumName2": "광주광역시시립민속박물관",
+          "museumName3": "광주민속"
+        },
+        {
+          "id": "PS0100313900200029100001",
+          "name": "十君子圖",
+          "nameKr": "십군자도",
+          "nameCn": "十君子圖",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200029100002",
+          "name": "十君子圖",
+          "nameKr": "십군자도",
+          "nameCn": "十君子圖",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200029100003",
+          "name": "十君子圖",
+          "nameKr": "십군자도",
+          "nameCn": "十君子圖",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200029100004",
+          "name": "十君子圖",
+          "nameKr": "십군자도",
+          "nameCn": "十君子圖",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200029100005",
+          "name": "十君子圖",
+          "nameKr": "십군자도",
+          "nameCn": "十君子圖",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200029100006",
+          "name": "十君子圖",
+          "nameKr": "십군자도",
+          "nameCn": "十君子圖",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200029100007",
+          "name": "十君子圖",
+          "nameKr": "십군자도",
+          "nameCn": "十君子圖",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200029100008",
+          "name": "十君子圖",
+          "nameKr": "십군자도",
+          "nameCn": "十君子圖",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200029100009",
+          "name": "十君子圖",
+          "nameKr": "십군자도",
+          "nameCn": "十君子圖",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200029100010",
+          "name": "十君子圖",
+          "nameKr": "십군자도",
+          "nameCn": "十君子圖",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100319100101035800000",
+          "name": "허백련 묵송",
+          "nameKr": "허백련 묵송",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "제주민속자연사박물관",
+          "museumName3": "역사·민속"
+        },
+        {
+          "id": "PS0100331920100009900000",
+          "name": "죽헌정사",
+          "nameKr": "죽헌정사",
+          "author": "허백련",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "한국서예 소장품"
+        },
+        {
+          "id": "PS0100333300100011600000",
+          "name": "파조만선(罷釣滿船)",
+          "nameKr": "파조만선(罷釣滿船)",
+          "author": "의재(毅齋) 허백련",
+          "museumName1": "공립",
+          "museumName2": "포천역사문화관",
+          "museumName3": "포천기증"
+        },
+        {
+          "id": "PS0100349300110000800000",
+          "name": "서창청공",
+          "nameKr": "서창청공",
+          "author": "의재 허백련",
+          "museumName1": "공립",
+          "museumName2": "목포시 노적봉예술공원 미술관",
+          "museumName3": "노적봉"
+        },
+        {
+          "id": "PS0100447800300001700000",
+          "name": "江邊山水圖",
+          "nameKr": "강변산수도",
+          "nameCn": "江邊山水圖",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300006200000",
+          "name": "松林",
+          "nameKr": "송림",
+          "nameCn": "松林",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300006800000",
+          "name": "松林",
+          "nameKr": "송림",
+          "nameCn": "松林",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300007200000",
+          "name": "松下山水圖",
+          "nameKr": "송하산수도",
+          "nameCn": "松下山水圖",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300007500000",
+          "name": "山水圖",
+          "nameKr": "산수도",
+          "nameCn": "山水圖",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300012500000",
+          "name": "墨竹圖",
+          "nameKr": "묵죽도",
+          "nameCn": "墨竹圖",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300019200000",
+          "name": "富貴圖",
+          "nameKr": "부귀도",
+          "nameCn": "富貴圖",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300021000000",
+          "name": "山水圖",
+          "nameKr": "산수도",
+          "nameCn": "山水圖",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300024000000",
+          "name": "秋景",
+          "nameKr": "추경",
+          "nameCn": "秋景",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300029200000",
+          "name": "墨梅圖",
+          "nameKr": "묵매도",
+          "nameCn": "墨梅圖",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300033400000",
+          "name": "百年四海皆兄弟",
+          "nameKr": "백년사해개형제",
+          "nameCn": "百年四海皆兄弟",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300038200000",
+          "name": "四君子圖十幅屛風",
+          "nameKr": "사군자도 10폭 병풍",
+          "nameCn": "四君子圖十幅屛風",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300038400000",
+          "name": "十君子 十幅 屛風",
+          "nameKr": "십군자 10폭 병풍",
+          "nameCn": "十君子 十幅 屛風",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300039800000",
+          "name": "墨蘭圖",
+          "nameKr": "묵란도",
+          "nameCn": "墨蘭圖",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300041000000",
+          "name": "花鳥圖",
+          "nameKr": "화조도",
+          "nameCn": "花鳥圖",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        },
+        {
+          "id": "PS0100447800300042400000",
+          "name": "八哥鳥圖",
+          "nameKr": "팔가조도",
+          "nameCn": "八哥鳥圖",
+          "author": "의재 허백련",
+          "museumName1": "법인/사립",
+          "museumName2": "남가람박물관",
+          "museumName3": "회화1"
+        }
+      ]
+    },
+    "한숙희": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100202500800975200000",
+          "name": "버선본",
+          "nameKr": "버선본",
+          "author": "한숙희",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500800975300000",
+          "name": "바지본",
+          "nameKr": "바지본",
+          "author": "한숙희",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500800975400000",
+          "name": "바지본",
+          "nameKr": "바지본",
+          "author": "한숙희",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100313900200028200000",
+          "name": "한글 서예",
+          "nameKr": "나태주 시 「풀꽃」",
+          "nameCn": "한글 서예",
+          "author": "한숙희",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200028300000",
+          "name": "한글 서예",
+          "nameKr": "용비어천가 제2장",
+          "nameCn": "한글 서예",
+          "author": "한숙희",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200028400000",
+          "name": "한글 서예",
+          "nameKr": "용비어천가 제2장",
+          "nameCn": "한글 서예",
+          "author": "한숙희",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200028500000",
+          "name": "한글 서예",
+          "nameKr": "청계천 흐르는 맑은 물",
+          "nameCn": "한글 서예",
+          "author": "한숙희",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200028600000",
+          "name": "한글 서예",
+          "nameKr": "허영자 시 「행복」",
+          "nameCn": "한글 서예",
+          "author": "한숙희",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200028700000",
+          "name": "한글 서예",
+          "nameKr": "정완영 시 「산이 나를 따라와서」",
+          "nameCn": "한글 서예",
+          "author": "한숙희",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200028800000",
+          "name": "수묵담채화",
+          "nameKr": "연",
+          "nameCn": "수묵담채화",
+          "author": "한숙희",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200028900000",
+          "name": "한글 서예",
+          "nameKr": "정훈 시 「머얼리」",
+          "nameCn": "한글 서예",
+          "author": "한숙희",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200029000000",
+          "name": "한글 서예",
+          "nameKr": "허형만 시 「가는 길」",
+          "nameCn": "한글 서예",
+          "author": "한숙희",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        }
+      ]
+    },
+    "용인군수": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100203400600721100000",
+          "name": "1901년 안태환이 용인군수에게 올린 청원서",
+          "nameKr": "1901년 안태환이 용인군수에게 올린 청원서",
+          "author": "안태환 발급 ; 용인군수 수취",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400600721200000",
+          "name": "1901년 안태환이 용인군수에게 올린 소장",
+          "nameKr": "1901년 안태환이 용인군수에게 올린 소장",
+          "author": "안태환 발급 ; 용인군수 수취",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100313300600000100000",
+          "name": "李河用 戶籍表",
+          "nameKr": "이하용 호적표",
+          "nameCn": "李河用 戶籍表",
+          "author": "용인군수(龍仁郡守)",
+          "museumName1": "공립",
+          "museumName2": "용인시박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100313300600000200000",
+          "name": "李河用 戶籍表",
+          "nameKr": "이하용 호적표",
+          "nameCn": "李河用 戶籍表",
+          "author": "용인군수 유진철(兪鎭哲)",
+          "museumName1": "공립",
+          "museumName2": "용인시박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100313300600000300000",
+          "name": "李河用 戶籍表",
+          "nameKr": "이하용 호적표",
+          "nameCn": "李河用 戶籍表",
+          "author": "용인군수(龍仁郡守)",
+          "museumName1": "공립",
+          "museumName2": "용인시박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100313300600000400000",
+          "name": "李河用 戶籍表",
+          "nameKr": "이하용 호적표",
+          "nameCn": "李河用 戶籍表",
+          "author": "용인군수 신용균(申容均)",
+          "museumName1": "공립",
+          "museumName2": "용인시박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100313300600000500000",
+          "name": "李河用 戶籍表",
+          "nameKr": "이하용 호적표",
+          "nameCn": "李河用 戶籍表",
+          "author": "용인군수(龍仁郡守)",
+          "museumName1": "공립",
+          "museumName2": "용인시박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100313300600000600000",
+          "name": "李河用 戶籍表",
+          "nameKr": "이하용 호적표",
+          "nameCn": "李河用 戶籍表",
+          "author": "용인군수(龍仁郡守)",
+          "museumName1": "공립",
+          "museumName2": "용인시박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100313300600000700000",
+          "name": "李河用 戶籍表",
+          "nameKr": "이하용 호적표",
+          "nameCn": "李河用 戶籍表",
+          "author": "용인군수(龍仁郡守)",
+          "museumName1": "공립",
+          "museumName2": "용인시박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100313300600000800000",
+          "name": "李河用 戶籍表",
+          "nameKr": "이하용 호적표",
+          "nameCn": "李河用 戶籍表",
+          "author": "용인군수(龍仁郡守)",
+          "museumName1": "공립",
+          "museumName2": "용인시박물관",
+          "museumName3": "구입"
+        }
+      ]
+    },
+    "정헌섭": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100324400100006100000",
+          "name": "정헌섭 서간",
+          "nameKr": "정헌섭 서간",
+          "author": "정헌섭",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100006200000",
+          "name": "정헌섭 서간",
+          "nameKr": "정헌섭 서간",
+          "author": "정헌섭",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100006300000",
+          "name": "정헌섭 서간",
+          "nameKr": "정헌섭 서간",
+          "author": "정헌섭",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100006400000",
+          "name": "정헌섭 서간",
+          "nameKr": "정헌섭 서간",
+          "author": "정헌섭",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100006500000",
+          "name": "정헌섭 서간",
+          "nameKr": "정헌섭 서간",
+          "author": "정헌섭",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100006600000",
+          "name": "정헌섭 서간",
+          "nameKr": "정헌섭 서간",
+          "author": "정헌섭",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        }
+      ]
+    },
+    "강홍구": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100313900100024600000",
+          "name": "한양주택2008",
+          "nameKr": "흰 개",
+          "nameCn": "한양주택2008",
+          "author": "강홍구",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100313900200027600000",
+          "name": "물놀이",
+          "nameKr": "물놀이",
+          "author": "강홍구",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200027700000",
+          "name": "내집 사랑",
+          "nameKr": "내집 사랑",
+          "author": "강홍구",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200027800000",
+          "name": "물푸레골",
+          "nameKr": "물푸레골",
+          "author": "강홍구",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200027900000",
+          "name": "철거, 숲",
+          "nameKr": "철거, 숲",
+          "author": "강홍구",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200028000000",
+          "name": "구파발 시장",
+          "nameKr": "구파발 시장",
+          "author": "강홍구",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        }
+      ]
+    },
+    "이희식": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100309800100031000000",
+          "name": "上書",
+          "nameKr": "상서",
+          "nameCn": "上書",
+          "author": "이희식",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100309800100031200000",
+          "name": "上書",
+          "nameKr": "상서",
+          "nameCn": "上書",
+          "author": "이희식",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100309800100031300000",
+          "name": "上書",
+          "nameKr": "상서",
+          "nameCn": "上書",
+          "author": "이희식",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100309800100031500000",
+          "name": "上書",
+          "nameKr": "상서",
+          "nameCn": "上書",
+          "author": "이희식",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        }
+      ]
+    },
+    "이종유": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100309800100024700000",
+          "name": "告訴狀",
+          "nameKr": "고소장",
+          "nameCn": "告訴狀",
+          "author": "이종유",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100309800100024800000",
+          "name": "告訴狀",
+          "nameKr": "고소장",
+          "nameCn": "告訴狀",
+          "author": "이종유",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100309800100024900000",
+          "name": "告訴狀",
+          "nameKr": "고소장",
+          "nameCn": "告訴狀",
+          "author": "이종유",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        }
+      ]
+    },
+    "경성전기주식회사": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100202500100644400000",
+          "name": "서울 전차표",
+          "nameKr": "서울 전차표",
+          "author": "경성전기주식회사",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500100917200000",
+          "name": "京城電車案內",
+          "nameKr": "경성전차안내",
+          "nameCn": "京城電車案內",
+          "author": "경성전기주식회사(京城電氣株式會社)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500101177900000",
+          "name": "貳拾五區 自動車 回數乘車券",
+          "nameKr": "25구 자동차 회수승차권",
+          "nameCn": "貳拾五區 自動車 回數乘車券",
+          "author": "경성전기궤도주식회사",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500101178100000",
+          "name": "보통 승차권",
+          "nameKr": "보통 승차권",
+          "author": "경성전기주식회사",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500101671300000",
+          "name": "從量燈 및 定額外燈 料金領收證, 서돈각 교수 자료",
+          "nameKr": "1957년 7월분 종량등 및 정액외등 요금 영수증",
+          "nameCn": "從量燈 및 定額外燈 料金領收證, 서돈각 교수 자료",
+          "author": "경성전기주식회사",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500800992800000",
+          "name": "伸び行く京城電氣",
+          "nameKr": "뻗어가는 경성전기",
+          "nameCn": "伸び行く京城電氣",
+          "author": "경성전기주식회사(京城電氣株式會社)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100202500801006900000",
+          "name": "京城電氣株式會社 株券",
+          "nameKr": "경성전기주식회사 주권",
+          "nameCn": "京城電氣株式會社 株券",
+          "author": "경성전기주식회사(京城電氣株式會社)",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100204600900223700000",
+          "name": "伸び行く京城電氣  京城 : 京城電氣",
+          "nameKr": "伸び行く京城電氣(발전하는 경성전기)",
+          "nameCn": "伸び行く京城電氣  京城 : 京城電氣",
+          "author": "경성전기주식회사",
+          "museumName1": "국립2",
+          "museumName2": "국립6.25전쟁납북자기념관",
+          "museumName3": "관구"
+        },
+        {
+          "id": "PS0100205300100011000000",
+          "name": "경성 전차노선도 엽서",
+          "nameKr": "경성 전차노선도 엽서",
+          "author": "京城電氣株式會社",
+          "museumName1": "국립2",
+          "museumName2": "국립새만금간척박물관",
+          "museumName3": "이관구입"
+        },
+        {
+          "id": "PS0100332330105110700000",
+          "name": "(京城之風光)昌慶苑夜櫻",
+          "nameKr": "(경성의 풍광)창경원 밤벚꽃",
+          "nameCn": "(京城之風光)昌慶苑夜櫻",
+          "author": "경성전기주식회사(京城電氣株式會社)",
+          "museumName1": "공립",
+          "museumName2": "수원광교박물관",
+          "museumName3": "사운"
+        },
+        {
+          "id": "PS0100332330105252800000",
+          "name": "(京城之風光)彰義門と城壁",
+          "nameKr": "(경성의 풍광)창의문과 성벽",
+          "nameCn": "(京城之風光)彰義門と城壁",
+          "author": "경성전기주식회사(京城電氣株式會社)",
+          "museumName1": "공립",
+          "museumName2": "수원광교박물관",
+          "museumName3": "사운"
+        }
+      ]
+    },
+    "김교신": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100203400600351500000",
+          "name": "聖書朝鮮 第壹百參拾號",
+          "nameKr": "성서조선 제130호",
+          "nameCn": "聖書朝鮮 第壹百參拾號",
+          "author": "김교신 편집 겸 발행",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400600886900000",
+          "name": "聖書朝鮮 第壹百貳拾四號",
+          "nameKr": "성서조선 제124호(1939.5.1.)",
+          "nameCn": "聖書朝鮮 第壹百貳拾四號",
+          "author": "김교신 편집 겸 발행",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100309900100035600000",
+          "name": "金敎臣全集",
+          "nameKr": "김교신전집",
+          "nameCn": "金敎臣全集",
+          "author": "김교신",
+          "museumName1": "공립",
+          "museumName2": "최용신기념관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100309900100035700000",
+          "name": "金敎臣信仰著作集 第一卷",
+          "nameKr": "김교신신앙저작집 제1권",
+          "nameCn": "金敎臣信仰著作集 第一卷",
+          "author": "김교신",
+          "museumName1": "공립",
+          "museumName2": "최용신기념관",
+          "museumName3": "유물"
+        },
+        {
+          "id": "PS0100309900100035800000",
+          "name": "金敎臣全集 第一卷",
+          "nameKr": "김교신전집 1권",
+          "nameCn": "金敎臣全集 第一卷",
+          "author": "김교신",
+          "museumName1": "공립",
+          "museumName2": "최용신기념관",
+          "museumName3": "유물"
+        }
+      ]
+    },
+    "차장섭": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100313900100017300000",
+          "name": "은평한옥마을 사진",
+          "nameKr": "은평한옥마을 사진",
+          "author": "차장섭",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100313900200024700000",
+          "name": "선비의 이상향",
+          "nameKr": "선비의 이상향",
+          "author": "차장섭",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200024800000",
+          "name": "민초의 자화상",
+          "nameKr": "민초의 자화상",
+          "author": "차장섭",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100313900200027400000",
+          "name": "만대루 사진",
+          "nameKr": "만대루 사진",
+          "author": "차장섭",
+          "museumName1": "공립",
+          "museumName2": "은평역사한옥박물관",
+          "museumName3": "기증"
+        }
+      ]
+    },
+    "이병호": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100202500101194600000",
+          "name": "중학교 국어 교과서",
+          "nameKr": "중학작문 2",
+          "nameCn": "중학교 국어 교과서",
+          "author": "이은상, 이병호, 이명권",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100202500101200000000",
+          "name": "중학교 문법 교과서",
+          "nameKr": "중학교 새국어문법",
+          "nameCn": "중학교 문법 교과서",
+          "author": "이명권, 이병호",
+          "museumName1": "국립2",
+          "museumName2": "대한민국역사박물관",
+          "museumName3": "한박"
+        },
+        {
+          "id": "PS0100203400600424900000",
+          "name": "製紙",
+          "nameKr": "제지 제15호",
+          "nameCn": "製紙",
+          "author": "이병호(李丙虎) 발행/이규오(李奎五) 편집",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400600425000000",
+          "name": "製紙",
+          "nameKr": "제지 제25호",
+          "nameCn": "製紙",
+          "author": "이병호(李丙虎) 발행/이규오(李奎五) 편집",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400600477700000",
+          "name": "억불 제16호",
+          "nameKr": "억불 제16호",
+          "author": "조완영 발행 / 이병호·박양구 편집",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400601137800000",
+          "name": "중학작문2(삼화출판사, 1966)",
+          "nameKr": "중학작문2(삼화출판사, 1966)",
+          "author": "이은상, 이병호, 이명권",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400601137900000",
+          "name": "중학작문3(삼화출판사, 1966)",
+          "nameKr": "중학작문3(삼화출판사, 1966)",
+          "author": "이은상, 이병호, 이명권",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400601138800000",
+          "name": "중학작문2(삼화출판사, 1972)",
+          "nameKr": "중학작문2(삼화출판사, 1972)",
+          "author": "이은상, 이병호 외",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400601138900000",
+          "name": "중학작문1(삼화출판사, 1971)",
+          "nameKr": "중학작문1(삼화출판사, 1971)",
+          "author": "이은상, 이병호 외",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400601155100000",
+          "name": "(고등 학교)작문(동아출판사, 1984)",
+          "nameKr": "(고등 학교)작문(동아출판사, 1984)",
+          "author": "강윤호, 이병호, 최현섭",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400601157700000",
+          "name": "중학 작문(삼화출판사, 1976)",
+          "nameKr": "중학 작문(삼화출판사, 1976)",
+          "author": "이은상, 이병호, 이명권",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400601235700000",
+          "name": "중학작문 1(삼화출판사, 1966)",
+          "nameKr": "중학작문 1(삼화출판사, 1966)",
+          "author": "이은상, 이병호, 이명권",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400700279800000",
+          "name": "(중학교) 새국어문법(교학사, 1966)",
+          "nameKr": "(중학교) 새국어문법(교학사, 1966)",
+          "author": "이명권,이병호",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700299600000",
+          "name": "(중학교)새 국어 문법(교학사, 1977)",
+          "nameKr": "(중학교)새 국어 문법(교학사, 1977)",
+          "author": "이명권∙이병호",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700311700000",
+          "name": "중학 작문 1(삼화출판사, 1977)",
+          "nameKr": "중학 작문 1(삼화출판사, 1977)",
+          "author": "이은상·이병호·이명권 공저",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700312800000",
+          "name": "중학 작문 3(삼화출판사, 1977)",
+          "nameKr": "중학 작문 3(삼화출판사, 1977)",
+          "author": "이은상∙이병호∙이명권",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700315000000",
+          "name": "(고등학교) 작문(동아출판사, 1990)",
+          "nameKr": "(고등학교) 작문(동아출판사, 1990)",
+          "author": "강윤호·이병호·최현섭 저",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700376300000",
+          "name": "(중∙고등학교용)학교 문법 해설서(보문사, 1965)",
+          "nameKr": "(중∙고등학교용)학교 문법 해설서(보문사, 1965)",
+          "author": "고창식∙이명권∙이병호",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700391100000",
+          "name": "(국민학교 교사용)학습지도서 국어 1-1(교학도서주식회사, 1973)",
+          "nameKr": "(국민학교 교사용)학습지도서 국어 1-1(교학도서주식회사, 1973)",
+          "author": "이병호",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700391200000",
+          "name": "(국민학교 교사용)학습지도서 국어 2-1(교학도서주식회사, 1973)",
+          "nameKr": "(국민학교 교사용)학습지도서 국어 2-1(교학도서주식회사, 1973)",
+          "author": "이병호",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700391300000",
+          "name": "(국민학교 교사용)학습지도서 국어 3-1(교학도서주식회사, 1973)",
+          "nameKr": "(국민학교 교사용)학습지도서 국어 3-1(교학도서주식회사, 1973)",
+          "author": "이병호",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100203400700664100000",
+          "name": "현대인의 언어생활",
+          "nameKr": "현대인의 언어생활",
+          "author": "강윤호‧박붕배‧이병호 공저",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한기"
+        },
+        {
+          "id": "PS0100300300100302600000",
+          "name": "고문서(簡札-李炳皥)",
+          "nameKr": "고문서(간찰-이병호)",
+          "nameCn": "고문서(簡札-李炳皥)",
+          "author": "이병호(李炳皥)",
+          "museumName1": "공립",
+          "museumName2": "밀양시립",
+          "museumName3": "밀양시립박물관"
+        },
+        {
+          "id": "PS0100302200100699200000",
+          "name": "중학 작문 1",
+          "nameKr": "중학 작문 1",
+          "author": "이은상,이병호,이명권",
+          "museumName1": "공립",
+          "museumName2": "한밭교육박물관",
+          "museumName3": "교육"
+        },
+        {
+          "id": "PS0100302200100703500000",
+          "name": "중학 작문 3",
+          "nameKr": "중학 작문 3",
+          "author": "이은상,이병호,이명권",
+          "museumName1": "공립",
+          "museumName2": "한밭교육박물관",
+          "museumName3": "교육"
+        },
+        {
+          "id": "PS0100302200100707000000",
+          "name": "중학교 새 국어 문법",
+          "nameKr": "중학교 새 국어 문법",
+          "author": "이명권,이병호",
+          "museumName1": "공립",
+          "museumName2": "한밭교육박물관",
+          "museumName3": "교육"
+        },
+        {
+          "id": "PS0100302200100707200000",
+          "name": "중학 작문 2",
+          "nameKr": "중학 작문 2",
+          "author": "이은상,이병호,이명권",
+          "museumName1": "공립",
+          "museumName2": "한밭교육박물관",
+          "museumName3": "교육"
+        },
+        {
+          "id": "PS0100302200102122500000",
+          "name": "교육 과정 해설 및 학습 지도의 전개 시리이즈 3",
+          "nameKr": "국민학교 국어과편",
+          "nameCn": "교육 과정 해설 및 학습 지도의 전개 시리이즈 3",
+          "author": "서울신문사 출판국 / 강윤호·이병호 편저",
+          "museumName1": "공립",
+          "museumName2": "한밭교육박물관",
+          "museumName3": "교육"
+        },
+        {
+          "id": "PS0100321200200636100000",
+          "name": "簡札(李秉鎬)",
+          "nameKr": "간찰(이병호)",
+          "nameCn": "簡札(李秉鎬)",
+          "author": "이병호",
+          "museumName1": "공립",
+          "museumName2": "소수박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100321200300030000000",
+          "name": "東亭遺稿",
+          "nameKr": "동정유고",
+          "nameCn": "東亭遺稿",
+          "author": "이병호",
+          "museumName1": "공립",
+          "museumName2": "소수박물관",
+          "museumName3": "기증"
+        },
+        {
+          "id": "PS0100325600400000200000",
+          "name": "道德全書",
+          "nameKr": "도덕전서",
+          "nameCn": "道德全書",
+          "author": "이병호",
+          "museumName1": "공립",
+          "museumName2": "강원특별자치도탄광문화촌",
+          "museumName3": "탄"
+        },
+        {
+          "id": "PS0100415500100158300000",
+          "name": "사회 1",
+          "nameKr": "사회 1",
+          "author": "박영한, 이희열, 이정록, 손일, 신승하, 안병직, 유석렬, 박정훈, 이만우, 이병호, 노혜정",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100159200000",
+          "name": "사회 2",
+          "nameKr": "사회 2",
+          "author": "박영한, 이희열, 이정록, 손일, 신승하, 안병직, 유석렬, 박정훈, 이만우, 이병호, 노혜정",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100199800000",
+          "name": "정치",
+          "nameKr": "정치",
+          "author": "김왕근, 기세훈, 이병호, 노찬옥, 김옥화",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100210800000",
+          "name": "중학작문 1",
+          "nameKr": "중학작문 1",
+          "author": "이은상, 이병호, 이명권",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100210900000",
+          "name": "중학작문 2",
+          "nameKr": "중학작문 2",
+          "author": "이은상, 이병호, 이명권",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100211000000",
+          "name": "중학작문 3",
+          "nameKr": "중학작문 3",
+          "author": "이은상, 이병호, 이명권",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100215400000",
+          "name": "새 국어 문법",
+          "nameKr": "새 국어 문법",
+          "author": "이명권, 이병호",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100220500000",
+          "name": "標準中等漢字語敎本 (표준중등한자어교본)",
+          "nameKr": "標準中等漢字語敎本 (표준중등한자어교본)",
+          "author": "이은상, 이명권, 이병호",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100236600000",
+          "name": "작문",
+          "nameKr": "작문",
+          "author": "강윤호, 이병호, 최현섭",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100237100000",
+          "name": "작문",
+          "nameKr": "작문",
+          "author": "강윤호, 이병호, 최현섭",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500200199700000",
+          "name": "常變告祝合編 單",
+          "nameKr": "상변고축합편 단",
+          "nameCn": "常變告祝合編 單",
+          "author": "이병호",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "고서"
+        },
+        {
+          "id": "PS0100507500100120600000",
+          "name": "새 국어 문법",
+          "nameKr": "새 국어 문법",
+          "author": "이명권, 이병호",
+          "museumName1": "학교",
+          "museumName2": "한국교원대학교 교육박물관",
+          "museumName3": "구입"
+        },
+        {
+          "id": "PS0100507500100121800000",
+          "name": "중학작문 2",
+          "nameKr": "중학작문 2",
+          "author": "이은상, 이병호, 이명권",
+          "museumName1": "학교",
+          "museumName2": "한국교원대학교 교육박물관",
+          "museumName3": "구입"
+        }
+      ]
+    },
+    "전기기술문화사": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100203400600487900000",
+          "name": "電氣技術",
+          "nameKr": "전기기술(1964, 7월호)",
+          "nameCn": "電氣技術",
+          "author": "전기기술문화사",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100203400600488000000",
+          "name": "電氣技術",
+          "nameKr": "전기기술(1969, 2월호)",
+          "nameCn": "電氣技術",
+          "author": "전기기술문화사",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        }
+      ]
+    },
+    "은성전기": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100302200300338500000",
+          "name": "공업용 전기 다리미",
+          "nameKr": "공업용 전기 다리미",
+          "author": "은성전기",
+          "museumName1": "공립",
+          "museumName2": "한밭교육박물관",
+          "museumName3": "민속"
+        },
+        {
+          "id": "PS0100302200300338600000",
+          "name": "공업용 전기 다리미",
+          "nameKr": "공업용 전기 다리미",
+          "author": "은성전기",
+          "museumName1": "공립",
+          "museumName2": "한밭교육박물관",
+          "museumName3": "민속"
+        }
+      ]
+    },
+    "신지식": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100203400600812300000",
+          "name": "月刊 新知識 第三號",
+          "nameKr": "월간 신지식 제3호",
+          "nameCn": "月刊 新知識 第三號",
+          "author": "월간 신지식(月刊 新知識)",
+          "museumName1": "국립2",
+          "museumName2": "국립한글박물관",
+          "museumName3": "한구"
+        },
+        {
+          "id": "PS0100309800100038000000",
+          "name": "柳寬順 偉人傳",
+          "nameKr": "유관순(위인전)",
+          "nameCn": "柳寬順 偉人傳",
+          "author": "신지식",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100309800100038300000",
+          "name": "柳寬順",
+          "nameKr": "유관순",
+          "nameCn": "柳寬順",
+          "author": "신지식",
+          "museumName1": "공립",
+          "museumName2": "천안박물관",
+          "museumName3": "천안"
+        },
+        {
+          "id": "PS0100343000100775600000",
+          "name": "하얀길",
+          "nameKr": "하얀길",
+          "author": "신지식",
+          "museumName1": "공립",
+          "museumName2": "송파책박물관",
+          "museumName3": "송파"
+        }
+      ]
+    },
+    "정학연": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100100101700600900000",
+          "name": "丁學淵書簡",
+          "nameKr": "정학연 서간",
+          "nameCn": "丁學淵書簡",
+          "author": "정학연",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100101700601000000",
+          "name": "丁學淵書簡",
+          "nameKr": "정학연 서간",
+          "nameCn": "丁學淵書簡",
+          "author": "정학연",
+          "museumName1": "국립1",
+          "museumName2": "국립중앙박물관",
+          "museumName3": "증"
+        },
+        {
+          "id": "PS0100100500500075900000",
+          "name": "詩稿",
+          "nameKr": "시고",
+          "nameCn": "詩稿",
+          "author": "정학연",
+          "museumName1": "국립1",
+          "museumName2": "국립광주박물관",
+          "museumName3": "광주기증"
+        },
+        {
+          "id": "PS0100100500500083100000",
+          "name": "丁學淵簡札",
+          "nameKr": "정학연 간찰",
+          "nameCn": "丁學淵簡札",
+          "author": "정학연",
+          "museumName1": "국립1",
+          "museumName2": "국립광주박물관",
+          "museumName3": "광주기증"
+        },
+        {
+          "id": "PS0100100800106867200000",
+          "name": "酉山書帖",
+          "nameKr": "유산서첩",
+          "nameCn": "酉山書帖",
+          "author": "정학연(酉山 丁學淵, 1783~1859)",
+          "museumName1": "국립1",
+          "museumName2": "국립전주박물관",
+          "museumName3": "전주"
+        },
+        {
+          "id": "PS0100324400100003600000",
+          "name": "정학연 시고",
+          "nameKr": "정학연 시고",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100005200000",
+          "name": "정학연 서간",
+          "nameKr": "정학연 서간",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100005700000",
+          "name": "정학연, 정학유 서간",
+          "nameKr": "정학연, 정학유 서간",
+          "author": "정학연, 정학유",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100012200000",
+          "name": "정학연 간찰",
+          "nameKr": "정학연 간찰",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100013400000",
+          "name": "정학연 간찰",
+          "nameKr": "정학연 간찰",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100014100000",
+          "name": "정학연 간찰",
+          "nameKr": "정학연 간찰",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100014800000",
+          "name": "정학연 간찰",
+          "nameKr": "정학연 간찰",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100015900000",
+          "name": "정학연 간찰",
+          "nameKr": "정학연 간찰",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100016100001",
+          "name": "정학연 간찰",
+          "nameKr": "정학연 간찰",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100017600000",
+          "name": "정학연 간찰",
+          "nameKr": "정학연 간찰",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100331920100063900000",
+          "name": "서간",
+          "nameKr": "서간",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "한국서예 소장품"
+        },
+        {
+          "id": "PS0100331920100063900001",
+          "name": "서간",
+          "nameKr": "서간",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "한국서예 소장품"
+        },
+        {
+          "id": "PS0100331920100063900002",
+          "name": "서간",
+          "nameKr": "서간",
+          "author": "정학연",
+          "museumName1": "공립",
+          "museumName2": "수원시박물관",
+          "museumName3": "한국서예 소장품"
+        }
+      ]
+    },
+    "정대림": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100100500500078900000",
+          "name": "丁大林簡札",
+          "nameKr": "정대림 간찰",
+          "nameCn": "丁大林簡札",
+          "author": "정대림",
+          "museumName1": "국립1",
+          "museumName2": "국립광주박물관",
+          "museumName3": "광주기증"
+        },
+        {
+          "id": "PS0100324400100004800000",
+          "name": "정대림 서간",
+          "nameKr": "정대림 서간",
+          "author": "정대림",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100005800000",
+          "name": "정대림 서간",
+          "nameKr": "정대림 서간",
+          "author": "정대림",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100013600000",
+          "name": "정대림 간찰",
+          "nameKr": "정대림 간찰",
+          "author": "정대림",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100013700000",
+          "name": "정대림 간찰",
+          "nameKr": "정대림 간찰",
+          "author": "정대림",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100013800000",
+          "name": "정대림 간찰",
+          "nameKr": "정대림 간찰",
+          "author": "정대림",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100013900000",
+          "name": "정대림 간찰",
+          "nameKr": "정대림 간찰",
+          "author": "정대림",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100014000000",
+          "name": "정대림 간찰",
+          "nameKr": "정대림 간찰",
+          "author": "정대림",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100016000000",
+          "name": "정대림 간찰",
+          "nameKr": "정대림 간찰",
+          "author": "정대림",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100415500100238700000",
+          "name": "작문",
+          "nameKr": "작문",
+          "author": "정대림, 주경희",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100260900000",
+          "name": "漢文 上 (한문 상)",
+          "nameKr": "漢文 上 (한문 상)",
+          "author": "이신복, 정대림",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100415500100261000000",
+          "name": "漢文 下 (한문 하)",
+          "nameKr": "漢文 下 (한문 하)",
+          "author": "이신복, 정대림",
+          "museumName1": "법인/사립",
+          "museumName2": "교과서박물관",
+          "museumName3": "교과서"
+        },
+        {
+          "id": "PS0100507500200091200000",
+          "name": "고등학교 한문 상",
+          "nameKr": "고등학교 한문 상",
+          "author": "이신복, 정대림",
+          "museumName1": "학교",
+          "museumName2": "한국교원대학교 교육박물관",
+          "museumName3": "기증"
+        }
+      ]
+    },
+    "정대초": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100324400100004900000",
+          "name": "정대초 서간",
+          "nameKr": "정대초 서간",
+          "author": "정대초",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100009100000",
+          "name": "정대초",
+          "nameKr": "정대초",
+          "author": "정대초",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        }
+      ]
+    },
+    "정흥섭": {
+      "fetched": "2026-12-14",
+      "items": [
+        {
+          "id": "PS0100324400100006700000",
+          "name": "정흥섭 서간",
+          "nameKr": "정흥섭 서간",
+          "author": "정흥섭",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        },
+        {
+          "id": "PS0100324400100006800000",
+          "name": "정흥섭 서간",
+          "nameKr": "정흥섭 서간",
+          "author": "정흥섭",
+          "museumName1": "공립",
+          "museumName2": "강진군다산박물관",
+          "museumName3": "다산박물관"
+        }
+      ]
     }
   },
   "matches": {
@@ -193770,114 +195773,6 @@
       "name": "산림은 국토의 얼굴 자원의 곳간입니다 -우리 林政이 가는 길-",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100200600210028400000"
     },
-    "emu_PS0100100100100511200000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100100511200000",
-      "name": "추사 김정희가 쓴 묵소거사 자찬",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100100511200000"
-    },
-    "emu_PS0100100100900335500000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100900335500000",
-      "name": "추사 김정희 선생이 쓴 편지 모음",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100900335500000"
-    },
-    "emu_PS0100100100900341900000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100900341900000",
-      "name": "추사 김정희 선생이 초의선사에게 보낸 편지 모음",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100900341900000"
-    },
-    "emu_PS0100100100900344000000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100900344000000",
-      "name": "추사 김정희 선생이 쓴 『손자병법』에 대한 오세창의 발문",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100900344000000"
-    },
-    "emu_PS0100100100900352800000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100900352800000",
-      "name": "김정희가 조광진에게 보내는 편지",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100900352800000"
-    },
-    "emu_PS0100100100900380200000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100900380200000",
-      "name": "김정희 작품 탑본첩",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100900380200000"
-    },
-    "emu_PS0100100101700905200000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101700905200000",
-      "name": "전 추사 김정희 필 서예",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101700905200000"
-    },
-    "emu_PS0100500300100063200000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100063200000",
-      "name": "김정희 필 시서",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100063200000"
-    },
-    "emu_PS0100500300100063300000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100063300000",
-      "name": "김정희 필 예서 대련",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100063300000"
-    },
-    "emu_PS0100500300100191100000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100191100000",
-      "name": "김정희 필 행서 10폭 병풍",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100191100000"
-    },
-    "emu_PS0100500300100191200000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100191200000",
-      "name": "김정희 필 오난설 육십수신 금석자",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100191200000"
-    },
-    "emu_PS0100500300100191500000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100191500000",
-      "name": "김정희 필 산수",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100191500000"
-    },
     "emu_PS0100302200200028600000": {
       "museum": "한밭교육박물관",
       "group": "공립",
@@ -194463,129 +196358,6 @@
       "name": "농산물 시장개방에 따른 밤 재배농가 육성방향",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100200600210029100000"
     },
-    "emu_PS0100100100500424000000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100500424000000",
-      "name": "사계절 산수",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500424000000"
-    },
-    "emu_PS0100100101600994100000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101600994100000",
-      "name": "강세황 필 산수인물도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101600994100000"
-    },
-    "emu_PS0100100100500091900004": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100500091900004",
-      "name": "표암 강세황이 쓴 행서 한시",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500091900004"
-    },
-    "emu_PS0100100100500331900000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100500331900000",
-      "name": "표암 강세황이 쓴 제사에 대한 글",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500331900000"
-    },
-    "emu_PS0100100101100267200000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101100267200000",
-      "name": "강세황 필 도산서원도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101100267200000"
-    },
-    "emu_PS0100100101600389600000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101600389600000",
-      "name": "표암 강세황 글씨",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101600389600000"
-    },
-    "emu_PS0100100101600429200000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 2
-    },
-    "emu_PS0100100101600521300000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101600521300000",
-      "name": "전 강세황 필 청죽도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101600521300000"
-    },
-    "emu_PS0100100101600970600000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101600970600000",
-      "name": "강세황 필 채소도와 파초도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101600970600000"
-    },
-    "emu_PS0100100101600994200000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101600994200000",
-      "name": "강세황 필 괴석묵죽도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101600994200000"
-    },
-    "emu_PS0100300500200367400000": {
-      "museum": "부산광역시립박물관",
-      "group": "공립",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100300500200367400000",
-      "name": "강세황 필 화훼첩발문",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100300500200367400000"
-    },
-    "emu_PS0100500300100186400000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100186400000",
-      "name": "강세황 필 묵매도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100186400000"
-    },
-    "emu_PS0100500300100186900000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100186900000",
-      "name": "강세황 필 화수종사도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100186900000"
-    },
-    "emu_PS0100500300100187000000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100187000000",
-      "name": "강세황 필 하도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100187000000"
-    },
     "emu_PS0100300500100961400000": {
       "museum": "부산광역시립박물관",
       "group": "공립",
@@ -194663,69 +196435,6 @@
       "id": "PS0100204600200025700000",
       "name": "최영수 아내와 작은아들 사진",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100204600200025700000"
-    },
-    "emu_PS0100300500100771000000": {
-      "museum": "부산광역시립박물관",
-      "group": "공립",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100300500100771000000",
-      "name": "오원 장승업 필 완매도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100300500100771000000"
-    },
-    "emu_PS0100300500100771100000": {
-      "museum": "부산광역시립박물관",
-      "group": "공립",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100300500100771100000",
-      "name": "오원 장승업 세동도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100300500100771100000"
-    },
-    "emu_PS0100500300100066200000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100066200000",
-      "name": "장승업 필 영모절지도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100066200000"
-    },
-    "emu_PS0100500300100066400000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100066400000",
-      "name": "장승업 필 풍림산수도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100066400000"
-    },
-    "emu_PS0100500300100233100000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100233100000",
-      "name": "장승업 필 묵국도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100233100000"
-    },
-    "emu_PS0100500300400005700000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300400005700000",
-      "name": "장승업 천수삼우도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300400005700000"
-    },
-    "emu_PS0100500300400027900000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300400027900000",
-      "name": "장승업 필 달마도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300400027900000"
     },
     "emu_PS0100328800200029100000": {
       "museum": "한국만화박물관",
@@ -195036,42 +196745,6 @@
       "how": "exact",
       "n": 11
     },
-    "emu_PS0100100100100252200000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100100252200000",
-      "name": "김홍도가 그린 게 그림",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100100252200000"
-    },
-    "emu_PS0100100100500576900000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100500576900000",
-      "name": "전 김홍도 필 평안감사향연도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500576900000"
-    },
-    "emu_PS0100500300100182500000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100182500000",
-      "name": "김홍도 필 고사도 4폭 병풍",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100182500000"
-    },
-    "emu_PS0100500300100185600000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100185600000",
-      "name": "김홍도 필 춘경산수도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100185600000"
-    },
     "emu_PS0100302200200017000000": {
       "museum": "한밭교육박물관",
       "group": "공립",
@@ -195252,42 +196925,6 @@
       "name": "상례지요",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100301800100044100000"
     },
-    "emu_PS0100100100400047200000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100400047200000",
-      "name": "趙熙龍筆郡蝶",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100400047200000"
-    },
-    "emu_PS0100300500100010000000": {
-      "museum": "부산광역시립박물관",
-      "group": "공립",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100300500100010000000",
-      "name": "조희룡 필 매화도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100300500100010000000"
-    },
-    "emu_PS0100100800200157500000": {
-      "museum": "국립전주박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100800200157500000",
-      "name": "우봉 조희룡이 그린 매화 액자",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100800200157500000"
-    },
-    "emu_PS0100331911200652100000": {
-      "museum": "수원시박물관",
-      "group": "공립",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100331911200652100000",
-      "name": "조희룡 서첩",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100331911200652100000"
-    },
     "emu_PS0100203400600011400000": {
       "museum": "국립한글박물관",
       "group": "국립2",
@@ -195396,56 +197033,50 @@
       "name": "사진제판용 수직카메라",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100301800100037000000"
     },
-    "emu_PS0100100100900257000000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
+    "emu_PS0100313900200028200000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 8
+    },
+    "emu_PS0100313900200028500000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 8
+    },
+    "emu_PS0100313900200028600000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 8
+    },
+    "emu_PS0100313900200028700000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 8
+    },
+    "emu_PS0100313900200028800000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
       "how": "exact",
       "n": 1,
-      "id": "PS0100100100900257000000",
-      "name": "가을 산수",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100900257000000"
+      "id": "PS0100313900200028800000",
+      "name": "연",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100313900200028800000"
     },
-    "emu_PS0100100100100029100000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
+    "emu_PS0100313900200028900000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
       "how": "exact",
-      "n": 2
+      "n": 8
     },
-    "emu_PS0100100100900217000000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
+    "emu_PS0100313900200029000000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
       "how": "exact",
-      "n": 1,
-      "id": "PS0100100100900217000000",
-      "name": "허련이 그린 「소치묵묘첩」",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100900217000000"
-    },
-    "emu_PS0100500300100065800000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100065800000",
-      "name": "허련 필 선면산수도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100065800000"
-    },
-    "emu_PS0100500300100205500000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100205500000",
-      "name": "허련 필 산수도 8폭 병풍",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100205500000"
-    },
-    "emu_PS0100500300400027700000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300400027700000",
-      "name": "허련 필 모란묵죽도 6폭 병풍",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300400027700000"
+      "n": 8
     },
     "emu_PS0100302200200014100000": {
       "museum": "한밭교육박물관",
@@ -195822,45 +197453,6 @@
       "name": "공중전화카드-경주세계문화엑스포",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100202500300027800000"
     },
-    "emu_PS0100100100100377400000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 2
-    },
-    "emu_PS0100100100500090300000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100500090300000",
-      "name": "정선 필 신묘년풍악도첩",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500090300000"
-    },
-    "emu_PS0100100100500100400000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 2
-    },
-    "emu_PS0100100800200048600000": {
-      "museum": "국립전주박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100800200048600000",
-      "name": "정선이 쓴 편지",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100800200048600000"
-    },
-    "emu_PS0100300500200829800000": {
-      "museum": "부산광역시립박물관",
-      "group": "공립",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100300500200829800000",
-      "name": "傳 정선 필 화조도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100300500200829800000"
-    },
     "emu_PS0100200600210006900000": {
       "museum": "국립수목원 산림박물관",
       "group": "국립2",
@@ -196083,48 +197675,6 @@
       "name": "서울 날날이 (1)",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100328800200002700000"
     },
-    "emu_PS0100100100100840400000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100100840400000",
-      "name": "김홍도의 풍속화첩",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100100840400000"
-    },
-    "emu_PS0100100101100455500000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101100455500000",
-      "name": "김홍도 필 풍속도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101100455500000"
-    },
-    "emu_PS0100100101600942900000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101600942900000",
-      "name": "전 단원 김홍도 필 매도 외",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101600942900000"
-    },
-    "emu_PS0100500300100219000001": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 2
-    },
-    "emu_PS0100500300100261000000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100500300100261000000",
-      "name": "전 김홍도 필 화조도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100261000000"
-    },
     "emu_PS0100343000100017100000": {
       "museum": "송파책박물관",
       "group": "공립",
@@ -196206,32 +197756,50 @@
       "name": "소림 조석진 어해도",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100300500100836800000"
     },
-    "emu_PS0100100100100507800000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
+    "emu_PS0100313900200027600000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
       "how": "exact",
       "n": 1,
-      "id": "PS0100100100100507800000",
-      "name": "산수·모란",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100100507800000"
+      "id": "PS0100313900200027600000",
+      "name": "물놀이",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100313900200027600000"
     },
-    "emu_PS0100500300100065100000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
+    "emu_PS0100313900200027700000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
       "how": "exact",
       "n": 1,
-      "id": "PS0100500300100065100000",
-      "name": "심사정 필 의룡도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300100065100000"
+      "id": "PS0100313900200027700000",
+      "name": "내집 사랑",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100313900200027700000"
     },
-    "emu_PS0100500300400028400000": {
-      "museum": "서울대학교박물관",
-      "group": "학교",
+    "emu_PS0100313900200027800000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
       "how": "exact",
       "n": 1,
-      "id": "PS0100500300400028400000",
-      "name": "전 심사정 필 수월관음도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100500300400028400000"
+      "id": "PS0100313900200027800000",
+      "name": "물푸레골",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100313900200027800000"
+    },
+    "emu_PS0100313900200027900000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100313900200027900000",
+      "name": "철거, 숲",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100313900200027900000"
+    },
+    "emu_PS0100313900200028000000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100313900200028000000",
+      "name": "구파발 시장",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100313900200028000000"
     },
     "emu_PS0100100100100790200000": {
       "museum": "국립중앙박물관",
@@ -196530,24 +198098,6 @@
       "name": "1998년도 탄광별 정부 지원 범위 통보 공문",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100325600400078600000"
     },
-    "emu_PS0100100101601057500000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101601057500000",
-      "name": "김정희 필 시고",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101601057500000"
-    },
-    "emu_PS0100100101601057600000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101601057600000",
-      "name": "김정희 필 서간",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101601057600000"
-    },
     "emu_PS0100206600101767000000": {
       "museum": "국립농업박물관",
       "group": "국립2",
@@ -196754,33 +198304,6 @@
       "group": "공립",
       "how": "exact",
       "n": 19
-    },
-    "emu_PS0100100100100026200000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100100100026200000",
-      "name": "늙은 승려",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100100100026200000"
-    },
-    "emu_PS0100100101101510300000": {
-      "museum": "국립중앙박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100101101510300000",
-      "name": "윤두서 필 화첩",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100101101510300000"
-    },
-    "emu_PS0100100800200159900000": {
-      "museum": "국립전주박물관",
-      "group": "국립1",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100100800200159900000",
-      "name": "공재 윤두서가 쓴 해서",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100800200159900000"
     },
     "emu_PS0100200600210004100000": {
       "museum": "국립수목원 산림박물관",
@@ -197175,33 +198698,6 @@
       "name": "능라도",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100343000100022800000"
     },
-    "emu_PS0100300300100049800000": {
-      "museum": "밀양시립",
-      "group": "공립",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100300300100049800000",
-      "name": "오원 장승업 화조도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100300300100049800000"
-    },
-    "emu_PS0100300300100051500000": {
-      "museum": "밀양시립",
-      "group": "공립",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100300300100051500000",
-      "name": "오원 장승업 송학도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100300300100051500000"
-    },
-    "emu_PS0100300300100239200000": {
-      "museum": "밀양시립",
-      "group": "공립",
-      "how": "exact",
-      "n": 1,
-      "id": "PS0100300300100239200000",
-      "name": "오원 장승업 노안도",
-      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100300300100239200000"
-    },
     "emu_PS0100203400600025400000": {
       "museum": "국립한글박물관",
       "group": "국립2",
@@ -197237,6 +198733,69 @@
       "id": "PS0100306900100020800000",
       "name": "이석범 간찰",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100306900100020800000"
+    },
+    "emu_PS0100202500801006900000": {
+      "museum": "대한민국역사박물관",
+      "group": "국립2",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100202500801006900000",
+      "name": "경성전기주식회사 주권",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100202500801006900000"
+    },
+    "emu_PS0100309900100035600000": {
+      "museum": "최용신기념관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100309900100035600000",
+      "name": "김교신전집",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100309900100035600000"
+    },
+    "emu_PS0100309900100035700000": {
+      "museum": "최용신기념관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100309900100035700000",
+      "name": "김교신신앙저작집 제1권",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100309900100035700000"
+    },
+    "emu_PS0100309900100035800000": {
+      "museum": "최용신기념관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100309900100035800000",
+      "name": "김교신전집 1권",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100309900100035800000"
+    },
+    "emu_PS0100313900200024700000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100313900200024700000",
+      "name": "선비의 이상향",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100313900200024700000"
+    },
+    "emu_PS0100313900200024800000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100313900200024800000",
+      "name": "민초의 자화상",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100313900200024800000"
+    },
+    "emu_PS0100313900200027400000": {
+      "museum": "은평역사한옥박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100313900200027400000",
+      "name": "만대루 사진",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100313900200027400000"
     },
     "emu_PS0100100100500094700000": {
       "museum": "국립중앙박물관",
@@ -197573,6 +199132,24 @@
       "id": "PS0100308700100006100000",
       "name": "편지",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100308700100006100000"
+    },
+    "emu_PS0100325600400000200000": {
+      "museum": "강원특별자치도탄광문화촌",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100325600400000200000",
+      "name": "도덕전서",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100325600400000200000"
+    },
+    "emu_PS0100321200300030000000": {
+      "museum": "소수박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100321200300030000000",
+      "name": "동정유고",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100321200300030000000"
     },
     "emu_PS0100330200100005700000": {
       "museum": "경기도자미술관",
@@ -198497,6 +200074,15 @@
       "id": "PS0100304000100021600000",
       "name": "백자반상기",
       "url": "https://www.emuseum.go.kr/detail?relicId=PS0100304000100021600000"
+    },
+    "emu_PS0100324400100004900000": {
+      "museum": "강진군다산박물관",
+      "group": "공립",
+      "how": "exact",
+      "n": 1,
+      "id": "PS0100324400100004900000",
+      "name": "정대초 서간",
+      "url": "https://www.emuseum.go.kr/detail?relicId=PS0100324400100004900000"
     }
   }
 }
