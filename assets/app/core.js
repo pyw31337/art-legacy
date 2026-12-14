@@ -16,9 +16,9 @@
       l.rel = "stylesheet"; l.href = BASE + "assets/app/lets-extras.css?v=20261212a"; l.setAttribute("data-lets-extras", "");
       document.head.appendChild(l);
     }
-    if (window.LetsAuth || document.querySelector('script[data-lets-auth]')) return;
+    /* 알림 발송자가 없어 전 페이지 빈 벨을 끈다 — SDK 로드 전 html 속성 */ document.documentElement.setAttribute("data-lets-nobell", ""); if (window.LetsAuth || document.querySelector('script[data-lets-auth]')) return;
     const s = document.createElement("script");
-    s.src = "https://pyw31337.github.io/lets/sdk/lets-auth.js?v=sso2"; s.setAttribute("data-lets-auth", ""); s.defer = true;
+    s.src = "https://pyw31337.github.io/lets/sdk/lets-auth.js?v=20261215a"; s.setAttribute("data-lets-auth", ""); s.defer = true;
     s.onload = function () {
       ["lets-cloud.js", "lets-account-panel.js"].forEach(function (f) {
         const c = document.createElement("script");
