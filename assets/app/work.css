@@ -52,7 +52,7 @@ dl.meta dd a:hover { color: var(--teal-d); border-color: var(--teal-d); }
 .w-more { margin-top: var(--lds-sp-16, 64px); display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr); gap: 0 var(--lds-sp-16, 64px); align-items: start; }
 .w-spec { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); margin-bottom: var(--lds-sp-3, 12px); }
 .w-spec > div { padding: var(--lds-sp-5, 20px) var(--lds-sp-5, 20px) var(--lds-sp-5, 20px) 0; min-width: 0; }
-.w-spec > div + div { padding-left: var(--lds-sp-5, 20px); border-left: 1px solid var(--line); }
+.w-spec > div + div { padding-left: var(--lds-sp-5, 20px); }
 .w-spec span { display: block; font-size: var(--lds-fs-caption, 12px); font-weight: 700; color: var(--mute); letter-spacing: .04em; margin-bottom: var(--lds-sp-2, 8px); }
 .w-spec div > div { font-size: var(--lds-fs-body, 15px); color: var(--ink); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
 .w-spec a { border-bottom: 1px solid var(--line-2); }
