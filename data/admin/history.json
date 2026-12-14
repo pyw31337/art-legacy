@@ -239,6 +239,26 @@
    },
    "unverified": 7865,
    "site_bytes": 1021273445
+  },
+  {
+   "date": "2026-12-15",
+   "built_at": "2026-12-14T23:29:06+00:00",
+   "works": 92245,
+   "photos": 39554,
+   "museums": 197,
+   "artists": 5485,
+   "docent_ko": 16808,
+   "voice": 142,
+   "focal": 53585,
+   "palettes": 3392,
+   "r2_images": 74350,
+   "new": 161,
+   "new_by_node": {
+    "ci": 113,
+    "home-imac": 48
+   },
+   "unverified": 7865,
+   "site_bytes": 1033097792
   }
  ]
 }
