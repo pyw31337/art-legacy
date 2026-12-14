@@ -17,3 +17,7 @@ scripts/bin/
 *.tmp
 *.part
 data/enrich/focal_raw.jsonl
+
+# 빌드 산출물 — Pages 슬림 배포가 배포 전에 매번 빌드한다(커밋하지 않는다). 2026-12-15
+/w/
+/data/v2/
