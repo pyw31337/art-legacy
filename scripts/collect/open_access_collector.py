@@ -369,7 +369,7 @@ def main() -> int:
             new, cursor = run_source(src, state.get(src, {}), args.per_source, known, share)
             for r in new:
                 r["collected_by"] = node
-            catalog.append_jsonl(works_path, new)  # 소스마다 즉시 기록 → 중간 장애에도 진척 보존
+            catalog.append_ledger(works_path, new)  # 소스마다 즉시 기록 → 중간 장애에도 진척 보존
             # 수집기가 남긴 요청 실패 수(met 등): 일부만 실패했으면 소스 전체를 failed 로 만들지 않는다
             errors = int((cursor or {}).pop("errors", 0) or 0)
             blocked = int((cursor or {}).pop("blocked", 0) or 0)

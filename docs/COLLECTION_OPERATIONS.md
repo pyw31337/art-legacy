@@ -32,6 +32,9 @@
 2. **이미지·음성 파일 이름이 내용의 SHA-256**: 같은 파일은 외장하드에도 R2 에도 한 번만 저장된다. R2 에 올리기 전에 같은 이름이 있는지 먼저 확인한다.
 3. **일을 나눠 맡는다**: `crc32(작품ID) % 2` 가 0 이면 회사 맥미니, 1 이면 집 아이맥 담당 (`config/nodes.json`). 자기 몫을 다 하면 상대 몫 중 2일 넘게 밀린 작품을 상대 대기열의 **끝에서부터** 돕는다 (상대는 앞에서부터 처리하므로 겹칠 일이 거의 없다).
 4. **기록 파일이 기기별로 따로**: 각 기기는 `data/catalog/<자기 이름>/` 에만 쓴다. 두 기기와 Actions 가 동시에 푸시해도 git 충돌이 나지 않는다.
+   원장(`works.jsonl`·`photos.jsonl`)은 하루 1~2MB 씩 자라므로, 한 파일이 20MB 를 넘으면 `works-0001.jsonl` 처럼 굳히고 새 파일에 이어 쓴다(`catalog.append_ledger()`).
+   GitHub 은 한 파일 100MB 를 넘으면 푸시를 거절한다 — 2026-12-14 `works.jsonl` 이 100.09MB 가 되어 collect 작업이 막혔고, 조각으로 나눠 해결했다.
+   읽을 때는 항상 `catalog.read_ledger()` / `catalog.load_catalog()` 를 쓴다(굳힌 조각 → 지금 조각 순서). 이미 커진 파일은 `python3 scripts/ops/ledger_split.py data/catalog/<노드>/works.jsonl` 로 나눈다.
 5. 기기는 매번 시작할 때 `git pull` 로 다른 기기의 기록을 받아 "이미 처리된 작품"을 건너뛴다.
 
 ## 3. 기기 설치 (각 맥에서 1회)

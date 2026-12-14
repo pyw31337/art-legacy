@@ -134,7 +134,7 @@ def main():
     ledger = catalog.node_dir(node) / "photos.jsonl"
     known, old = set(), []
     for n in catalog.all_nodes_on_disk():
-        for r in catalog.read_jsonl(catalog.node_dir(n) / "photos.jsonl"):
+        for r in catalog.read_ledger(catalog.node_dir(n) / "photos.jsonl"):
             if r.get("source") == "unsplash":
                 known.add(r["id"])
                 if not r.get("download_location") and r["id"] not in meta:
@@ -191,7 +191,7 @@ def main():
                 pending[pid] = r["download_location"]
             if len(rows) >= a.per_query:
                 break
-        catalog.append_jsonl(ledger, rows)
+        catalog.append_ledger(ledger, rows)
         stat["new"] += len(rows)
         by_theme[tid] = by_theme.get(tid, 0) + len(rows)
         cur["page"] += 1

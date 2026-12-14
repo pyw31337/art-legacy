@@ -1662,7 +1662,7 @@ def load_photos() -> list[dict]:
     grades = cat_lib.load_json(ROOT / "data/media/photo_grades.json", {}) or {}
     us_meta = cat_lib.load_json(ROOT / "data/enrich/unsplash_meta.json", {}) or {}  # Unsplash 사진가 프로필 링크 보강 (scripts/collect/unsplash_collector.py)
     for node in cat_lib.all_nodes_on_disk():
-        for r in cat_lib.read_jsonl(cat_lib.node_dir(node) / "photos.jsonl"):
+        for r in cat_lib.read_ledger(cat_lib.node_dir(node) / "photos.jsonl"):
             if r["id"] in seen or not r.get("img"):
                 continue
             seen.add(r["id"])
