@@ -12,12 +12,21 @@ CANON = {
 _HONOR = {v[0]: k for k, v in CANON.items()}
 
 
-def canon(artist: str):
-    """작가 칸 문자열 → (한글 이름, 영어 이름) 또는 None."""
-    if re.match(r"\s*(傳|전\s)", artist or ""):
-        return None  # '전(傳) 김홍도'는 '전해지는' 작품 — 확정된 작품과 같은 작가 페이지에 섞지 않는다
+def _base(artist):
     s = re.sub(r"[一-鿿]+", "", artist or "")      # 한자(傳·鄭敾) 제거
-    s = re.sub(r"\([^)]*\)", "", s).strip()                  # 괄호 덧말
+    return re.sub(r"\([^)]*\)", "", s).strip()           # 괄호 덧말
+
+
+def canon(artist: str):
+    """작가 칸 문자열 → (한글 이름, 영어 이름) 또는 None.
+    '전(傳) 김홍도'는 '전해지는' 작품이라 확정 작품과 섞지 않고, 표기만 '전 김홍도' 하나로 모은다."""
+    if re.match(r"\s*(傳|전\s)", artist or ""):
+        b = re.sub(r"^\s*(傳|전\s)\s*", "", _base(re.sub(r"^\s*傳", "", artist)) or "").strip()
+        b = _HONOR.get(b, b)
+        if b in CANON:
+            return ("전 " + b, "Attributed to " + CANON[b][1])
+        return None
+    s = _base(artist)
     if s in CANON:
         return CANON[s]
     if s in _HONOR:
