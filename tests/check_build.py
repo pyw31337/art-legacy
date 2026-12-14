@@ -39,9 +39,15 @@ if ADMIN.exists():
     # 주의: 예전에는 초기 비밀번호 원문 문자열을 이 파일에 직접 적어 검사했으나,
     # 그 자체가 원문을 저장소에 남기는 꼴이라 삭제했다. 공용 초기 비밀번호가
     # 존재하지 않는다는 것은 아래 '공용 기본 해시가 없음' 검사로 보장한다.
+    # 2026-12: 기기별 화면 잠금(auth.js)은 Cloudflare Access 로 대체되어 제거됐다.
+    # auth.js 가 없으면 관리자 파일에 해시·잠금 코드가 남아 있지 않은지만 본다.
     auth = ADMIN / "auth.js"
-    txt = read(auth) if auth.exists() else ""
-    check("PBKDF2" in txt and "crypto.subtle" in txt and "DEFAULT" not in txt and not re.search(r"hash:\s*\"[0-9a-f]{64}\"", txt), "관리자 잠금은 해시(PBKDF2-SHA256)만 저장하고 공용 기본 해시가 없음")
+    if auth.exists():
+        txt = read(auth)
+        ok = "PBKDF2" in txt and "crypto.subtle" in txt and "DEFAULT" not in txt and not re.search(r"hash:\s*\"[0-9a-f]{64}\"", txt)
+        check(ok, "관리자 잠금은 해시(PBKDF2-SHA256)만 저장하고 공용 기본 해시가 없음")
+    else:
+        check(not any(re.search(r"hash:\s*[\"'][0-9a-f]{64}[\"']", read(p)) for p in files), "관리자 화면 잠금은 Cloudflare Access 로 대체됨 — 코드에 박힌 해시 없음")
     idx = read(ADMIN / "index.html") if (ADMIN / "index.html").exists() else ""
     check("noindex" in idx, "관리자 화면에 noindex 가 있음")
     sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8") if (ROOT / "sitemap.xml").exists() else ""
