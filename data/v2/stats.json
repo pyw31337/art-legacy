@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-14T09:53:48+00:00",
+  "built_at": "2026-12-14T10:35:03+00:00",
   "works": 90986,
   "photos": 39296,
   "photos_by_source": {
@@ -58,7 +58,7 @@
   "highlights_unverified": 0,
   "objects": 30429,
   "major_museums": 154,
-  "palettes": 3156,
+  "palettes": 3271,
   "excluded_unverified": true,
   "last_collect": {
     "node": "ci",
