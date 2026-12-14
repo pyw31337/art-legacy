@@ -1,7 +1,7 @@
 {
   "schema": "lets_observability_v1",
-  "run_id": "art-20261214T074404Z",
-  "observed_at": "2026-12-14T07:44:04.476940+00:00",
+  "run_id": "art-20261214T103737Z",
+  "observed_at": "2026-12-14T10:37:37.344121+00:00",
   "service_id": "art",
   "source": "met+cma+aic+nga+wikidata(80 museums) open access",
   "stages": {
@@ -21,7 +21,7 @@
     },
     "analyze": {
       "status": "success",
-      "ok": 11704,
+      "ok": 11819,
       "detail": "palette extraction (cumulative)"
     },
     "quality": {
@@ -31,7 +31,7 @@
     "publish": {
       "status": "success",
       "artifact": true,
-      "built_at": "2026-12-14T07:41:16+00:00"
+      "built_at": "2026-12-14T10:35:03+00:00"
     }
   },
   "counts": {

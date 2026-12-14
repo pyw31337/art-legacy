@@ -5180,6 +5180,12 @@
     "bytes": 23154,
     "at": "2026-12-03"
   },
+  "a-claude-de-jongh": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Saint_Lawrence_crowned_by_Baby_Jesus_mg_0145.jpg/1280px-Saint_Lawrence_crowned_by_Baby_Jesus_mg_0145.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a8c5d42ea798d689e4cda74136d610372b475901f6cca4b06c96b2818148146a.webp",
+    "bytes": 11984,
+    "at": "2026-12-14"
+  },
   "a-claude-deruet": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/ClaudeDeruet.jpg/330px-ClaudeDeruet.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/fdea775abb5953559badd8164a152a260862614f206fc3fc0e0c7c2ac00727ee.webp",
@@ -8766,6 +8772,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e9b22277e3064d2511fbb5d2756f452ea12752fdd1e34cfba295441d0e97e612.webp",
     "bytes": 6904,
     "at": "2026-12-03"
+  },
+  "a-frederick-george-richard-roth": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Pan-American_Exposition_-_Horse_Tamer.jpg/1280px-Pan-American_Exposition_-_Horse_Tamer.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5462aadb0f4e3e7650fa0d82797af19822b12ba19ee67fce407eb0fa70ac311a.webp",
+    "bytes": 7530,
+    "at": "2026-12-14"
   },
   "a-frederick-goodall": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Portrait_of_Frederick_Goodall_%281822%E2%80%931904%29_by_Ernest_Herbert_Mills_%281874%E2%80%931942%29.png/330px-Portrait_of_Frederick_Goodall_%281822%E2%80%931904%29_by_Ernest_Herbert_Mills_%281874%E2%80%931942%29.png",
@@ -23006,10 +23018,10 @@
     "at": "2026-12-11"
   },
   "a-robert-van-audenaerde": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Robert_van_Audenaerd_-_Guildsmen_of_Our_Blessed_Lady_of_the_Meat_Hall_in_Ghent_-_1881-J_-_Museum_of_Fine_Arts_Ghent_%28MSK%29.jpg/500px-Robert_van_Audenaerd_-_Guildsmen_of_Our_Blessed_Lady_of_the_Meat_Hall_in_Ghent_-_1881-J_-_Museum_of_Fine_Arts_Ghent_%28MSK%29.jpg",
-    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5efd0aa72c9dba1eaacd6f4258dc9ea3a4cef189e7f62eadf374a2ee8c906806.webp",
-    "bytes": 9798,
-    "at": "2026-12-11"
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Crucifixion_MET_DP822630.jpg/1280px-Crucifixion_MET_DP822630.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e3e818c6dfb9822c6274e30b53b321e5c628286a1a247a6309585b7c182aab2a.webp",
+    "bytes": 13404,
+    "at": "2026-12-14"
   },
   "a-robert-walker": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Robert_Walker_by_Robert_Walker.jpg/330px-Robert_Walker_by_Robert_Walker.jpg",
