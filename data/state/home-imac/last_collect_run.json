@@ -1,26 +1,26 @@
 {
   "node": "home-imac",
-  "started_at": "2026-12-13T23:22:07+00:00",
+  "started_at": "2026-12-14T01:22:07+00:00",
   "sources": {
     "aic": {
       "status": "success",
       "new": 0,
-      "seconds": 30.0
+      "seconds": 29.3
     },
     "cma": {
       "status": "success",
       "new": 0,
-      "seconds": 166.4
+      "seconds": 164.5
     },
     "met": {
       "status": "partial",
-      "new": 42,
-      "seconds": 302.2,
-      "errors": 41,
-      "error": "요청 실패 41회 (403 차단 7회)"
+      "new": 50,
+      "seconds": 220.7,
+      "errors": 3,
+      "error": "요청 실패 3회 (403 차단 2회)"
     }
   },
-  "finished_at": "2026-12-13T23:30:25+00:00",
-  "total_new": 42,
-  "catalog_total": 89833
+  "finished_at": "2026-12-14T01:29:01+00:00",
+  "total_new": 50,
+  "catalog_total": 89883
 }
