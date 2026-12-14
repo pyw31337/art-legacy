@@ -204,7 +204,7 @@ def main():
             n += 1
         print(f"  {ko}: 후보 {len(fl)}점 → 추가 {n}점", flush=True)
         if out and not a.dry:
-            catalog.append_jsonl(works, out)  # 작가 한 명이 끝날 때마다 저장
+            catalog.append_ledger(works, out)  # 작가 한 명이 끝날 때마다 저장
             tot += len(out); out = []
     print(f"총 {tot + len(out)}점", flush=True)
 

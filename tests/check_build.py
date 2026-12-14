@@ -159,6 +159,13 @@ dl = V2 / "lists" / "special" / "docent.json"
 if dl.exists():
     check(len(load(dl).get("items") or []) >= 10, "도슨트 하이라이트 10점 이상")
 
+# 8) 원장 조각: 한 파일이 GitHub 단일 파일 100MB 한도에 닿지 않았는지
+#    (2026-12-14 collect 작업이 data/catalog/ci/works.jsonl 100.09MB 로 푸시를 거부당했다)
+CAT = ROOT / "data" / "catalog"
+big = [(str(p.relative_to(ROOT)), round(p.stat().st_size / 1048576, 1))
+       for p in (CAT.rglob("*.jsonl") if CAT.exists() else []) if p.stat().st_size > 90 * 1048576]
+check(not big, f"원장 파일 하나가 90MB 를 넘지 않음 (catalog.append_ledger 가 조각을 굳힌다) {big or ''}")
+
 print("\n".join(notes + fails))
 if fails:
     print(f"\n점검 실패 {len(fails)}건")

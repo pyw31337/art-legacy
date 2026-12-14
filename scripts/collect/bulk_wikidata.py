@@ -45,7 +45,7 @@ def main():
         for r in out:
             r["collected_by"] = node
         with lock:
-            catalog.append_jsonl(works, out)
+            catalog.append_ledger(works, out)
             cur.setdefault("count", {})[m["id"]] = c2["count"].get(m["id"], 0)
             catalog.save_json(state_path, state)
             total[0] += len(out)

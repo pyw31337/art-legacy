@@ -15,7 +15,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts" / "collect"))
+from lib import catalog  # noqa: E402
 from sources.common import NC_ND, PD_LICENSE, commons_info, sized, sparql  # noqa: E402
 
 OUT = ROOT / "data/enrich/aic_commons.json"
@@ -24,13 +26,10 @@ Q = """SELECT ?id ?img WHERE { ?i wdt:P4610 ?id ; wdt:P18 ?img }"""
 
 def main():
     want = set()
-    for p in (ROOT / "data/catalog").glob("*/works.jsonl"):
-        for line in p.open(encoding="utf-8"):
-            if '"aic_' in line[:40]:
-                try:
-                    want.add(json.loads(line)["id"])
-                except Exception:  # noqa: BLE001
-                    pass
+    for p in sorted((ROOT / "data/catalog").glob("*/works.jsonl")):
+        for rec in catalog.read_ledger(p):  # 굳힌 조각(works-0001.jsonl …)까지 함께
+            if str(rec.get("id") or "").startswith("aic_"):
+                want.add(rec["id"])
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     rows = sparql(Q)
     pairs = {}

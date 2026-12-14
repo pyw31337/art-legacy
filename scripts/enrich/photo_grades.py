@@ -49,7 +49,7 @@ def main():
     grades = catalog.load_json(OUT, {}) or {}
     todo = []
     for node in catalog.all_nodes_on_disk():
-        for r in catalog.read_jsonl(catalog.node_dir(node) / "photos.jsonl"):
+        for r in catalog.read_ledger(catalog.node_dir(node) / "photos.jsonl"):
             if r.get("source") == "commons" and not r.get("grade") and r["id"] not in grades and r["id"].startswith("wc_"):
                 todo.append(r["id"])
     todo = sorted(set(todo))[: a.budget]

@@ -326,7 +326,7 @@ def main():
     ledger = catalog.node_dir(node) / "works.jsonl"
     known = set(state.get("seen") or [])
     for n in catalog.all_nodes_on_disk():
-        for r in catalog.read_jsonl(catalog.node_dir(n) / "works.jsonl"):
+        for r in catalog.read_ledger(catalog.node_dir(n) / "works.jsonl"):
             if r.get("id", "").startswith("emu_"):
                 known.add(r["id"])
     stat = {"list": 0, "detail": 0, "new": 0, "no_kogl": 0, "no_img": 0, "fail": 0}
@@ -478,7 +478,7 @@ def main():
                     kogl_n[kt] = kogl_n.get(kt, 0) + 1
                     cs[0] += 1
             if len(new_rows) >= 25:
-                catalog.append_jsonl(ledger, new_rows)
+                catalog.append_ledger(ledger, new_rows)
                 new_rows = []
                 state["seen"] = sorted(k for k in known if k.startswith("emu_"))[-20000:]
                 catalog.save_json(state_path, state)
@@ -487,7 +487,7 @@ def main():
         if sweep or cur["done"] or stat["new"] >= a.budget:
             qi += 1  # 전수 순회는 페이지마다 다음 기관으로 넘어가 모든 기관이 고루 쌓이게 한다
         state[qkey] = qi % len(targets)
-    catalog.append_jsonl(ledger, new_rows)
+    catalog.append_ledger(ledger, new_rows)
     state["seen"] = sorted(k for k in known if k.startswith("emu_"))[-20000:]
     catalog.save_json(state_path, state)
     if timeout_hit:

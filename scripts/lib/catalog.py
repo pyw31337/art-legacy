@@ -5,6 +5,7 @@
 
   data/federated_open_masterpieces.json     v1 시절 누적분 (읽기 전용 시드)
   data/catalog/<node>/works.jsonl           노드가 발견한 작품 메타데이터 (한 줄에 한 작품, 추가 전용)
+  data/catalog/<node>/works-0001.jsonl …    한도에 닿아 굳힌 조각 (읽기 순서는 굳힌 조각 → works.jsonl)
   data/catalog/<node>/media.jsonl           노드가 내려받아 외장하드·R2 에 저장한 이미지 기록
   data/state/<node>/collector_state.json    노드별 수집 커서
   data/state/<node>/last_collect_run.json   노드별 마지막 실행 결과
@@ -18,6 +19,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import zlib
 from datetime import datetime, timezone
 from pathlib import Path
@@ -72,6 +74,62 @@ def append_jsonl(path: Path, rows):
     with open(path, "a", encoding="utf-8") as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n")
+
+
+# --------------------------------------------------- 원장 조각 (한 파일 100MB 한도)
+# GitHub 은 한 파일이 100MB 를 넘으면 푸시를 거절한다(2026-12-14 Daily Open Access Ingest 가
+# works.jsonl 100.09MB 로 막혔다). 하루 1~2MB 씩 자라는 원장은 언젠가 반드시 그 벽에 닿으므로,
+# 지금 조각이 한도에 가까워지면 works-0001.jsonl 처럼 굳히고 새 파일에 이어 쓴다.
+# 기록은 지우지 않고 이름만 옮기며(내용 동일) git 은 같은 내용의 blob 을 다시 저장하지 않는다.
+LEDGER_PART_BYTES = int(os.environ.get("LETSART_LEDGER_PART_BYTES") or 20 * 1024 * 1024)
+
+
+def ledger_parts(path) -> list[Path]:
+    """원장 한 벌의 파일들 — 굳힌 조각(works-0001.jsonl …) → 지금 쓰는 조각(works.jsonl).
+
+    굳힌 조각은 만든 차례(=수집 차례)대로, 지금 조각이 맨 뒤. 읽을 때는 항상 이 함수를 쓴다."""
+    path = Path(path)
+    pat = re.compile(rf"^{re.escape(path.stem)}-(\d+){re.escape(path.suffix)}$")
+    parts = [p for p in path.parent.glob(f"{path.stem}-*{path.suffix}") if pat.match(p.name)]
+    parts.sort(key=lambda p: int(pat.match(p.name).group(1)))
+    if path.exists():
+        parts.append(path)
+    return parts
+
+
+def read_ledger(path):
+    """굳힌 조각부터 지금 조각까지 차례로 읽는다 (read_jsonl 과 사용법이 같다)."""
+    for p in ledger_parts(path):
+        yield from read_jsonl(p)
+
+
+def rotate_ledger(path, max_bytes: int | None = None) -> Path | None:
+    """지금 조각이 한도를 넘었으면 works-000N.jsonl 로 굳힌다. 굳혔으면 그 경로를 돌려준다."""
+    path = Path(path)
+    limit = int(max_bytes or LEDGER_PART_BYTES)
+    try:
+        if path.stat().st_size < limit:
+            return None
+    except OSError:
+        return None
+    last = 0
+    pat = re.compile(rf"^{re.escape(path.stem)}-(\d+){re.escape(path.suffix)}$")
+    for p in ledger_parts(path):
+        m = pat.match(p.name)
+        if m:
+            last = max(last, int(m.group(1)))
+    dst = path.parent / f"{path.stem}-{last + 1:04d}{path.suffix}"
+    path.replace(dst)
+    return dst
+
+
+def append_ledger(path, rows, max_bytes: int | None = None):
+    """원장에 이어 쓴다 — 한도에 닿은 조각은 먼저 굳혀서 파일 하나가 100MB 를 넘지 않게 한다."""
+    rows = list(rows)
+    if not rows:
+        return
+    rotate_ledger(path, max_bytes)
+    append_jsonl(path, rows)
 
 
 # ------------------------------------------------------------------ 노드
@@ -163,7 +221,7 @@ def load_catalog() -> dict[str, dict]:
     for rec in load_json(SEED, []) or []:
         merge(rec)
     for node in all_nodes_on_disk():
-        for rec in read_jsonl(node_dir(node) / "works.jsonl"):
+        for rec in read_ledger(node_dir(node) / "works.jsonl"):
             merge(rec)
     return out
 

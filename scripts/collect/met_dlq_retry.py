@@ -39,7 +39,7 @@ def main() -> int:
     if out:
         for r in out:
             r["collected_by"] = node
-        catalog.append_jsonl(catalog.node_dir(node) / "works.jsonl", out)
+        catalog.append_ledger(catalog.node_dir(node) / "works.jsonl", out)
     try:
         dlq = json.loads((ROOT / "data" / "harvest_failed_dlq.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):

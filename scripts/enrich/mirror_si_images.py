@@ -110,7 +110,7 @@ def main() -> int:
     media = catalog.load_media()
     works: dict[str, dict] = {}
     for node in catalog.all_nodes_on_disk():
-        for r in catalog.read_jsonl(catalog.node_dir(node) / "works.jsonl"):
+        for r in catalog.read_ledger(catalog.node_dir(node) / "works.jsonl"):
             wid = r.get("id") or ""
             url = r.get("remote_image_url") or ""
             if not wid.startswith("si_") and not is_si(url):

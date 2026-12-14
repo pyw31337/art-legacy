@@ -426,7 +426,7 @@ def nps(cursor: dict, budget: int, known: set) -> list[dict]:
 def load_known_photos() -> set:
     known = set()
     for node in catalog.all_nodes_on_disk():
-        for r in catalog.read_jsonl(catalog.node_dir(node) / "photos.jsonl"):
+        for r in catalog.read_ledger(catalog.node_dir(node) / "photos.jsonl"):
             known.add(r["id"])
     return known
 
@@ -457,7 +457,7 @@ def main():
             except Exception as e:  # noqa: BLE001
                 print(f"  ! {src}/{name}: {e}", file=sys.stderr)
                 continue
-            catalog.append_jsonl(ledger, rows)
+            catalog.append_ledger(ledger, rows)
             catalog.save_json(state_path, state)
             total += len(rows)
             if rows:
@@ -470,7 +470,7 @@ def main():
             except Exception as e:  # noqa: BLE001
                 print(f"  ! topics/{tid}: {e}", file=sys.stderr)
                 continue
-            catalog.append_jsonl(ledger, rows)
+            catalog.append_ledger(ledger, rows)
             catalog.save_json(state_path, state)
             total += len(rows)
             if rows:
@@ -479,7 +479,7 @@ def main():
         cur = state.setdefault("nps", {})
         try:
             rows = nps(cur, a.nps_budget, known)
-            catalog.append_jsonl(ledger, rows)
+            catalog.append_ledger(ledger, rows)
             total += len(rows)
             by = {}
             for r in rows:

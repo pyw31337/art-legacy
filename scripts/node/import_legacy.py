@@ -27,7 +27,7 @@ def main():
     for r in new:
         r.setdefault("collected_by", node)
         r.setdefault("museum_id", r["id"].split("_")[0])
-    catalog.append_jsonl(catalog.node_dir(node) / "works.jsonl", new)
+    catalog.append_ledger(catalog.node_dir(node) / "works.jsonl", new)
     print(f"백업 {len(rows):,}건 중 새 작품 {len(new):,}건을 {node} 원장에 옮겼습니다.")
 
 
