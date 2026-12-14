@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-14T06:52:49+00:00",
+  "built_at": "2026-12-14T07:41:16+00:00",
   "works": 90986,
   "photos": 39296,
   "photos_by_source": {
@@ -16,7 +16,7 @@
   },
   "with_korean_docent": 16201,
   "with_wikipedia": 953,
-  "with_voice_audio": 135,
+  "with_voice_audio": 137,
   "with_videos": 10010,
   "images_on_r2": 73454,
   "images_on_r2_original": 65089,
@@ -58,7 +58,7 @@
   "highlights_unverified": 0,
   "objects": 30429,
   "major_museums": 154,
-  "palettes": 3042,
+  "palettes": 3156,
   "excluded_unverified": true,
   "last_collect": {
     "node": "ci",
