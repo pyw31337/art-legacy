@@ -73,9 +73,38 @@ def is_unknown_en(name: str) -> bool:
     n = (name or "").strip()
     if not n:
         return False
-    if _UNK_START.search(n) or _FIRM.search(n) or _CULTURE.match(n):
+    if _UNK_START.search(n) or _FIRM.search(n) or _CULTURE.match(n) or _FOUNDED.search(n):
         return True
     toks = [t for t in re.split(r"[\s,()/]+", n.lower()) if t]
     if toks and toks[0] in _NATIONS:   # 'Italian 16th Century' / 'French Painter' / 'Netherlandish 17th or 18th Century'
         return all(t in _NATIONS or t in _DESCR or _CENTURY.match(t) or t in ("century", "centuries") for t in toks)
     return False
+
+
+# 작가 이름 뒤에 생몰·국적·출생지가 붙은 표기 — 'Thomas Eakins, American, b. Philadelphia, 1844–1916',
+# 'Rodin, Auguste (1840-1917)' 처럼 같은 사람이 이름만 쓴 항목과 따로 갈라지는 것을 이름 하나로 모은다.
+_YEAR = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\b")
+_SUFFIX = re.compile(r"^(jr\.?|sr\.?|ii|iii|iv)$", re.I)
+# 'Moore, Henry (1898-1986)' · 'Galle, Philippe, (1537-1612),' → '성, 이름' 순서 + 괄호 안 생몰
+_LASTFIRST = re.compile(r"^([^,()]+),\s*([^,()]+?)\s*,?\s*\((?:active\s*|c\.\s*|fl\.\s*)?[-\d?c. –—]+\)\s*,?\s*$", re.I)
+_FOUNDED = re.compile(r",\s*(founded|established)\s+\d{4}", re.I)
+
+
+def strip_bio(name: str) -> str:
+    n = (name or "").strip()
+    if not n or not re.match(r"[A-Za-zÀ-ɏ]", n):
+        return name
+    m = _LASTFIRST.match(n)
+    if m:
+        return f"{m.group(2).strip()} {m.group(1).strip()}"
+    if "," in n:
+        parts = [p.strip() for p in n.split(",")]
+        if _YEAR.search(", ".join(parts[1:])):
+            keep = [parts[0]]
+            for p in parts[1:]:
+                if _SUFFIX.match(p):
+                    keep.append(p)
+                else:
+                    break
+            return ", ".join(keep)
+    return n
