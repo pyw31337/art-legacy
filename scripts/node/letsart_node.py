@@ -493,7 +493,8 @@ def plan_queue(node: str, cat: dict, done: dict, missing: dict | None = None) ->
     return own + steal, len(own), len(steal)
 
 
-def materialize(node: str, vault: Vault | None, limit: int, upload: bool, ephemeral: bool = False) -> dict:
+def materialize(node: str, vault: Vault | None, limit: int, upload: bool, ephemeral: bool = False,
+                only: list[str] | None = None) -> dict:
     cfg = budget_cfg()
     cat = catalog.load_catalog()
     done = catalog.load_media()
@@ -594,7 +595,11 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
     if cdn_sources:
         n_cdn = sum(1 for wid in queue[:limit] if on_cdn(wid))
         print(f"[materialize] 미술관 CDN 기관({', '.join(sorted(cdn_sources))}) {n_cdn}점은 원화를 R2 에 올리지 않고 썸네일만 (원화는 외장하드)")
-    batch = queue[:limit]
+    batch = [w for w in (only or []) if w in cat and w not in done] if only else queue[:limit]
+    if only:
+        skipped = [w for w in only if w not in batch]
+        print(f"[materialize] 지정한 작품만 처리: {', '.join(batch) or '없음'} (대기열 건너뜀)"
+              + (f" · 이미 처리됨/없음: {', '.join(skipped)}" if skipped else ""))
     _MET_FIXED.clear()
     with ThreadPoolExecutor(4) as ex:
         futures = {wid: ex.submit(prepare, wid) for wid in batch}
@@ -982,6 +987,7 @@ def main():
     ap.add_argument("--source", default="met", help="retry-missing 대상 미술관 접두어 (기본 met)")
     ap.add_argument("--apply", action="store_true", help="retry-missing 을 실제로 적용 (없으면 미리보기)")
     ap.add_argument("--max", dest="retry_max", type=int, default=0, help="retry-missing 에서 한 번에 풀 최대 건수 (0 = 전부)")
+    ap.add_argument("--work", action="append", default=None, help="materialize 에서 대기열 대신 이 작품 ID 만 처리 (여러 번 쓸 수 있음 — 주소 재해석·복구 확인용)")
     a = ap.parse_args()
     node = catalog.current_node(a.node)
 
@@ -1034,7 +1040,7 @@ def main():
     vault = Vault(vault_path) if vault_path else None
     try:
         if a.command == "materialize":
-            materialize(node, vault, a.limit, not a.no_upload, ephemeral)
+            materialize(node, vault, a.limit, not a.no_upload, ephemeral, a.work)
             return
         run_steps(a, node, roles, ephemeral, vault, vault_path)
     finally:
