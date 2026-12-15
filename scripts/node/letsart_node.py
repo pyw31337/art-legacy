@@ -551,11 +551,12 @@ def eu_preview_url(url: str, thumb_url: str | None) -> str:
 
 
 def fetch_eu_preview(preview_url: str) -> bytes:
-    """유럽아나 보관 미리보기를 받는다 (원본 기관이 닫혀도 유럽아나 서버가 들고 있다)."""
+    """유럽아나 보관 미리보기를 받는다 (원본 기관이 닫혀도 유럽아나 서버가 들고 있다).
+    여러 스레드가 동시에 두드리면 429 가 오므로 서버가 알려 준 만큼 쉬고 세 번까지 시도한다(429 는 일시 장애로 남긴다)."""
     if not preview_url:
         raise PermanentDownload("유럽아나 보관 미리보기 주소가 없습니다")
     last = None
-    for i in range(2):
+    for i in range(3):
         with _EU_LOCK:
             wait = _EU_LAST[0] + _EU_GAP - time.time()
             if wait > 0:
@@ -573,10 +574,16 @@ def fetch_eu_preview(preview_url: str) -> bytes:
             raise
         except urllib.error.HTTPError as e:
             last = e
-            if e.code not in (404, 410) and (e.code == 429 or e.code >= 500):  # 잠시 뒤 다시
+            if e.code in (404, 410):
+                break  # 유럽아나도 이 주소의 보관본이 없다
+            if e.code == 429:
+                try:
+                    wait = min(60, int(e.headers.get("Retry-After") or 5 * (i + 1)))
+                except ValueError:
+                    wait = 5 * (i + 1)
+                time.sleep(wait)
+            else:
                 time.sleep(3 * (i + 1))
-                continue
-            break  # 404·410 = 유럽아나도 보관본이 없다
         except Exception as e:  # noqa: BLE001  (연결·시간 초과)
             last = e
             time.sleep(2 * (i + 1))
