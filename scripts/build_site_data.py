@@ -615,6 +615,13 @@ def main():
         aic_commons = json.loads((ROOT / "data/enrich/aic_commons.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         aic_commons = {}
+    # Met 원본 주소 재해석 (scripts/node/letsart_node.py 가 404 때 API 로 다시 찾아 남긴 노드별 파일)
+    # 미술관 CDN 주소를 그대로 보여 주는 기관(Met)은 예전 주소가 죽으면 화면이 깨지므로, 다시 찾은 주소를 쓴다.
+    met_urls: dict = {}
+    for f in sorted((D / "enrich" / "met_image_urls").glob("*.jsonl")):
+        for rec in cat_lib.read_jsonl(f):
+            if rec.get("id") and rec.get("url"):
+                met_urls[rec["id"]] = rec
     for a in federated:
         if not a.get("remote_image_url"):
             continue
@@ -626,8 +633,9 @@ def main():
             ko = ko or strip_paren(a["artist"])  # 위키데이터 한국어 작가 이름
             remember_name(en, a["artist"])
         m = media_map.get(a["id"])
-        img = aic_size(a["remote_image_url"], 843)
-        thumb = aic_size(a.get("remote_thumb_url") or a["remote_image_url"], 400)
+        mu = met_urls.get(a["id"]) or {}
+        img = aic_size(mu.get("url") or a["remote_image_url"], 843)
+        thumb = aic_size(mu.get("thumb") or mu.get("url") or a.get("remote_thumb_url") or a["remote_image_url"], 400)
         if m and m.get("r2"):  # 노드가 R2 에 올린 RULE #74 WebP 가 있으면 그것을 쓴다 (더 크고 빠름)
             img = public_url(f"att/v1/blobs/{m['sha256']}.webp")
             thumb = public_url(f"att/v1/blobs/{m['thumb_sha256']}.webp")

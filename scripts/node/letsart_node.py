@@ -4,6 +4,7 @@
 
   python3 scripts/node/letsart_node.py status          이 기기 설정과 밀린 작업 확인
   python3 scripts/node/letsart_node.py measure-r2      R2 실제 사용량 측정 (최초 1회, 이후 가끔)
+  python3 scripts/node/letsart_node.py retry-missing   실패가 쌓여 빠진 작품을 대기열로 되돌린다 (기본 Met, --apply 로 적용)
   python3 scripts/node/letsart_node.py run             git 동기화 → 신규 작품 발견 → 이미지 저장·업로드 → 음성 도슨트 → git 푸시
 
 한 번의 run 이 하는 일
@@ -14,6 +15,8 @@
          steal_after_days 일 넘게 밀린 작품을 돕는다
        - 이미지 이름은 SHA-256. 같은 이미지는 외장하드·R2 어디에도 두 번 저장되지 않는다
        - 원본 주소가 계속 안 되는 작품(403·404·죽은 호스트)은 '이미지 없음'으로 기록해 대기열에서 뺀다 — 30일 뒤 다시 시도
+       - Met 작품의 원본 주소가 404 면 공식 Open Access API 의 primaryImage·primaryImageSmall 로 다시 찾아 받고,
+         그 주소를 data/enrich/met_image_urls/<노드>.jsonl 에 남긴다(사이트 빌드가 죽은 주소 대신 이 주소를 쓴다)
        - 연결이 안 되는 원본 호스트는 3시간 기억해, 기관 몇 곳의 장애가 한 회차 몫(300점)을 다 잡아먹지 않게 한다
        - R2 무료 티어 상한(config/r2_budget.json)을 넘으면 외장하드에만 저장하고 사이트는 미술관 CDN 이미지를 쓴다
   4) audio: 음성 도슨트 MP3 생성 (scripts/enrich/generate_docent_audio.py)
@@ -107,7 +110,8 @@ def git_push(node: str, message: str):
 def _git_push(node: str, message: str):
     paths = [str(catalog.node_dir(node)), str(catalog.state_dir(node)), str(ROOT / "data/enrich/spoken" / f"{node}.jsonl"),
              str(ROOT / "data/enrich/profile_summaries" / f"{node}.jsonl"),
-             str(ROOT / "data/enrich/desc_ko_ai" / f"{node}.jsonl")]  # 영문 해설 AI 번역(이 파일이 빠지면 빌드에 반영되지 않는다)  # 노드별 파일만 → 두 기기가 충돌하지 않음
+             str(ROOT / "data/enrich/desc_ko_ai" / f"{node}.jsonl"),
+             str(MET_OVERRIDES / f"{node}.jsonl")]  # 영문 해설 AI 번역(이 파일이 빠지면 빌드에 반영되지 않는다)  # 노드별 파일만 → 두 기기가 충돌하지 않음
     if USAGE.exists():
         paths.append(str(USAGE))
     git("add", "--", *[p for p in paths if Path(p).exists()], check=False)
@@ -298,6 +302,154 @@ def fetch(url: str) -> bytes:
     raise RuntimeError(f"다운로드 실패 {url}: {last}")
 
 
+# ------------------------------------------------------------------ Met 원본 주소 재해석
+# 메트로폴리탄은 같은 작품의 이미지 파일 이름을 바꿔 두는 일이 있다
+# (예: 예전 기록 DP-46661-001.jpg → 지금 API DT536.jpg, 예전 파일은 CDN 에서 404).
+# 그래서 met_ 작품의 내려받기가 실패하면 공식 Open Access API 로 원본 주소를 다시 찾아 한 번 더 받는다.
+# 재해석한 주소는 data/enrich/met_image_urls/<노드>.jsonl 에 남겨 (① 다음 회차가 404 를 다시 밟지 않고
+# ② 사이트가 미술관 CDN 주소로 원화를 보여 줄 때 죽은 주소를 쓰지 않도록) 빌드가 함께 읽는다.
+MET_API = "https://collectionapi.metmuseum.org/public/collection/v1/objects"
+MET_OVERRIDES = ROOT / "data/enrich/met_image_urls"
+_MET_LOCK = __import__("threading").Lock()
+_MET_GAP = 0.25            # API 요청 사이 간격(초) — Met 권장 80 req/s 보다 훨씬 낮게
+_MET_LAST = [0.0]
+_MET_CACHE: dict = {}      # 이번 실행에서 조회한 작품 정보 (objectID → dict|None)
+_MET_BLOCKS = [0]          # 이번 실행의 403·429 횟수
+_MET_BLOCKED = [False]     # 한 번 막히면 이번 실행에서는 더 두드리지 않는다
+_MET_FIXED: list = []      # 재해석에 성공한 작품 (materialize 가 원장에 남긴다)
+
+
+class MetApiBlocked(RuntimeError):
+    """이번 실행에서 Met API 가 요청을 막고 있다(403·429) — 다음 회차에 다시 본다."""
+
+
+class MetNoImage(RuntimeError):
+    """Met API 가 공개 이미지가 없다고 답했다 — 세 번 기다리지 않고 바로 대기열에서 뺀다."""
+
+
+def _met_object_id(work_id: str) -> int | None:
+    import re as _re
+    m = _re.fullmatch(r"met_(\d+)", work_id or "")
+    return int(m.group(1)) if m else None
+
+
+def met_api_object(oid: int, timeout: int = 20):
+    """Met Open Access API /objects/<id> — 이번 실행 안에서는 한 번만 부르고, 요청 사이에 간격을 둔다.
+    404 면 None(그런 작품이 없음), 403·429 가 잇따르면 MetApiBlocked."""
+    if oid in _MET_CACHE:
+        return _MET_CACHE[oid]
+    if _MET_BLOCKED[0]:
+        raise MetApiBlocked("이번 실행에서 Met API 가 요청을 막아 더 조회하지 않습니다")
+    url = f"{MET_API}/{oid}"
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    last = None
+    for i in range(3):
+        with _MET_LOCK:  # 워커 스레드 4개가 동시에 두드리지 않게 (Met 은 짧은 폭주에 403 을 준다)
+            wait = _MET_LAST[0] + _MET_GAP - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            _MET_LAST[0] = time.time()
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = json.loads(r.read(4_000_000).decode("utf-8", "replace"))
+            _MET_CACHE[oid] = data
+            return data
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code == 404:  # 작품 자체가 없다(삭제·비공개)
+                _MET_CACHE[oid] = None
+                return None
+            if e.code in (403, 429):  # 차단·요청 과다 — 크게 쉬고, 두 번이면 이번 실행은 접는다
+                _MET_BLOCKS[0] += 1
+                time.sleep(min(60, 10 * (i + 1)))
+                if _MET_BLOCKS[0] >= 2:
+                    _MET_BLOCKED[0] = True
+                    raise MetApiBlocked(f"Met API 차단({e.code}) — 이번 실행에서는 조회를 멈춥니다") from e
+            elif e.code >= 500:
+                time.sleep(2 * (i + 1))
+            else:
+                break
+        except Exception as e:  # noqa: BLE001  (타임아웃·연결 실패)
+            last = e
+            time.sleep(2 * (i + 1))
+    raise RuntimeError(f"Met API 조회 실패 {url}: {last}")
+
+
+def met_image_candidates(work_id: str, tried: str) -> tuple[list[str], str, dict]:
+    """실패한 Met 이미지 주소를 공식 API 의 primaryImage · primaryImageSmall 로 다시 찾는다.
+    돌려주는 값: (시도할 주소들, 포기 사유, API 작품 정보) — 사유가 'no_image' 로 시작하면 다시 시도해도 같다."""
+    oid = _met_object_id(work_id)
+    if oid is None:
+        return [], "", {}
+    try:
+        o = met_api_object(oid)
+    except MetApiBlocked:
+        return [], "blocked", {}  # API 가 막혀 판단하지 못함 → 보통 실패로 기록하고 다음 회차에 다시
+    if not o:
+        return [], "no_image: Met API 에 없는 작품", {}
+    if not o.get("isPublicDomain"):
+        return [], "no_image: 퍼블릭 도메인 아님", {}
+    tried = (tried or "").strip()
+    out: list[str] = []
+    for u in (o.get("primaryImage"), o.get("primaryImageSmall")):
+        if u and u.strip() != tried and u not in out:
+            out.append(u.strip())
+    if not out:
+        return [], "no_image: API 도 같은 주소만 안내(CDN 에서 파일이 사라짐)", o
+    return out, "", o
+
+
+def met_url_overrides() -> dict[str, dict]:
+    """노드들이 남긴 재해석 주소 — 같은 작품은 마지막 줄이 이긴다."""
+    out: dict[str, dict] = {}
+    try:
+        files = sorted(MET_OVERRIDES.glob("*.jsonl"))
+    except OSError:
+        return out
+    for f in files:
+        for rec in catalog.read_jsonl(f):
+            if rec.get("id") and rec.get("url"):
+                out[rec["id"]] = rec
+    return out
+
+
+def download_with_met_fallback(work_id: str, url: str) -> tuple[bytes, str]:
+    """① 기록된 주소로 받고, ② met_ 작품이면 API 로 원본 주소를 다시 찾아 한 번 더 받는다.
+    돌려주는 값: (이미지 바이트, 실제로 받아 온 주소). 둘 다 안 되면 첫 실패를 그대로 올린다.
+    """
+    try:
+        return fetch(url), url
+    except MetNoImage:
+        raise
+    except RuntimeError as first:
+        # 주소 자체가 없다는 답(404·410)일 때만 '이미지 없음'으로 단정한다 — 연결 실패는 일시 장애일 수 있다
+        gone = "HTTP Error 404" in str(first) or "HTTP Error 410" in str(first)
+        cands, why, obj = met_image_candidates(work_id, url)
+        if why == "blocked":
+            raise first
+        if why.startswith("no_image"):
+            if gone:
+                raise MetNoImage(f"{first} · {why}") from first
+            raise first
+        for cand in cands:
+            try:
+                data = fetch(cand)
+            except MetNoImage:
+                raise
+            except RuntimeError as ce:
+                if not ("HTTP Error 404" in str(ce) or "HTTP Error 410" in str(ce)):
+                    gone = False  # 후보 주소가 일시 장애로 실패했다 — '이미지 없음'으로 단정하지 않는다
+                continue
+            with _MET_LOCK:
+                _MET_FIXED.append({"id": work_id, "url": cand, "thumb": obj.get("primaryImageSmall") or "",
+                                   "prev": url, "api_at": catalog.now_iso()})
+            return data, cand
+        if gone:
+            # Met API 가 안내한 주소(primaryImage·primaryImageSmall)까지 모두 404 — 파일이 정말 없다
+            raise MetNoImage(f"{first} · Met API 후보 주소 {len(cands)}개도 404(CDN 에서 사라짐)") from first
+        raise first
+
+
 def _url_host(url: str) -> str:
     return urllib.parse.urlparse(urllib.parse.quote(url or "", safe=":/?#[]@!$&'()*+,;=%~")).netloc
 
@@ -385,6 +537,9 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
     vault_ledger = vault.root / "ledger" / node / "media.jsonl"
     stats = {"processed": 0, "uploaded": 0, "vault_only": 0, "failed": 0}
     rows = []
+    met_over = met_url_overrides()
+    if met_over:
+        print(f"[materialize] Met 재해석 주소 {len(met_over):,}점을 먼저 씁니다 (죽은 주소 회피)")
 
     # 같은 볼트에 이미 있는 원화(예전 v1 수집기·코덱스 하베스터가 받아 둔 RULE #74 WebP)는 다시 내려받지 않는다
     reuse = {}
@@ -407,7 +562,9 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
         else:
             legacy = None
         if raw is None:
-            raw = fetch(rec["remote_image_url"])
+            # 예전에 다시 찾아 둔 주소가 있으면 그것부터 (죽은 주소를 다시 밟지 않는다)
+            src_url = (met_over.get(wid) or {}).get("url") or rec["remote_image_url"]
+            raw, src_url = download_with_met_fallback(wid, src_url)
             ext = "webp" if media.is_webp(raw) else ("png" if raw[:8] == b"\x89PNG\r\n\x1a\n" else "jpg")
             orig_dst = vault.root / "originals" / "sources" / f"{wid}.{ext}"
             if not orig_dst.exists():
@@ -438,6 +595,7 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
         n_cdn = sum(1 for wid in queue[:limit] if on_cdn(wid))
         print(f"[materialize] 미술관 CDN 기관({', '.join(sorted(cdn_sources))}) {n_cdn}점은 원화를 R2 에 올리지 않고 썸네일만 (원화는 외장하드)")
     batch = queue[:limit]
+    _MET_FIXED.clear()
     with ThreadPoolExecutor(4) as ex:
         futures = {wid: ex.submit(prepare, wid) for wid in batch}
         for wid in batch:
@@ -447,7 +605,8 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
                 stats["failed"] += 1
                 failed[wid] = catalog.now_iso()
                 why = str(e)[:200]
-                n = int((counts.get(wid) or {}).get("n") or 0) + 1
+                hard = isinstance(e, MetNoImage)  # Met 이 공개 이미지가 없다고 답함 → 세 번 기다리지 않는다
+                n = 3 if hard else int((counts.get(wid) or {}).get("n") or 0) + 1
                 counts[wid] = {"n": n, "at": catalog.now_iso(), "why": why}
                 if n >= 3:  # 세 번(약 18시간) 다른 회차에서도 안 되면 원본이 없어진 것으로 보고 대기열에서 뺀다
                     missing[wid] = {"url": (cat[wid].get("remote_image_url") or "")[:300], "why": why,
@@ -518,6 +677,11 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
     catalog.save_json(fail_path, failed)
     catalog.save_json(miss_path, missing)
     catalog.save_json(cnt_path, counts)
+    if _MET_FIXED:  # 재해석한 Met 주소를 남긴다 → 다음 회차·사이트 빌드가 같은 죽은 주소를 쓰지 않는다
+        MET_OVERRIDES.mkdir(parents=True, exist_ok=True)
+        catalog.append_jsonl(MET_OVERRIDES / f"{node}.jsonl",
+                             [{**r, "node": node, "at": catalog.now_iso()} for r in _MET_FIXED])
+        print(f"[materialize] Met 원본 주소를 다시 찾아 받은 작품 {len(_MET_FIXED)}점 → data/enrich/met_image_urls/{node}.jsonl")
     if _HOST_DOWN:  # 다음 회차에서도 같은 호스트를 다시 기다리지 않게 3시간 기억한다
         down_path = catalog.state_dir(node) / "host_down.json"
         until = (datetime.now(timezone.utc) + timedelta(hours=3)).isoformat()
@@ -584,6 +748,46 @@ def cmd_status(node: str, vault_arg: str | None):
     miss = catalog.load_json(catalog.state_dir(node) / "image_missing.json", {}) or {}
     print(f"이미지 없음 : {len(miss):,}점(30일 뒤 다시 시도) · 응답 없는 원본 호스트 {len(_down_hosts(node))}곳")
     print(f"노드 원장   : {', '.join(catalog.all_nodes_on_disk()) or '-'}")
+
+
+def cmd_retry_missing(node: str, source: str = "met", limit: int | None = None, apply: bool = True) -> dict:
+    """실패가 쌓여 대기열에서 빠진 작품을 다시 대기열로 돌린다 (기본: Met).
+
+    '이미지 없음'(image_missing.json)은 30일 동안 재시도하지 않고, 실패 횟수 3회면 그 기록이 남아 있다.
+    Met 주소를 다시 찾는 기능이 생겼으니 이미 빠진 Met 작품은 그 혜택을 받지 못한다 → 이 명령으로 풀어 준다.
+    되돌리기 쉬운 변경이다(지우는 것은 대기 기록뿐이고, 원본 원장·이미지는 그대로).
+    """
+    prefix = f"{source.strip()}_"
+    miss_path = catalog.state_dir(node) / "image_missing.json"
+    cnt_path = catalog.state_dir(node) / "materialize_fail_count.json"
+    fail_path = catalog.state_dir(node) / "materialize_failed.json"
+    missing = catalog.load_json(miss_path, {}) or {}
+    counts = catalog.load_json(cnt_path, {}) or {}
+    failed = catalog.load_json(fail_path, {}) or {}
+    ids = [k for k in missing if k.startswith(prefix)] + [k for k in counts if k.startswith(prefix)] + \
+          [k for k in failed if k.startswith(prefix)]
+    ids = list(dict.fromkeys(ids))
+    if limit:
+        ids = ids[:limit]
+    rep = {"node": node, "source": source, "released": len(ids), "missing_before": len(missing),
+           "fail_count_before": len(counts), "applied": False, "sample": ids[:8], "at": catalog.now_iso()}
+    print(f"[retry-missing] {source} 작품 {len(ids):,}점을 대기열로 되돌립니다 "
+          f"(이미지 없음 기록 {len(missing):,} 중 {sum(1 for k in missing if k.startswith(prefix)):,}, "
+          f"실패 횟수 기록 {len(counts):,} 중 {sum(1 for k in counts if k.startswith(prefix)):,})")
+    if not apply:
+        print("[retry-missing] 미리보기만 했습니다 (실제로 풀려면 --apply)")
+        return rep
+    for wid in ids:
+        missing.pop(wid, None)
+        counts.pop(wid, None)
+        failed.pop(wid, None)
+    catalog.save_json(miss_path, missing)
+    catalog.save_json(cnt_path, counts)
+    catalog.save_json(fail_path, failed)
+    catalog.append_jsonl(catalog.state_dir(node) / "retry_missing.jsonl", [rep])
+    rep["applied"] = True
+    print(f"[retry-missing] 완료 — 다음 materialize 회차가 이 {len(ids):,}점을 다시 시도합니다")
+    return rep
 
 
 def cmd_measure(node: str):
@@ -759,7 +963,7 @@ def main():
             pass
     os.environ.setdefault("PYTHONUNBUFFERED", "1")  # 하위 단계(음성·요약)도 로그에 바로 찍히게
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["status", "run", "materialize", "measure-r2", "handoff", "retire", "fleet"])
+    ap.add_argument("command", choices=["status", "run", "materialize", "measure-r2", "handoff", "retire", "fleet", "retry-missing"])
     ap.add_argument("target", nargs="?", help="retire 할 노드 이름")
     ap.add_argument("--node")
     ap.add_argument("--vault", help="외장하드 볼트 경로 (기본: 자동 탐색)")
@@ -775,11 +979,16 @@ def main():
     ap.add_argument("--no-upload", action="store_true", help="R2 업로드 없이 외장하드에만 저장")
     ap.add_argument("--no-git", action="store_true", help="git pull/push 생략")
     ap.add_argument("--only", choices=["audio"], help="이 단계만 실행 (audio: 음성 도슨트만 — 이미지·구어체 단계에 시간을 빼앗기지 않고 따로 계속 돌린다)")
+    ap.add_argument("--source", default="met", help="retry-missing 대상 미술관 접두어 (기본 met)")
+    ap.add_argument("--apply", action="store_true", help="retry-missing 을 실제로 적용 (없으면 미리보기)")
+    ap.add_argument("--max", dest="retry_max", type=int, default=0, help="retry-missing 에서 한 번에 풀 최대 건수 (0 = 전부)")
     a = ap.parse_args()
     node = catalog.current_node(a.node)
 
     if a.command == "fleet":
         return cmd_fleet()
+    if a.command == "retry-missing":
+        return cmd_retry_missing(node, a.source, a.retry_max or None, a.apply)
     if a.command == "retire":
         return cmd_retire(a.target or node)
     if a.command == "handoff":
