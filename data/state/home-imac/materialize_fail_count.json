@@ -1698,5 +1698,20 @@
     "n": 1,
     "at": "2026-12-15T21:35:55+00:00",
     "why": "cannot identify image file <_io.BytesIO object at 0x1659c2700>"
+  },
+  "eu_64033b4d42bcc058": {
+    "n": 1,
+    "at": "2026-12-15T21:38:10+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x13ffa6de0>"
+  },
+  "eu_9e80bedbf0a64fcb": {
+    "n": 1,
+    "at": "2026-12-15T21:38:10+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x149042f20>"
+  },
+  "eu_71cebde94e03db24": {
+    "n": 1,
+    "at": "2026-12-15T21:38:50+00:00",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/CINQPEYRES/2017/02/gmt-25551-004_2017.jpg: HTTP Error 404: Not Found"
   }
 }
