@@ -1,7 +1,9 @@
 # 사이트 실행에 필요한 파일만 골라 배포하는 슬림 배포
 # Pages Source 가 "GitHub Actions" 로 바뀌었으므로(2026-12-05) 이 워크플로만이 사이트를 배포합니다.
 # 실행 시점: main 푸시 · 수집/빌드 워크플로 완료 직후(봇 커밋은 push 이벤트를 만들지 않으므로) · 3시간마다 · 수동
-# 수집 원장·보강 자료·스크립트·문서(약 230MB)는 사이트가 읽지 않으므로 배포본에서 뺍니다.
+# 2026-12-15: 저장소가 5GB 한도에 닿아 빌드 산출물(data/v2·w/)을 git 에서 뺐다.
+#   그래서 배포 전에 여기서 매번 빌드한다 — 원장(data/catalog)·보강 자료(data/enrich)를 읽어
+#   사이트 데이터와 작품별 페이지를 만든다(실측 약 2~4분). 배포본 구성은 예전과 같다.
 name: Pages 슬림 배포
 on:
   push:
@@ -28,6 +30,13 @@ jobs:
       url: ${{ steps.deployment2.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 빌드 도구 설치
+        run: pip install --quiet hanja==0.15.1
+      - name: 사이트 데이터·작품 페이지 빌드
+        run: python scripts/build_site_data.py
       - name: 배포 파일 고르기
         run: |
           mkdir -p _site
