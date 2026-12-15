@@ -349,16 +349,6 @@
     "at": "2026-12-15T21:24:59+00:00",
     "why": "다운로드 실패 https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Portrait_of_Girolamo_Fracastoro_by_Titian.jpg/1920px-Portrait_of_Girolamo_Fracastoro_by_Titian.jpg: HTTP Error 404: Not Found"
   },
-  "met_42560": {
-    "n": 2,
-    "at": "2026-12-15T21:24:59+00:00",
-    "why": "다운로드 실패 https://images.metmuseum.org/CRDImages/as/original/1970_2_1a.jpg: HTTP Error 404: Not Found"
-  },
-  "met_45663": {
-    "n": 2,
-    "at": "2026-12-15T21:24:59+00:00",
-    "why": "다운로드 실패 https://images.metmuseum.org/CRDImages/as/original/DP153535.jpg: HTTP Error 404: Not Found"
-  },
   "eu_5bcad6c7f0c2dc76": {
     "n": 2,
     "at": "2026-12-15T21:24:59+00:00",
