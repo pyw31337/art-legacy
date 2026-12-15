@@ -354,52 +354,16 @@
     "at": "2026-12-15T21:31:44+00:00",
     "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-NPG_75_28Lincolns-000002&max=1920: HTTP Error 404: Not Found"
   },
-  "eu_ebeb392857b44fc9": {
-    "n": 1,
+  "eu_31900dff1498a2bd": {
+    "n": 0,
     "tries": 1,
-    "at": "2026-12-15T23:08:07+00:00",
-    "why": "No module named 'PIL'"
-  },
-  "eu_67e8d9393d4a5403": {
-    "n": 1,
-    "tries": 1,
-    "at": "2026-12-15T23:08:07+00:00",
-    "why": "No module named 'PIL'"
-  },
-  "eu_5bcad6c7f0c2dc76": {
-    "n": 1,
-    "tries": 1,
-    "at": "2026-12-15T23:08:07+00:00",
-    "why": "No module named 'PIL'"
+    "at": "2026-12-15T23:11:50+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=82155: HTTP Error 500: Internal Server Error"
   },
   "eu_aa533301b88565ac": {
-    "n": 1,
+    "n": 0,
     "tries": 1,
-    "at": "2026-12-15T23:08:07+00:00",
-    "why": "No module named 'PIL'"
-  },
-  "eu_7470776505258fdc": {
-    "n": 1,
-    "tries": 1,
-    "at": "2026-12-15T23:08:07+00:00",
-    "why": "No module named 'PIL'"
-  },
-  "eu_062ccec72f31f2ac": {
-    "n": 1,
-    "tries": 1,
-    "at": "2026-12-15T23:08:07+00:00",
-    "why": "No module named 'PIL'"
-  },
-  "eu_31900dff1498a2bd": {
-    "n": 1,
-    "tries": 1,
-    "at": "2026-12-15T23:08:07+00:00",
-    "why": "No module named 'PIL'"
-  },
-  "eu_d2c69fe514f323d1": {
-    "n": 1,
-    "tries": 1,
-    "at": "2026-12-15T23:08:07+00:00",
-    "why": "No module named 'PIL'"
+    "at": "2026-12-15T23:11:55+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KMS6220_crop.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   }
 }
