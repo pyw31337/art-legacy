@@ -32,3 +32,17 @@ def canon(artist: str):
     if s in _HONOR:
         return CANON[_HONOR[s]]
     return None
+
+
+# 사람이 아닌 '작가' — e뮤지엄 같은 기록물 소장처는 작가 칸에 기관(광업소·교육청·학교)이나 판본 종류(활자본·목판본)를 적는다.
+# 이런 값은 작가가 아니므로 '작가 미상'으로 돌리고 작가 목록에서 뺀다(작품은 그대로 둔다).
+_ORG = re.compile(
+    r"(광업소|교육청|교육위원회|국민학교|초등학교|중학교|고등학교|상공실무학교|대학교|시청|도청|군청|사무소|지사$|위원회|연구원|연구소|연구회|협회|출판사|노트사|레코오드사|주식회사|공단|공사|광산지도부|과학원|학생회|산림청|전매청|문교부|산업부|산업자원부|상공부|농림부|^\\(사\\)|^사단법인)"
+)
+_FORMAT = re.compile(r"^(신식활자본|목활자본|금속활자본|활자본|목판본|번각본|염입본|필사본|사본|인쇄본|석판본|영인본|간본)$")
+_PLACE = {"강원"}
+
+
+def is_nonperson(name: str) -> bool:
+    n = re.sub(r"\s+", "", name or "")
+    return bool(n) and (n in _PLACE or bool(_FORMAT.match(n)) or bool(_ORG.search(n)))
