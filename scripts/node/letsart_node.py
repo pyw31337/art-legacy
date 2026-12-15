@@ -322,6 +322,9 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
     if not vault:
         print("[materialize] 외장하드 볼트를 찾지 못해 건너뜁니다 (LETSART_VAULT_ROOT 또는 ~/.letsart_vault_path 확인)")
         return {"processed": 0}
+    swept = vault.sweep_tmp()  # 중단된 회차가 남긴 .part — 남은 이름이 다음 rename 을 막기도 한다
+    if swept:
+        print(f"[materialize] 이전 실행이 남긴 임시 파일 {swept}개를 정리했습니다")
 
     r2 = R2() if upload else None
     allowance, why = r2_allowance(cfg) if (r2 and r2.available) else (None, r2.reason if r2 else "업로드 끔 (--no-upload)")
@@ -410,8 +413,24 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
                 print(f"  ✗ {wid}: {e}", file=sys.stderr)
                 continue
             sha, tsha = media.sha256(disp), media.sha256(thumb)
-            vault.write(sha, disp)
-            vault.write(tsha, thumb, "thumbs")
+            try:
+                vault.write(sha, disp)
+                vault.write(tsha, thumb, "thumbs")
+            except OSError as e:
+                # 외장하드가 이름을 거부하는 점(EILSEQ 92 등) 하나가 회차 전체를 멈추지 않게 — 실패로 기록하고 계속한다
+                stats["failed"] += 1
+                why = f"볼트 저장 실패: {e}"[:200]
+                failed[wid] = catalog.now_iso()
+                n = int((counts.get(wid) or {}).get("n") or 0) + 1
+                counts[wid] = {"n": n, "at": catalog.now_iso(), "why": why}
+                if n >= 3:
+                    missing[wid] = {"url": (cat[wid].get("remote_image_url") or "")[:300], "why": why,
+                                    "at": catalog.now_iso(), "n": n}
+                    counts.pop(wid, None)
+                    failed.pop(wid, None)
+                    stats["gave_up"] = stats.get("gave_up", 0) + 1
+                print(f"  ✗ {wid}: {why}", file=sys.stderr)
+                continue
             uploaded, thumb_up, ops = False, False, 0
             cdn = on_cdn(wid)
             need = len(thumb) if cdn else len(disp) + len(thumb)
@@ -809,8 +828,32 @@ def drain_staging(vault_root: Path):
 
 
 def run_steps(a, node, roles, ephemeral, vault, vault_path):
+    """한 회차 실행. 어느 단계에서 예외가 나도 하트비트·원장 푸시까지 남긴다 —
+    materialize 크래시 하나로 조용히 멈춰 '이미지 0점'만 찍히던 일(2026-12-14 집 아이맥)이 없게."""
     st = {}
     started = catalog.now_iso()
+    err = None
+    try:
+        _run_steps(a, node, roles, ephemeral, vault, vault_path, st, started)
+    except Exception as e:  # noqa: BLE001
+        err = f"{type(e).__name__}: {e}"
+        st["error"] = err[:300]
+        print(f"[node] ✗ 이번 회차가 중단되었습니다 — {err}", file=sys.stderr)
+        import traceback
+        traceback.print_exc()
+    write_heartbeat(node, roles, ephemeral, vault_path, st, started)
+    if not a.no_git:
+        when = datetime.now().strftime("%Y-%m-%d %H:%M")
+        if a.only == "audio":
+            msg = f"chore(node:{node}): 음성 전용 {when}"  # 이미지 단계를 건너뛴 회차 — '이미지 0점'으로 적지 않는다
+        else:
+            msg = f"chore(node:{node}): 수집 {when} · 이미지 {st.get('processed', 0)}점"
+        if err:
+            msg += " · 오류"
+        git_push(node, msg)
+
+
+def _run_steps(a, node, roles, ephemeral, vault, vault_path, st, started):
     if a.only == "audio":
         a.discover = a.photos = a.standardize = a.summarize = a.naturalize = a.translate_desc = 0
         a.limit = 0
@@ -825,7 +868,7 @@ def run_steps(a, node, roles, ephemeral, vault, vault_path):
         from standardize_r2 import standardize  # scripts/node/standardize_r2.py
         standardize(node, vault, R2(), a.standardize)
     if "materialize" in roles and not a.only:
-        st = materialize(node, vault, a.limit, not a.no_upload, ephemeral)
+        st.update(materialize(node, vault, a.limit, not a.no_upload, ephemeral))  # st 는 호출자(run_steps)와 같은 dict 유지
     if a.summarize > 0 and "naturalize" in roles:
         # 작가 프로필의 짧은 요약·챕터 핵심·연표 제목을 로컬 AI 로 다듬는다 (원문은 그대로, 작가 shard 로 두 기기가 나눠서)
         subprocess.run([sys.executable, str(ROOT / "scripts/enrich/summarize_profiles.py"), "--node", node, "--artists", str(a.summarize)], check=False)
@@ -856,9 +899,6 @@ def run_steps(a, node, roles, ephemeral, vault, vault_path):
             if vault_path:
                 cmd += ["--vault", str(vault_path)]
             subprocess.run(cmd, check=False)
-    write_heartbeat(node, roles, ephemeral, vault_path, st, started)
-    if not a.no_git:
-        git_push(node, f"chore(node:{node}): 수집 {datetime.now().strftime('%Y-%m-%d %H:%M')} · 이미지 {st.get('processed', 0)}점")
 
 
 if __name__ == "__main__":

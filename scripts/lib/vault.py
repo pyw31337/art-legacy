@@ -7,6 +7,7 @@ from __future__ import annotations
 import os
 import platform
 import socket
+import time
 from pathlib import Path
 
 
@@ -187,16 +188,58 @@ class Vault:
     def has(self, sha: str, kind: str = "blobs", ext: str = "webp") -> bool:
         return self.blob(sha, kind, ext).exists()
 
+    def sweep_tmp(self, hours: float = 1.0) -> int:
+        """중단된 실행이 남긴 임시 파일(.part)을 치운다.
+        남은 임시 파일의 이름이 다음 rename 을 EILSEQ 로 막는 원인이 되기도 한다(2026-12 아이맥)."""
+        cut = time.time() - hours * 3600
+        removed = 0
+        try:
+            entries = list(self.tmp_dir.glob("*.part"))
+        except OSError:
+            return 0
+        for f in entries:
+            try:
+                if f.stat().st_mtime < cut:
+                    f.unlink()
+                    removed += 1
+            except OSError:
+                continue
+        return removed
+
     def write(self, sha: str, data: bytes, kind: str = "blobs", ext: str = "webp") -> Path:
         """외장하드 내부 임시 버퍼를 거쳐 원자적(atomic rename)으로 저장.
         로컬 SSD /tmp 를 전혀 사용하지 않아 내장 디스크 용량 0바이트 소모 보장.
+
+        외장하드가 rename 을 EILSEQ(92 Illegal byte sequence)로 거부하는 이름이 있다(2026-12 집 아이맥 실측).
+        그 한 점 때문에 회차 전체가 멈추지 않도록 ① 새 임시 이름으로 다시 시도 ② 그래도 안 되면
+        rename 없이 목적지에 직접 쓴다(원자성은 포기, 내용은 남긴다).
         """
         p = self.blob(sha, kind, ext)
-        if not p.exists():
-            # 임시 파일도 외장하드 내부 self.tmp_dir 에 생성하여 동일 파티션 atomic rename 보장
-            tmp = self.tmp_dir / f"{sha}.{kind}.part"
+        if p.exists():
+            return p
+        # 임시 파일도 외장하드 내부 self.tmp_dir 에 생성하여 동일 파티션 atomic rename 보장
+        tmp = self.tmp_dir / f"{sha}.{kind}.part"
+        try:
             tmp.write_bytes(data)
-            tmp.replace(p)
+            os.replace(tmp, p)
+            return p
+        except OSError:
+            try:
+                tmp.unlink(missing_ok=True)
+            except OSError:
+                pass
+        # 이미 있던 임시 파일 항목이 깨졌을 수 있다 → 겹치지 않는 새 임시 이름으로 한 번 더
+        alt = self.tmp_dir / f"{sha}.{kind}.{os.getpid()}.{int(time.time() * 1000) % 1000000}.part"
+        try:
+            alt.write_bytes(data)
+            os.replace(alt, p)
+            return p
+        except OSError:
+            try:
+                alt.unlink(missing_ok=True)
+            except OSError:
+                pass
+        p.write_bytes(data)
         return p
 
     def write_metadata(self, work_id: str, meta: dict) -> Path:
@@ -204,9 +247,16 @@ class Vault:
         import json
         p = self.root / "metadata" / f"{work_id}.json"
         tmp = self.tmp_dir / f"{work_id}.meta.part"
-        with open(tmp, "w", encoding="utf-8") as f:
-            json.dump(meta, f, ensure_ascii=False, indent=2)
-        tmp.replace(p)
+        text = json.dumps(meta, ensure_ascii=False, indent=2)
+        tmp.write_text(text, encoding="utf-8")
+        try:
+            os.replace(tmp, p)
+        except OSError:  # rename 이 막히는 이름 — 직접 쓰기로 남긴다
+            try:
+                tmp.unlink(missing_ok=True)
+            except OSError:
+                pass
+            p.write_text(text, encoding="utf-8")
         return p
 
     def log_ledger(self, entry: dict):
