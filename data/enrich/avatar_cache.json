@@ -467,6 +467,12 @@
     "bytes": 9222,
     "at": "2026-12-03"
   },
+  "a-aaron-willard-jr": {
+    "src": "https://images.metmuseum.org/CRDImages/ad/web-large/111049.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/83c386cd9cceabeae8bc67c120daa79d1be255e347b61d1f230935c7f05e4ad0.webp",
+    "bytes": 4426,
+    "at": "2026-12-15"
+  },
   "a-abbott-h-thayer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Abbott_thayer.jpg/330px-Abbott_thayer.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1eda7f15c81cdb026a727dbd767c26ba9c346843e7de49474ae063946ca8cba0.webp",
@@ -587,6 +593,12 @@
     "bytes": 20354,
     "at": "2026-12-12"
   },
+  "a-abraham-walkowitz": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Abraham_Walkowitz_d772b46822_b.jpg/330px-Abraham_Walkowitz_d772b46822_b.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6072f2dd2f97682f1fa6fac5d0b157bab76aaaa2593c2885a0c8e741751b7623.webp",
+    "bytes": 9556,
+    "at": "2026-12-15"
+  },
   "a-abraham-walkowitz-american-b-tyumen-russia-18781965": {
     "src": "https://ids.si.edu/ids/deliveryService?id=HMSG-HMSG_19865647_20150513_001-000001&max=500",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/15edefb0fabf805359a27aabaef7014386b71389462e3597306780a21db07f8a.webp",
@@ -604,6 +616,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/157a0f78278b9deafb8179188094a8b7ba771c94f079dc4f306dfe3e774cf32d.webp",
     "bytes": 8786,
     "at": "2026-12-03"
+  },
+  "a-adalbert-john-volck": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/AldabertJVolck.jpg/330px-AldabertJVolck.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ec773aa8da2cbc52d73b490340e4062481cbf979345647ee15819193cf4c76c6.webp",
+    "bytes": 4124,
+    "at": "2026-12-15"
   },
   "a-adalbert-john-volck-14-apr-1828-26-mar-1912": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-NPG_72_100Volck_int&max=500",
@@ -1125,6 +1143,12 @@
     "bytes": 12798,
     "at": "2026-12-03"
   },
+  "a-albert-newsam": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Albert_Newsam_-_ca_1850.jpg/330px-Albert_Newsam_-_ca_1850.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f1f53052f626878ff4e26245838992f2793f2440d6f7f14f7cff14c20c946bac.webp",
+    "bytes": 4468,
+    "at": "2026-12-15"
+  },
   "a-albert-pinkham-ryder": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Albert_Pinkham_Ryder.jpg/330px-Albert_Pinkham_Ryder.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/069eeae9a81fa15fca2f03273cb17d6056de9953b81c353aef3e7f22c3d032c1.webp",
@@ -1293,6 +1317,12 @@
     "bytes": 5110,
     "at": "2026-12-01"
   },
+  "a-alexander-hay-ritchie": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Alexander_Hay_Ritchie_attributed_selportrait.png/330px-Alexander_Hay_Ritchie_attributed_selportrait.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f1c23241e03a9785fe177780a0f18c590fc20601d5eee81bb11ec193cdb29d2b.webp",
+    "bytes": 5808,
+    "at": "2026-12-15"
+  },
   "a-alexander-helwig-wyant": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Alexander_Helwig_Wyant.jpg/330px-Alexander_Helwig_Wyant.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6a2cbe2e4d5c2ed7cc3dee986a3874d16a92bc446133b4bd241086c07ccc6e71.webp",
@@ -1443,11 +1473,23 @@
     "bytes": 9202,
     "at": "2026-12-12"
   },
+  "a-alfred-henry-maurer": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Self-Portrait-1896-1897.jpg/330px-Self-Portrait-1896-1897.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9043a243a225d685dd6b934b563f9000f194512613e4603bd8ca1663e4880b75.webp",
+    "bytes": 9202,
+    "at": "2026-12-15"
+  },
   "a-alfred-henry-maurer-american-b-new-york-city-18681932": {
     "src": "https://ids.si.edu/ids/deliveryService?id=HMSG-66.3506-000001&max=500",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/19876248907db3430b5c93911836724779f960d788773e7a3244078ffa6e05ca.webp",
     "bytes": 6030,
     "at": "2026-12-03"
+  },
+  "a-alfred-j-frueh": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Alfred_Frueh.jpg/330px-Alfred_Frueh.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b4b8ec4cb84b019b230061224d488aeb0c9bee29622e40304c5b477995a3b9f2.webp",
+    "bytes": 3228,
+    "at": "2026-12-15"
   },
   "a-alfred-jacob-miller": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Alfred_Jacob_Miller_-_Self-Portrait_-_Walters_372556.jpg/330px-Alfred_Jacob_Miller_-_Self-Portrait_-_Walters_372556.jpg",
@@ -1508,6 +1550,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3db9adf7be41f392e4fdf6300cc97c2d6e950fd50e51b999f8611a8eec141c9d.webp",
     "bytes": 4212,
     "at": "2026-12-03"
+  },
+  "a-alice-m-boughton": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Alice_Boughton_Portrait_Magazine_%28crop%29.jpg/330px-Alice_Boughton_Portrait_Magazine_%28crop%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6dbd3732b9d203a44a4fa0e99f0c7a7dccb15efff88b5096979e72a4f694750f.webp",
+    "bytes": 9558,
+    "at": "2026-12-15"
   },
   "a-alice-pike-barney": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Alice_Pike_Barney_-_Self-Portrait_in_Repose.jpg/330px-Alice_Pike_Barney_-_Self-Portrait_in_Repose.jpg",
@@ -1599,6 +1647,12 @@
     "bytes": 5596,
     "at": "2026-12-03"
   },
+  "a-alphonse-jongers": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Alphonse_Jongers_vers_1930.png/330px-Alphonse_Jongers_vers_1930.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e52c51561d557072001764ea2dfff95adb4556a0327aa3fde21ab15f521e2643.webp",
+    "bytes": 4432,
+    "at": "2026-12-15"
+  },
   "a-alphonse-legros": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Legros_-_David_Wilkie_Wynfield.jpg/330px-Legros_-_David_Wilkie_Wynfield.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/adb79fbf1a2ca37a60a0103f3676318c3a8a60051d81f778e6d70963be3a3c62.webp",
@@ -1646,6 +1700,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6ab01e7269757b4c669387daf7a797c44d30ffe74e9687f2ed1b5c25e46ab47c.webp",
     "bytes": 9490,
     "at": "2026-12-09"
+  },
+  "a-alvin-langdon-coburn": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Alvin_Langdon_Coburn.jpg/330px-Alvin_Langdon_Coburn.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/667f009b158fbfbe05d28ae02939241d8cc468915127c022210cea4cb73c3f34.webp",
+    "bytes": 15696,
+    "at": "2026-12-15"
   },
   "a-alvin-langdon-coburn-11-jun-1882-23-nov-1966": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_87_288_s&max=500",
@@ -1761,6 +1821,12 @@
     "bytes": 6158,
     "at": "2026-12-10"
   },
+  "a-amos-doolittle": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Amos_Doolittle_lithograph.jpg/330px-Amos_Doolittle_lithograph.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e8355d8bd9cdf96dcb70667fb3f302c6767d931fb3e8fe7ad3320609c1c6c49f.webp",
+    "bytes": 8004,
+    "at": "2026-12-15"
+  },
   "a-ana-dit": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fresource.culturalia.ro%2Fpublic%2F2000%2F01%2F01%2F_B-MS-documentare%2F2019%2F09%2520Septembrie%25202019%2FArhiva%2520Documentara%2FBaze%2520de%2520date%2F2.%2520Mihaela%2520SOLTUZ%2520%28280%2520AS%29%2FImagini1%2F13972707959E4BAFA2654C737A5C87CD.tif&type=IMAGE",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/06ff119ce3536cf42185cf531599005d91d8ba4e710da1cb27073e15e25ceeb1.webp",
@@ -1796,11 +1862,23 @@
     "bytes": 5294,
     "at": "2026-12-10"
   },
+  "a-anders-leonard-zorn": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Zornself.jpg/330px-Zornself.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/53cfbeefa6c64fb07439c3a0c75b8f36a3811c6a2ee66d959619dccc5e68f896.webp",
+    "bytes": 11160,
+    "at": "2026-12-15"
+  },
   "a-anders-zorn": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Zornself.jpg/330px-Zornself.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/53cfbeefa6c64fb07439c3a0c75b8f36a3811c6a2ee66d959619dccc5e68f896.webp",
     "bytes": 11160,
     "at": "2026-12-01"
+  },
+  "a-ando-hiroshige": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Memorial_Portrait_of_Hiroshige%2C_by_Kunisada.jpg/330px-Memorial_Portrait_of_Hiroshige%2C_by_Kunisada.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a14475e088583f0b29cf2bbe74991af46e12339542c9ff097bc6bfc329062a3c.webp",
+    "bytes": 14668,
+    "at": "2026-12-15"
   },
   "a-andre-adolphe-eugene-disderi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Andr%C3%A9_Adolphe-Eug%C3%A8ne_Disd%C3%A9ri.jpg/330px-Andr%C3%A9_Adolphe-Eug%C3%A8ne_Disd%C3%A9ri.jpg",
@@ -1815,9 +1893,10 @@
     "at": "2026-12-03"
   },
   "a-andre-dypres": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Crucifixion_Dreux_Bud%C3%A9_Master-_Google_Art_Project.jpg/500px-The_Crucifixion_Dreux_Bud%C3%A9_Master-_Google_Art_Project.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/dea15e41322dbde0dcc96d123dc149ebd37f783297d6ab3abc4247c9352e73e9.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ba3cbfdf5e6e73339584cfd12809520117190f437f114d2164e3aa433f8c0ee4.webp",
+    "bytes": 14304,
+    "at": "2026-12-15"
   },
   "a-andre-giroux": {
     "src": "https://api.nga.gov/iiif/9b8fd3ce-ef07-4361-a6a6-5eab1a543c57/full/!600,600/0/default.jpg",
@@ -2095,6 +2174,12 @@
     "bytes": 15144,
     "at": "2026-12-12"
   },
+  "a-anna-elizabeth-klumpke": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Anna_Elizabeth_Klumpke2.jpg/330px-Anna_Elizabeth_Klumpke2.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/980c57d080bbd5a728ce06ad782453e28585a31bba5910a89ce36d4140cc344b.webp",
+    "bytes": 16610,
+    "at": "2026-12-15"
+  },
   "a-anne-claude-philippe-de-tubieres-comte-de-caylus": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Roslin_Comte_de_Caylus.jpg/330px-Roslin_Comte_de_Caylus.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/11612973e849144bf8448fb03c36bc183e505356cebbb953c02a9a266b3ac3e6.webp",
@@ -2343,8 +2428,9 @@
   },
   "a-anthonis-mor": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Anthonis_Mor_Self_Portrait_1558.jpg/330px-Anthonis_Mor_Self_Portrait_1558.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/899da2f10a7f3de0b3b899591b60abdff2ccd44ad7f788d0683c31bc584aaebf.webp",
+    "bytes": 6168,
+    "at": "2026-12-15"
   },
   "a-anthony-meucci": {
     "src": "https://images.metmuseum.org/CRDImages/ad/web-large/DP168931.jpg",
@@ -2643,11 +2729,23 @@
     "bytes": 15722,
     "at": "2026-12-01"
   },
+  "a-antonion-zeno-shindler": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Antonio_Zeno_Shindler.jpg/330px-Antonio_Zeno_Shindler.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3b8235f4eb345c6b8e4eaab221f63f504e64369fcbe7e6a813bb9c4cd3ad8933.webp",
+    "bytes": 2796,
+    "at": "2026-12-15"
+  },
   "a-antonis-mor": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Anthonis_Mor_Self_Portrait_1558.jpg/330px-Anthonis_Mor_Self_Portrait_1558.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/899da2f10a7f3de0b3b899591b60abdff2ccd44ad7f788d0683c31bc584aaebf.webp",
     "bytes": 6168,
     "at": "2026-12-03"
+  },
+  "a-antoon-sallaert": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Anton_Sallaert_%28attributed_to%29_-_The_Crucifixion_of_St_Peter.jpg/1280px-Anton_Sallaert_%28attributed_to%29_-_The_Crucifixion_of_St_Peter.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b6ae5c129071e829cd4a9ebfd2cef0b8a55318a4fcc1c9caafae73e54c9b96e4.webp",
+    "bytes": 13968,
+    "at": "2026-12-15"
   },
   "a-antoon-van-den-heuvel": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Antoon_van_den_Heuvel_-_The_Resurrection_of_Christ.jpg/1280px-Antoon_van_den_Heuvel_-_The_Resurrection_of_Christ.jpg",
@@ -2741,8 +2839,15 @@
   },
   "a-arnold-boonen": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Zelfportret_in_ovaal%2C_RP-T-00-322.jpg/330px-Zelfportret_in_ovaal%2C_RP-T-00-322.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/070a1af831f4565ffb4b4b115961db5a2068ec4f6e21731d5fabba7f1ffcfd37.webp",
+    "bytes": 11386,
+    "at": "2026-12-15"
+  },
+  "a-arnold-genthe": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Arnold_Genthe_1900.jpg/330px-Arnold_Genthe_1900.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9d5fdf96afeb284506b22673a78bd7a2b3b31b4e7a733b2979ecf80ecf167673.webp",
+    "bytes": 2022,
+    "at": "2026-12-15"
   },
   "a-arshile-gorky": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Archives_of_American_Art_-_Arshile_Gorky_-_3044.jpg/330px-Archives_of_American_Art_-_Arshile_Gorky_-_3044.jpg",
@@ -2755,6 +2860,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a9ef4997e2d7e2b969b9282c3671db41caed209f53b3ee16e12d6fac14b2ac61.webp",
     "bytes": 9692,
     "at": "2026-12-03"
+  },
+  "a-arthur-b-carles": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/A_Group_of_Young_American_Artists_of_the_Modern_School%2C_c._1911.jpg/330px-A_Group_of_Young_American_Artists_of_the_Modern_School%2C_c._1911.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8ce8e89d79c1b19830d127c3ecbdf2fd17525f9eca23c747f5681dae394a31d7.webp",
+    "bytes": 14004,
+    "at": "2026-12-15"
   },
   "a-arthur-b-davies": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Arthur_B._Davies.jpg/330px-Arthur_B._Davies.jpg",
@@ -2958,6 +3069,12 @@
     "bytes": 14410,
     "at": "2026-12-03"
   },
+  "a-august-weger": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/AugustWeger.jpg/330px-AugustWeger.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e9344082122659f206b624974a01cfe42a196e10627db50f36e72ee91a67a258.webp",
+    "bytes": 5852,
+    "at": "2026-12-15"
+  },
   "a-auguste-alexis-canzi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Canzi_Arab_Girl_1844.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/25f2d7f2d61de1853cc729099c60d958b798a8804e9567bf2bbda17c8f6fed57.webp",
@@ -2975,6 +3092,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8fc3130b3a3cd8d1cc86b9337ed06ed86c3d1a6b3827364ccd214f181ab8365a.webp",
     "bytes": 7834,
     "at": "2026-12-12"
+  },
+  "a-auguste-edouart": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Portrait_of_Auguste_Edouart.png/330px-Portrait_of_Auguste_Edouart.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/eca63e0cecfe9500e94759b5b43f6d027b0e4da9bc3681948c5a30ee3df1f9c8.webp",
+    "bytes": 4256,
+    "at": "2026-12-15"
   },
   "a-auguste-edouart-1788-1861": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-8000310B_1&max=500",
@@ -3018,6 +3141,12 @@
     "bytes": 12188,
     "at": "2026-12-04"
   },
+  "a-auguste-xavier-leprince": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Leprince--self-portrait--Frick.png/330px-Leprince--self-portrait--Frick.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e88aeb18bdc9033001d864aaa7e0b623350312545b39385dd48c006657f63e0f.webp",
+    "bytes": 5194,
+    "at": "2026-12-15"
+  },
   "a-augustin-courtauld": {
     "src": "https://images.metmuseum.org/CRDImages/es/web-large/DP265657.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9c578698617897aff21e6599cf9b65409b8d547b2667a274429c252e48b675db.webp",
@@ -3059,6 +3188,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3e691d4c40626db05f5f668fc36097fb1eae6faa426a8f019b06843b6e455ddd.webp",
     "bytes": 4206,
     "at": "2026-12-06"
+  },
+  "a-augustus-vincent-tack": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Augustus_Vincent_Tack_-_Elihu_Root_-_NPG.67.23_-_National_Portrait_Gallery.jpg/330px-Augustus_Vincent_Tack_-_Elihu_Root_-_NPG.67.23_-_National_Portrait_Gallery.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/360729e87b5ef6b48b8c77de7a6e092a71b4d6c08b6f94a5c0bff0ca9f2f2fe9.webp",
+    "bytes": 3818,
+    "at": "2026-12-15"
   },
   "a-augustus-wall-callcott": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/John_Linnell_-_Augustus_Wall_Callcott%2C_R.A._-_Google_Art_Project.jpg/330px-John_Linnell_-_Augustus_Wall_Callcott%2C_R.A._-_Google_Art_Project.jpg",
@@ -3149,6 +3284,12 @@
     "bytes": 15698,
     "at": "2026-12-01"
   },
+  "a-barbara-longhi": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Presumed_Self-Portrait_as_St._Catherine_of_Alexandria%2C_Barbara_Longhi.jpg/330px-Presumed_Self-Portrait_as_St._Catherine_of_Alexandria%2C_Barbara_Longhi.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/501c0c4a1ff602f95dafc35ea33ab94bff042844170e34f052274908f1b65ca0.webp",
+    "bytes": 13898,
+    "at": "2026-12-15"
+  },
   "a-barbulescu-ion": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fresource.culturalia.ro%2Fimagini-clasate%2Fimagini%2F2e546777b2284ef4b6b9b30367c1ce63.jpg&type=IMAGE",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/461d62b83278caad7a95f5b16298a1d7218d78cc121948d144131cf3035469bc.webp",
@@ -3184,6 +3325,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e0a47cbe43ec809aba450ee333ef0a655787f3b7367e4e9ad5364efb1758c69b.webp",
     "bytes": 21750,
     "at": "2026-12-05"
+  },
+  "a-baron-adolph-de-meyer": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Adolphe_de_meyer_by_hollyer.jpg/330px-Adolphe_de_meyer_by_hollyer.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3076012cf26b15850cdc3176c123ae82a739636ced953e9cc3f651f32e3dde3b.webp",
+    "bytes": 6158,
+    "at": "2026-12-15"
   },
   "a-baron-antoine-jean-gros": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Gros_Portrait_%C3%A0_l%27%C3%A2ge_de_vingt_ans_%28RO_109%29.jpg/330px-Gros_Portrait_%C3%A0_l%27%C3%A2ge_de_vingt_ans_%28RO_109%29.jpg",
@@ -3377,6 +3524,12 @@
     "bytes": 11450,
     "at": "2026-12-03"
   },
+  "a-battista-franco": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/147_le_vite%2C_battista_franco.jpg/330px-147_le_vite%2C_battista_franco.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d7038bb185ddbdb110d12820f78d643f9e395cb6e7bc34518fdabd5ee90004bc.webp",
+    "bytes": 20910,
+    "at": "2026-12-15"
+  },
   "a-battistello-caracciolo": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Presumed_Portrait_of_Caracciolo_by_unknown_artist_published_1773.png/330px-Presumed_Portrait_of_Caracciolo_by_unknown_artist_published_1773.png",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/70b19ebca26a9fc9a1fb380ec1e3a46dc40f636e7bcbbfb1ead1fe9cd61a235c.webp",
@@ -3461,6 +3614,12 @@
     "bytes": 9774,
     "at": "2026-12-05"
   },
+  "a-benjamin-joseph-falk": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Benjamin_Falk_portrait.jpg/330px-Benjamin_Falk_portrait.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c17bcb9b9e70921f2930278f81514e65b8716c4a0a2bb65f2ef8b82c02f6d9f9.webp",
+    "bytes": 12134,
+    "at": "2026-12-15"
+  },
   "a-benjamin-marshall": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Benjamin_Marshall_by_Lambert_Marshall.jpg/330px-Benjamin_Marshall_by_Lambert_Marshall.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8194da24e07c869dc84fdc76588113c8b90e8aa47da3fdd4028b441ba1ac0ee3.webp",
@@ -3478,6 +3637,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/dde38afcaf8186a9cd19d57133854f5e86e9e28cc8dec3a4b8ea42ea7ff04eb0.webp",
     "bytes": 4522,
     "at": "2026-12-01"
+  },
+  "a-benoit-louis-prevost": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Encyclopedie_frontispice_full.jpg/330px-Encyclopedie_frontispice_full.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3b5e43d4d4171e51d7f7c91cfee2db741722be374ff46d4fa1f101de4b26017c.webp",
+    "bytes": 18172,
+    "at": "2026-12-15"
   },
   "a-benozzo-gozzoli": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Cappella_dei_magi%2C_primo_autoritratto_di_benozzo_gozzoli.jpg/330px-Cappella_dei_magi%2C_primo_autoritratto_di_benozzo_gozzoli.jpg",
@@ -3688,6 +3853,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4b797c1eb30d0ada103657081abd88cb26de42ebc5e9f95fa5ed62d6391a4c8a.webp",
     "bytes": 4404,
     "at": "2026-12-09"
+  },
+  "a-bertram-goodhue": {
+    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-45281-001.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6d1d46bffdcf15e72a67935d1480a95499d5e843ff01dfa227969d73b6b20cbd.webp",
+    "bytes": 5222,
+    "at": "2026-12-15"
   },
   "a-bf415e19bb": {
     "src": "https://ecsf.eco.co.kr/DigitalGallery/ArtWork/thumbnail/146_Epiphany%2305017.jpg",
@@ -3967,6 +4138,12 @@
     "bytes": 17354,
     "at": "2026-12-07"
   },
+  "a-c-m-battey": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Cornelius_M._Battey_1917_%28cropped%29.png/330px-Cornelius_M._Battey_1917_%28cropped%29.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/842b2aeff3c4b0e7c0fc38735d2a50f453d0f744ce9c0964a7358bbb3fb16d33.webp",
+    "bytes": 6778,
+    "at": "2026-12-15"
+  },
   "a-c-r-w-nevinson": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Christopher_Richard_Wynne_Nevinson_Self-Portrait_1911.jpg/330px-Christopher_Richard_Wynne_Nevinson_Self-Portrait_1911.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/648c13a902477200338f831f9eb54639a72964303c2cb445f36f566cd1e687fc.webp",
@@ -4026,6 +4203,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/86f889adbbe101d6a2939501f64908e78ac8c03252676203d403ef90b78ba506.webp",
     "bytes": 7800,
     "at": "2026-12-10"
+  },
+  "a-camillo-procaccini": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Camillo_Procaccini_-_felsinapittricev01malv_0300.jpg/330px-Camillo_Procaccini_-_felsinapittricev01malv_0300.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e206906fe87541f1574c83dec9e5ec11d623865d60b85825a4ab66ccb15f45e9.webp",
+    "bytes": 24552,
+    "at": "2026-12-15"
   },
   "a-canaletto": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Giovanni_Antonio_Canal.jpg/330px-Giovanni_Antonio_Canal.jpg",
@@ -4303,6 +4486,12 @@
     "bytes": 7824,
     "at": "2026-12-10"
   },
+  "a-carlo-de-fornaro": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Carlo_de_Fornaro.png/330px-Carlo_de_Fornaro.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/51594ae6b1b13691964e66a5d4692bd14fe00f40f9247675ad3adf66aba6bbed.webp",
+    "bytes": 18664,
+    "at": "2026-12-15"
+  },
   "a-carlo-dolci": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Self-portrait_by_Carlo_Dolci%2C_Uffizi.jpg/330px-Self-portrait_by_Carlo_Dolci%2C_Uffizi.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/397cbcd2db8f0a3793d54730d9bc446c1ee1b0e6629bc315bf6451bac9b47532.webp",
@@ -4417,6 +4606,12 @@
     "bytes": 5088,
     "at": "2026-12-12"
   },
+  "a-cephas-thompson": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Cephas_Giovanni_Thompson_-_self-portrait_%28cropped%29.jpg/330px-Cephas_Giovanni_Thompson_-_self-portrait_%28cropped%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/06057a2eb90fb8e4760d5e245c480255ff2b828814f99146bfc9240a18f4c4f9.webp",
+    "bytes": 12964,
+    "at": "2026-12-15"
+  },
   "a-ceramic-art-company-trenton-new-jersey": {
     "src": "https://images.metmuseum.org/CRDImages/ad/web-large/DP253080.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1f641f49c6c2e0ad338218df33fe5aa361c8638619da069df86618af6fbf2dce.webp",
@@ -4488,6 +4683,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a83700da3de9567343dfe73c7dc48f666881ef812789bb0657dbc5ef6456425d.webp",
     "bytes": 8340,
     "at": "2026-12-12"
+  },
+  "a-charles-balthazar-julien-fevret-de-saint-memin": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Charles_Balthazar_Julien_Fevret_de_Saint-Memin_self_portrait.png/330px-Charles_Balthazar_Julien_Fevret_de_Saint-Memin_self_portrait.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d58a64610560c7456192fde60e5e655c200957acfa4afcdd0e967733309730b9.webp",
+    "bytes": 7930,
+    "at": "2026-12-15"
   },
   "a-charles-balthazar-julien-fevret-de-saint-memin-12-mar-1770-2": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_96_124Dick-000003&max=500",
@@ -4567,6 +4768,12 @@
     "bytes": 10356,
     "at": "2026-12-03"
   },
+  "a-charles-dana-gibson": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Charles_Dana_Gibson_01.jpg/330px-Charles_Dana_Gibson_01.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b2aa1e865973212f96cdfcdbd12cd3fc063f6a3234ddea01a18429b5c4308d72.webp",
+    "bytes": 5434,
+    "at": "2026-12-15"
+  },
   "a-charles-de-groux": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Charles_de_Groux%2C_PA06574.jpg/330px-Charles_de_Groux%2C_PA06574.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d9cf1ceeb926c542933368a5c497503b43149e32484016f141948c229dd27042.webp",
@@ -4584,6 +4791,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9434a48c260848f7d975d12f4d2277c05dd0eae717e61bf848df49a273a49f65.webp",
     "bytes": 9564,
     "at": "2026-12-11"
+  },
+  "a-charles-deforest-fredricks": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/C._D._Fredricks_%28cropped%29.jpg/330px-C._D._Fredricks_%28cropped%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e3e6274e0bdcd3824d6493ce01cc01d591ed304642d22b8947b3a8a0fc3e9f26.webp",
+    "bytes": 14442,
+    "at": "2026-12-15"
   },
   "a-charles-demuth": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Charles_Demuth-_Self-Portrait%2C_1907.jpg/330px-Charles_Demuth-_Self-Portrait%2C_1907.jpg",
@@ -4632,6 +4845,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8118f01d6d76cd8a6cd215f0a04dbb96afdf7f4ebd92d84da1cc7030c2840309.webp",
     "bytes": 10762,
     "at": "2026-12-10"
+  },
+  "a-charles-frederick-ulrich": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Charles_Frederic_Ulrich.jpg/330px-Charles_Frederic_Ulrich.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8118f01d6d76cd8a6cd215f0a04dbb96afdf7f4ebd92d84da1cc7030c2840309.webp",
+    "bytes": 10762,
+    "at": "2026-12-15"
   },
   "a-charles-georges-dufresne": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Charles_Dufresne.jpg/330px-Charles_Dufresne.jpg",
@@ -4798,6 +5017,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/60bfa291fc27ccf4568734ddf88b7f557234f66a8f946c0c4cb60bed4e714958.webp",
     "bytes": 8904,
     "at": "2026-12-03"
+  },
+  "a-charles-percier": {
+    "src": "https://images.metmuseum.org/CRDImages/es/web-large/DP106601.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4c6680513f9eed9174c9cff7e87e098f74a2e8ae7046408e0e0b28bc45b811e9.webp",
+    "bytes": 8084,
+    "at": "2026-12-15"
   },
   "a-charles-picque": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Charles_Picqu%C3%A9_-_Self-Portrait%2C_ca._1833_-_1924-Y_-_Museum_of_Fine_Arts_Ghent_%28MSK%29.jpg/330px-Charles_Picqu%C3%A9_-_Self-Portrait%2C_ca._1833_-_1924-Y_-_Museum_of_Fine_Arts_Ghent_%28MSK%29.jpg",
@@ -5032,9 +5257,10 @@
     "at": "2026-12-03"
   },
   "a-christian-gullager": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Christian_Gullager%2C_American_%28born_Denmark%29%2C_1759%E2%80%931826_-_Captain_David_Coats_-_47-1949_-_Saint_Louis_Art_Museum.jpg/500px-Christian_Gullager%2C_American_%28born_Denmark%29%2C_1759%E2%80%931826_-_Captain_David_Coats_-_47-1949_-_Saint_Louis_Art_Museum.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1252e5cba45674f3744a72317d018a963f09eb626d6b02605d80e95c4ba61a18.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5cdb63f81beb275ac0b42aa270018817bf2c64a2f9bd174fd89acf57987fd371.webp",
+    "bytes": 5808,
+    "at": "2026-12-15"
   },
   "a-christian-krohg": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Portrett_av_Christian_Krohg%2C_ca_1903.jpg/330px-Portrett_av_Christian_Krohg%2C_ca_1903.jpg",
@@ -5059,6 +5285,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6f0983be6c8b444ba2f579c5ec4d1f3045ee646aa6717d91f649aa2bbc2446ee.webp",
     "bytes": 13254,
     "at": "2026-12-12"
+  },
+  "a-christian-schussele": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Appletons%27_Schussele_Christian.jpg/330px-Appletons%27_Schussele_Christian.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5a021c07c1ca65168036a0aeb247985460dff4b6ece290b92397c934ddd62e7a.webp",
+    "bytes": 7544,
+    "at": "2026-12-15"
   },
   "a-christian-seybold": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Christian_Seybold%2C_by_Christian_Seybold.jpg/330px-Christian_Seybold%2C_by_Christian_Seybold.jpg",
@@ -5108,6 +5340,12 @@
     "bytes": 4298,
     "at": "2026-12-08"
   },
+  "a-christoph-jamnitzer": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Gem%C3%A4lde_-_Portrait_des_Christoph_Jamnitzer_-_Strauch.jpg/330px-Gem%C3%A4lde_-_Portrait_des_Christoph_Jamnitzer_-_Strauch.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1653b2d5c20a9e53d68d4987867bf4155f0ffafca8d9b839a571a29739b9f308.webp",
+    "bytes": 11498,
+    "at": "2026-12-15"
+  },
   "a-christophe-huet": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Mus%C3%A9e_Nissim_de_Camondo_-_Salon_des_Huets.JPG/1280px-Mus%C3%A9e_Nissim_de_Camondo_-_Salon_des_Huets.JPG",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b8d3658cef7dbf754c300f64d834d5bef932fb768ab9457783ae9dc42194b409.webp",
@@ -5125,6 +5363,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5957eb39c5f2032362d697ec7c01cba8fac4d7460fcbc7e3ed2a81caec9ba613.webp",
     "bytes": 3470,
     "at": "2026-12-13"
+  },
+  "a-christopher-wren": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Frs.cms.hu-berlin.de%2Fikb_mediathek%2Fpages%2Fdownload.php%3Fref%3D1465&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/15ac430d92fab25b1b1be194d9845d07ad5057b1fcecd7c85591ded56bc2fb19.webp",
+    "bytes": 7730,
+    "at": "2026-12-15"
   },
   "a-cigoli": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Ludovico_Cardi_9.jpg/330px-Ludovico_Cardi_9.jpg",
@@ -5179,6 +5423,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/89a27c329befd0febecfafedb2d39fec898e80d1d1b9de1a18bcf63f1d1ada3b.webp",
     "bytes": 14228,
     "at": "2026-12-03"
+  },
+  "a-clara-sipprell": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Clara_Sipprell.jpg/330px-Clara_Sipprell.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/0af97b371bb79605cd1cb9db6a3176616df84b7bd3425d4675d56aab5a701fe2.webp",
+    "bytes": 3040,
+    "at": "2026-12-15"
   },
   "a-clara-sipprell-31-oct-1885-27-dec-1975": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-S-NPG_82_77&max=500",
@@ -5377,6 +5627,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/becc35aaad158fe49b215c1209d8b0537a48710d7bc39a905c0094a67886d508.webp",
     "bytes": 15090,
     "at": "2026-12-08"
+  },
+  "a-constant-mayer": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Constant_Mayer_photo_portrait.png/330px-Constant_Mayer_photo_portrait.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ba6ded936c757dee3a22c72bee38563068301b6d1924604b68c6ed846ab67e10.webp",
+    "bytes": 2686,
+    "at": "2026-12-15"
   },
   "a-constant-permeke": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Borstbeeld-Permeke.jpg/330px-Borstbeeld-Permeke.jpg",
@@ -5678,6 +5934,12 @@
     "bytes": 5388,
     "at": "2026-12-08"
   },
+  "a-crispijn-de-passe-the-elder": {
+    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP828362.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8e7dac70dda6ae49d26fe6e6c1a6e8dfb85d0ae1fc6a0fd2208dc0b1b90d36a7.webp",
+    "bytes": 21502,
+    "at": "2026-12-15"
+  },
   "a-cristofano-dell-altissimo": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Leonardus_Vincius_-_Serie_Gioviana.jpg/1280px-Leonardus_Vincius_-_Serie_Gioviana.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8e6d52cb438925877f1d866d96173db4777d3e0005948bf347a8111aaa67dc4a.webp",
@@ -5740,8 +6002,9 @@
   },
   "a-dai-xi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/%E6%88%B4%E7%86%99.jpg/330px-%E6%88%B4%E7%86%99.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/073589ce090e3d108573bd812ca89589f5198ab5d31fd1193d762a0772803923.webp",
+    "bytes": 4178,
+    "at": "2026-12-15"
   },
   "a-dalou-aime-jules": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fresource.culturalia.ro%2Fimagini-clasate%2Fimagini60%2F6b7298ea68c14b759f96bdb5e3385aba.jpg&type=IMAGE",
@@ -5781,8 +6044,9 @@
   },
   "a-daniel-mijtens": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Daniel_Mytens_%28c._1590-1647%29_-_A_Self-Portrait_-_RCIN_404431_-_Royal_Collection.jpg/330px-Daniel_Mytens_%28c._1590-1647%29_-_A_Self-Portrait_-_RCIN_404431_-_Royal_Collection.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/69cf8a5c24adaeb2e02683589410e72ab7d46c61656dae6deb7f0985c5e04780.webp",
+    "bytes": 3720,
+    "at": "2026-12-15"
   },
   "a-daniel-ridgway-knight": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Daniel_ridgway_knight_photo_of_artist_c1908.jpg/330px-Daniel_ridgway_knight_photo_of_artist_c1908.jpg",
@@ -5856,6 +6120,12 @@
     "bytes": 10246,
     "at": "2026-12-11"
   },
+  "a-david-claypoole-johnston": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/SelfPortrait_ca1830_byDCJohnston_MFABoston.png/330px-SelfPortrait_ca1830_byDCJohnston_MFABoston.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bbeda603d70b242ae7026b95fff00746c259a08f866466777288f919d1bd38e3.webp",
+    "bytes": 8190,
+    "at": "2026-12-15"
+  },
   "a-david-davies": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/David_Davies_Australian_Artist.jpg/330px-David_Davies_Australian_Artist.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/290438e26129b8e74613b48a0dba85050bcc629f5e344f11b79ca7d260607465.webp",
@@ -5896,6 +6166,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/fb368f60664a23e7610ffa933a8ddea12f41d5506434537918c8561ab9a8581e.webp",
     "bytes": 8264,
     "at": "2026-12-02"
+  },
+  "a-david-octavius-hill": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/David_Octavius_Hill_by_Robert_Scott_Lauder.jpg/330px-David_Octavius_Hill_by_Robert_Scott_Lauder.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d43b5382d11b797bdfc903892f6ecdc6ec69d550ca61df04f05bbe346dc9ecfe.webp",
+    "bytes": 3008,
+    "at": "2026-12-15"
   },
   "a-david-octavius-hill-and-robert-adamson": {
     "src": "https://api.nga.gov/iiif/6f223e60-bb64-4a94-a460-f61a9f1bd15e/full/!600,600/0/default.jpg",
@@ -5955,6 +6231,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ce38f0a0ce6f8e1c1d35d35bfe15a54545c8b64a8c745016d24855fe84a84957.webp",
     "bytes": 5266,
     "at": "2026-12-03"
+  },
+  "a-david-wolff": {
+    "src": "https://images.metmuseum.org/CRDImages/es/web-large/69768.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7cd5dd3fe4262af7ecf7c4053f181a23db6a1b92716ad23623474f0a3241ba00.webp",
+    "bytes": 4334,
+    "at": "2026-12-15"
   },
   "a-davide-ghirlandaio": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/%27The_Virgin_and_Child_with_Saints_Apollonia_and_Sebastian%27%2C_tempera_on_panel_painting_by_Davide_Ghirlandaio%2C_1490-1499%2C_Philadelphia_Museum_of_Art.jpg/1280px-%27The_Virgin_and_Child_with_Saints_Apollonia_and_Sebastian%27%2C_tempera_on_panel_painting_by_Davide_Ghirlandaio%2C_1490-1499%2C_Philadelphia_Museum_of_Art.jpg",
@@ -6279,6 +6561,12 @@
     "bytes": 17610,
     "at": "2026-12-08"
   },
+  "a-dominique-vivant-denon": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Vivant_Denon_par_Robert_Lef%C3%A8vre_%281809%29.jpg/330px-Vivant_Denon_par_Robert_Lef%C3%A8vre_%281809%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/832b819277c31d67e71788c6a9c97549ab10a5b249e3f916d936c617116aa5d7.webp",
+    "bytes": 4668,
+    "at": "2026-12-15"
+  },
   "a-donatello": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Uffizi_Donatello.jpg/330px-Uffizi_Donatello.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/559922f7cf626dd0f25f2a4f949dbb538c031640eef2f521898102dde310580b.webp",
@@ -6480,6 +6768,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3a305336ab718ec02ab864bbd2e64db8ed4efc6bc65c185fe70ee2e4190cbddd.webp",
     "bytes": 11386,
     "at": "2026-12-01"
+  },
+  "a-edme-quenedey": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Self-portrait_by_Edme_Quenedey%2C_1803%2C_physionotrace_and_aquatint%2C_Honolulu_Museum_of_Art.JPG/330px-Self-portrait_by_Edme_Quenedey%2C_1803%2C_physionotrace_and_aquatint%2C_Honolulu_Museum_of_Art.JPG",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/83503a69bd4188859b78d0fe43341bb9ef65fedab132986f414784528623d773.webp",
+    "bytes": 5352,
+    "at": "2026-12-15"
   },
   "a-edme-samson": {
     "src": "https://images.metmuseum.org/CRDImages/es/web-large/88115.jpg",
@@ -6714,6 +7008,12 @@
     "bytes": 8378,
     "at": "2026-12-03"
   },
+  "a-edward-hopper": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Edward_Hopper%2C_New_York_artist_LCCN2016871478_%28cropped%29.jpg/330px-Edward_Hopper%2C_New_York_artist_LCCN2016871478_%28cropped%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/85849bd4a956813af083da597f7b7cd03ee1c32aaae235b29eb020fb3ea7c8d7.webp",
+    "bytes": 7050,
+    "at": "2026-12-15"
+  },
   "a-edward-kemeys": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Edward_Kemeys.jpg/330px-Edward_Kemeys.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7753c147d3a6a9e302724d26a26f300bbfe13f8df5b6654c9998b80cca11afe5.webp",
@@ -6774,6 +7074,12 @@
     "bytes": 10790,
     "at": "2026-12-04"
   },
+  "a-edward-penfield": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Edward_Penfield_LCCN2001704105.jpg/330px-Edward_Penfield_LCCN2001704105.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/09a5048dbe514a337a9fa9085e5217d94315d608b58b140162f86616c22cb0aa.webp",
+    "bytes": 3278,
+    "at": "2026-12-15"
+  },
   "a-edward-penny": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Edward_Penny%2C_by_Edward_Penny.jpg/330px-Edward_Penny%2C_by_Edward_Penny.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c0c9cb00a1f83873c9b3f5520a9bfb2419a14db86aadf432541ccdd3da994303.webp",
@@ -6798,6 +7104,12 @@
     "bytes": 9786,
     "at": "2026-12-12"
   },
+  "a-edward-sheriff-curtis": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Self_portrait_of_Edward_Sheriff_Curtis.jpg/330px-Self_portrait_of_Edward_Sheriff_Curtis.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/738e48fb74884bf5e26ce30243cc15b91bf19bb11deea10320ac2d6dbaa35d4c.webp",
+    "bytes": 5310,
+    "at": "2026-12-15"
+  },
   "a-edward-troye": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Edward_Troye_retouch.jpg/330px-Edward_Troye_retouch.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/36db0ed9627846831063b018ded71a1c85a1318aaa88d769350436e1a5b20c68.webp",
@@ -6809,6 +7121,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4d841cd52902b633b65651d2a51fbcb297eff3d2a880094ed5196ba7e2f403ff.webp",
     "bytes": 9172,
     "at": "2026-12-09"
+  },
+  "a-edward-williams-clay": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/1829-philadelphia-black-bourgeoisie-flesh-coloured.jpg/1280px-1829-philadelphia-black-bourgeoisie-flesh-coloured.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/890e8467bb5f9db0242b21aa55e96ca041046b2455626143af0e51a5ecafe75f.webp",
+    "bytes": 20370,
+    "at": "2026-12-15"
   },
   "a-edwin-austin-abbey": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Abbe-Abbey_genealogy%2C_in_memory_of_John_Abbe_and_his_descendants_%281916%29_%2814762070596%29.jpg/330px-Abbe-Abbey_genealogy%2C_in_memory_of_John_Abbe_and_his_descendants_%281916%29_%2814762070596%29.jpg",
@@ -6824,8 +7142,9 @@
   },
   "a-edwin-henry-landseer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Watkins_-_Edwin_Landseer.jpg/330px-Watkins_-_Edwin_Landseer.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bdd222308271795bf788f1e6e688b7f01f73f3b25f3b1e371d46f80bceccd848.webp",
+    "bytes": 14784,
+    "at": "2026-12-15"
   },
   "a-edwin-landseer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Watkins_-_Edwin_Landseer.jpg/330px-Watkins_-_Edwin_Landseer.jpg",
@@ -7031,6 +7350,12 @@
     "bytes": 8006,
     "at": "2026-12-09"
   },
+  "a-elkanah-tisdale": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Elkanah_Tisdale_-_Portrait_of_the_Artist_-_35.99_-_Detroit_Institute_of_Arts.jpg/330px-Elkanah_Tisdale_-_Portrait_of_the_Artist_-_35.99_-_Detroit_Institute_of_Arts.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/49dea004cd56280ea65d6a40f39ffe37a0b407ec4f108e648b5c66c9660d804e.webp",
+    "bytes": 14878,
+    "at": "2026-12-15"
+  },
   "a-ellen-thesleff": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ellen-Thesleff.jpg/330px-Ellen-Thesleff.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/013a0a01450dc1c0f4ac921849858d9520288a5db6afed1f1460a1e803f12063.webp",
@@ -7042,6 +7367,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/cf1798a548564fa53f6f40d82519dab2aa9861950f27b6751c621a1b8e92b338.webp",
     "bytes": 10904,
     "at": "2026-12-06"
+  },
+  "a-elmer-livingston-macrae": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Elmer_Livingston_MacRae.jpg/330px-Elmer_Livingston_MacRae.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f363dcce34844d35a26d1b9eb73cc111aee19e57d8cdf798892d61f390f79adf.webp",
+    "bytes": 7964,
+    "at": "2026-12-15"
   },
   "a-emanuel-de-witte": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Portrait_of_Emanuel_de_Witte_by_Jan_Stolker.jpg/330px-Portrait_of_Emanuel_de_Witte_by_Jan_Stolker.jpg",
@@ -7217,6 +7548,12 @@
     "bytes": 4162,
     "at": "2026-12-11"
   },
+  "a-enrico-glicenstein": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Glicenstein_in_1940.jpg/330px-Glicenstein_in_1940.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4bd8d63496f647563971fbd40e235d13fb1f1a9008605cf584cd61f8f8655d5e.webp",
+    "bytes": 10354,
+    "at": "2026-12-15"
+  },
   "a-enrique-simonet": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Enrique_Simonet_-_foto_1a.jpg/330px-Enrique_Simonet_-_foto_1a.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/166518a0b9f7424854a91bb497227b42d767c0eb59f7c68b5279246f332b78e9.webp",
@@ -7300,6 +7637,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ec68c2ded7da466612b4c22b40036dd6dacbaaf0dfbd02b80c941a0de2de50f3.webp",
     "bytes": 3010,
     "at": "2026-12-11"
+  },
+  "a-ernst-barlach": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/ErnstBarlachYoung.jpg/330px-ErnstBarlachYoung.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/da275a77eb2fe9dac007c40c80d7f5fe16e178b68b0aa138032006d7a0e969ea.webp",
+    "bytes": 5718,
+    "at": "2026-12-15"
   },
   "a-ernst-ferdinand-oehme": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Carl_Johann_Baehr_-_Bildnis_Ernst_Ferdinand_Oehme.jpg/330px-Carl_Johann_Baehr_-_Bildnis_Ernst_Ferdinand_Oehme.jpg",
@@ -7402,6 +7745,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b21eb2dd90558a0a394d42d88ec13ab64eeea643fc764d4868dcb46b6c491060.webp",
     "bytes": 8546,
     "at": "2026-12-13"
+  },
+  "a-eugene-ciceri": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/EUG%C3%88NE_CIC%C3%89RI.jpg/330px-EUG%C3%88NE_CIC%C3%89RI.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/038dd05e6997061ad7066f4fce3210b1d8cfafabf036a7a9c2f8cdecaf980076.webp",
+    "bytes": 14128,
+    "at": "2026-12-15"
   },
   "a-eugene-cuvelier": {
     "src": "https://api.nga.gov/iiif/2ed7f1e5-b123-42cc-b4ac-9e154abf19ca/full/!600,600/0/default.jpg",
@@ -7577,6 +7926,12 @@
     "bytes": 6422,
     "at": "2026-12-01"
   },
+  "a-faith-ringgold": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Faith_Ringgold%2C_The_Day%2C_1988_%28cropped%29.jpg/330px-Faith_Ringgold%2C_The_Day%2C_1988_%28cropped%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/10ff3000830f3588b76f08b28dc52091ef4f8ccfc0ee726fae16195b8931b1f5.webp",
+    "bytes": 9576,
+    "at": "2026-12-15"
+  },
   "a-fan-hong": {
     "src": "https://images.metmuseum.org/CRDImages/as/web-large/DP154507.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/2f188ed7b085d2555937c17ff94d069cebd47aa3cb7243bf384a7638e9fa027d.webp",
@@ -7685,6 +8040,12 @@
     "bytes": 6260,
     "at": "2026-12-03"
   },
+  "a-felice-giani": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/FELICE-GIANI-AUTORITRATTO-1779.jpg/330px-FELICE-GIANI-AUTORITRATTO-1779.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bd2236682595673bbb66532bcd67dac70059c6d9c1ebcbc26c6bc4f062d53be4.webp",
+    "bytes": 12408,
+    "at": "2026-12-15"
+  },
   "a-feliks-peczarski": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/P%C4%99czarski_Portrait_of_Mrs._Rudowska.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/703d30cbac30a326520193373d78d8d5406e78022cc534077bff9939325a10c9.webp",
@@ -7792,6 +8153,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d9bb55a3ea647a071c80d6bd94da86638e1d2b53980f42bb65b0ba63df081441.webp",
     "bytes": 18144,
     "at": "2026-12-01"
+  },
+  "a-ferdinand-pettrich": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Portr%C3%A4t_Ferdinand_Pettrich%2C_gezeichnet_von_Herman_Wilhelm_Bissen%2C_Rom_1834.jpg/330px-Portr%C3%A4t_Ferdinand_Pettrich%2C_gezeichnet_von_Herman_Wilhelm_Bissen%2C_Rom_1834.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1032b7981fb7c51b2cee323889eb2409691bc582bc49bd7778c341dfd1c67b0c.webp",
+    "bytes": 7834,
+    "at": "2026-12-15"
   },
   "a-ferdinand-richardt": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/FerdinandRichardt_selfportrait.jpg/330px-FerdinandRichardt_selfportrait.jpg",
@@ -8086,6 +8453,12 @@
     "bytes": 3474,
     "at": "2026-12-12"
   },
+  "a-frances-benjamin-johnston": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Frances_Benjamin_Johnston%2C_three-quarter_length_portrait%2C_holding_and_looking_down_at_camera%2C_facing_slightly_left_LOC_5890981070.jpg/330px-Frances_Benjamin_Johnston%2C_three-quarter_length_portrait%2C_holding_and_looking_down_at_camera%2C_facing_slightly_left_LOC_5890981070.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/de96723e1cb83683e836fb28dbe05e0bc6a7b638461daea2163a55ed3d90fb17.webp",
+    "bytes": 12372,
+    "at": "2026-12-15"
+  },
   "a-frances-flora-bond-palmer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Frances_Flora_Palmer.jpg/330px-Frances_Flora_Palmer.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/958c87655031813ee1ffd959b91669a52ac850d1c89ebecb91ac6e2a0e2c2a49.webp",
@@ -8324,6 +8697,12 @@
     "fail": "2026-12-11",
     "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
   },
+  "a-francis-bicknell-carpenter": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Francis_Bicknell_Carpenter.jpg/330px-Francis_Bicknell_Carpenter.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1d3f2608dce585ad5df438c1577074c858564edaf0b5170c6ef689f89fdf20f8.webp",
+    "bytes": 16638,
+    "at": "2026-12-15"
+  },
   "a-francis-cotes": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/%D0%A4%D1%80%D1%8D%D0%BD%D1%81%D0%B8%D1%81_%D0%9A%D0%BE%D1%82%D1%81._%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82.jpg/330px-%D0%A4%D1%80%D1%8D%D0%BD%D1%81%D0%B8%D1%81_%D0%9A%D0%BE%D1%82%D1%81._%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9a9d4342d6911c4e9df629beba8d55bb4218bc2f2391bf810389ed92352493cf.webp",
@@ -8461,6 +8840,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7ca313444b1907f9107b4057c8c044f07364c42b1e85337cd897d0cc3d561387.webp",
     "bytes": 17976,
     "at": "2026-12-03"
+  },
+  "a-franck": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Anthony_van_Dyck_-_Portrait_of_Frans_Francken_II.jpg/330px-Anthony_van_Dyck_-_Portrait_of_Frans_Francken_II.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a9a54b9ac46bdc952962f8c8b255290b1d16b0b313175b3a349050a3adbcebcc.webp",
+    "bytes": 12434,
+    "at": "2026-12-15"
   },
   "a-francois-alfred-delobbe": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Fran%C3%A7ois-Alfred_Delobbe.png/330px-Fran%C3%A7ois-Alfred_Delobbe.png",
@@ -8628,6 +9013,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/28f4cd637b326b10f255e0f4c6dbf084df45a16a33cb7d6556871f81204b7f6b.webp",
     "bytes": 5434,
     "at": "2026-12-12"
+  },
+  "a-frank-myers-boggs": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Frank_Myers_Boggs.jpg/330px-Frank_Myers_Boggs.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b4a6c88916ad6f2f2f44db7e09669baa1137b6c7fd99c3d5c0059dc928b9ac34.webp",
+    "bytes": 4686,
+    "at": "2026-12-15"
   },
   "a-frank-waller": {
     "src": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-19085-001.jpg",
@@ -8909,6 +9300,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/51a3ce375136b45ffae227ca44fb5113afa92d10f4b98b27f50c747bfdab3945.webp",
     "bytes": 2148,
     "at": "2026-12-03"
+  },
+  "a-frederick-stuart-church": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Frederick_Stuart_Church.jpg/330px-Frederick_Stuart_Church.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5b9c64a67b38bcc8bb57693d04e3dfca8c13170b10c38d205cfc8a76ae618955.webp",
+    "bytes": 5282,
+    "at": "2026-12-15"
   },
   "a-frederick-w-mayhew": {
     "src": "https://api.nga.gov/iiif/2f2ed943-ede9-4496-a234-e1ab956081e2/full/!600,600/0/default.jpg",
@@ -9263,6 +9660,12 @@
     "bytes": 14206,
     "at": "2026-12-12"
   },
+  "a-gaston-lachaise": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Gastonlachaise.jpg/330px-Gastonlachaise.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1ad47b86fee5d685d8522c9b5cfc41b5f2b5543940c1aa52f329ee8d383f7ade.webp",
+    "bytes": 14384,
+    "at": "2026-12-15"
+  },
   "a-gaudenzio-ferrari": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Varallo_Sesia_Sacro_Monte-Statua_Gaudenzio_Ferrari.jpg/330px-Varallo_Sesia_Sacro_Monte-Statua_Gaudenzio_Ferrari.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c59f2811b9581a262358bef4e1fd5e1b8551b30957311f4ee923406b317857e2.webp",
@@ -9476,6 +9879,12 @@
     "bytes": 9534,
     "at": "2026-12-09"
   },
+  "a-george-edward-perine": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Bombardment_of_Fort_Sumter%2C_1861.png/1280px-Bombardment_of_Fort_Sumter%2C_1861.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/765ac2995686c1deb31ff134233da7ef0bc787a4a1ac1dcee0b217331057a322.webp",
+    "bytes": 9388,
+    "at": "2026-12-15"
+  },
   "a-george-elbert-burr": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/George_Elbert_Burr%2C_On_Lake_Como%2C_c._1910%2C_NGA_69339.jpg/330px-George_Elbert_Burr%2C_On_Lake_Como%2C_c._1910%2C_NGA_69339.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/2eec4f49fc0a0be5b2d831e8715418e2b62d2ceabe51382789120e823197bfec.webp",
@@ -9511,6 +9920,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6b6498218ab885c97eeabbb6c7186f07170afb8c6c8d60c6419d7a0ef280143e.webp",
     "bytes": 6904,
     "at": "2026-12-03"
+  },
+  "a-george-gardner-rockwood": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/George_Gardner_Rockwood_c1890s.png/330px-George_Gardner_Rockwood_c1890s.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/753bc8264432341b2fe29fe230b66ff254e84b98fd3e4dff85edfead1bde5135.webp",
+    "bytes": 9360,
+    "at": "2026-12-15"
   },
   "a-george-gower": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/George_Gower_Self-portrait_1579.jpg/330px-George_Gower_Self-portrait_1579.jpg",
@@ -9696,6 +10111,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b871b26063014df4e677f1786d15b2b36bb4a51e58da6560c35af75d3015a62c.webp",
     "bytes": 3082,
     "at": "2026-12-09"
+  },
+  "a-george-wesley-bellows": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/George_bellows.jpg/330px-George_bellows.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d5e9f0ac19e5e4efbb1ed59363d2925881726c6c4b6d69e3268ffa7db407b930.webp",
+    "bytes": 7296,
+    "at": "2026-12-15"
   },
   "a-george-willison": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Cameo_of_George_Willison_1792.jpg/330px-Cameo_of_George_Willison_1792.jpg",
@@ -10038,6 +10459,12 @@
     "bytes": 10706,
     "at": "2026-12-10"
   },
+  "a-gika-theofanou": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fwww.searchculture.gr%2Faggregator%2Fthumbnails%2Fedm-record%2FDigASFA%2F000187-8461_ZOG2701&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/223d2afa1e120777193fe9a5f7d08f1c0d000c7f875becf048592ec470a100ab.webp",
+    "bytes": 7230,
+    "at": "2026-12-15"
+  },
   "a-gilbert-gaul": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Gilbert_Gaul_%28cropped%29.jpg/330px-Gilbert_Gaul_%28cropped%29.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/070c4d11816216f3fc56065ac48697c8313c2a656c1b685ad363ecf936680f79.webp",
@@ -10049,6 +10476,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8f9d7971c59911ead110607b460b4168237b00190e1f882c0ca78ec7e43dccd7.webp",
     "bytes": 4694,
     "at": "2026-12-01"
+  },
+  "a-gilles-marie-oppenord": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Portrait_of_Gille-Marie_Oppenort_from_the_Grand_Oppenord_%E2%80%93_INHA_NUM_PL_EST_102_%281%29_view_91_of_91_%28detail%29.jpg/330px-Portrait_of_Gille-Marie_Oppenort_from_the_Grand_Oppenord_%E2%80%93_INHA_NUM_PL_EST_102_%281%29_view_91_of_91_%28detail%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9f89b25463d6f9b399d2a690a2b502b6e70df0d0a946c1b563464fcfd7246e97.webp",
+    "bytes": 23428,
+    "at": "2026-12-15"
   },
   "a-gillis-claeissens": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Gillis_Claeissens_%28Attr.%29_-_Presumed_portrait_of_Gabri%C3%ABl_Cambry.JPG/1280px-Gillis_Claeissens_%28Attr.%29_-_Presumed_portrait_of_Gabri%C3%ABl_Cambry.JPG",
@@ -10470,9 +10903,10 @@
     "at": "2026-12-12"
   },
   "a-girolamo-p-nerli": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Girolamo_Nerli_-_The_voyagers_-_Google_Art_Project.jpg/500px-Girolamo_Nerli_-_The_voyagers_-_Google_Art_Project.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/66458b128c2f46fd4d9c467f86c9b835db49f5613a321137204854b8fa49d912.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6a4a8c032165877ed9f49e664534a2423a6c2661182b434a9b509fcdf3cb27ad.webp",
+    "bytes": 10930,
+    "at": "2026-12-15"
   },
   "a-girolamo-romanino": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Lattanzio_Gambrara_Portrait_romanino_Budapest.jpg/330px-Lattanzio_Gambrara_Portrait_romanino_Budapest.jpg",
@@ -10548,8 +10982,9 @@
   },
   "a-giuseppe-cades": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Giuseppe_Cades_Judgment_of_Solomon.jpg/330px-Giuseppe_Cades_Judgment_of_Solomon.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9a4c0fd4a1ebd7f0528f19a74fffee4e8364bfe54fb5d118563553dbda00104a.webp",
+    "bytes": 16916,
+    "at": "2026-12-15"
   },
   "a-giuseppe-canella": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Amerling_Giuseppe_Canella.jpg/1280px-Amerling_Giuseppe_Canella.jpg",
@@ -10602,6 +11037,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/117fce4ebda22a80d7edd4c8c1b90de6a956d1dea32b7e49867cf439db87d56f.webp",
     "bytes": 20416,
     "at": "2026-12-03"
+  },
+  "a-glenn-o-coleman": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/The_Empire_State_Building_by_Glenn_Odem_Coleman%2C_oil_on_canvas.jpg/1280px-The_Empire_State_Building_by_Glenn_Odem_Coleman%2C_oil_on_canvas.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/27989411d8c84b16559fbdb698fbdd6b5f22e5fe26ff598c59544eb54f956adc.webp",
+    "bytes": 12546,
+    "at": "2026-12-15"
   },
   "a-glenn-o-coleman-american-b-springfield-ohio-18871932": {
     "src": "https://ids.si.edu/ids/deliveryService?id=HMSG-76.7.1-000001&max=500",
@@ -10677,8 +11118,9 @@
   },
   "a-govaert-flinck": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Govaert_Flinck_Self_Portrait.jpg/330px-Govaert_Flinck_Self_Portrait.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ae2d4763a18a549929ab80afd3e12d058fe769e1d95838e11a36430cae2807a2.webp",
+    "bytes": 9244,
+    "at": "2026-12-15"
   },
   "a-govardhan": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Govardhan._Shah_Jahan_and_Dara_Shikoh_ca._1638._Victoria_and_Albert_Museum.jpg/330px-Govardhan._Shah_Jahan_and_Dara_Shikoh_ca._1638._Victoria_and_Albert_Museum.jpg",
@@ -10697,6 +11139,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/2caf7b5b0e6c7524bc368dbafb791d6622d61e6bb874d26ae2f4cfbdedd2c619.webp",
     "bytes": 7460,
     "at": "2026-12-01"
+  },
+  "a-grant-e-hamilton": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Grant_Hamilton_1904.jpg/330px-Grant_Hamilton_1904.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/97143ef59c818cf2d57a88808640c231c27958e5f9c0691439e7a1ee858824d2.webp",
+    "bytes": 13106,
+    "at": "2026-12-15"
   },
   "a-grant-e-hamilton-16-aug-1862-17-apr-1926": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-S-NPG_76_65_b&max=500",
@@ -10758,9 +11206,10 @@
     "at": "2026-12-10"
   },
   "a-gu-haoqing": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Gu_Haoqing_-_Birds_on_Embankment_-_81.225_-_Indianapolis_Museum_of_Art.jpg/500px-Gu_Haoqing_-_Birds_on_Embankment_-_81.225_-_Indianapolis_Museum_of_Art.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/0c5925d8a1db88681d378e30cf5daef2bce298493858b2e2957fe80fb92be54a.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/808f8da7e959535b8d8783ac7ed29bfa1c0da3f116f59ca30bbf837970241185.webp",
+    "bytes": 9574,
+    "at": "2026-12-15"
   },
   "a-gu-kaizhi": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Gu_Kaizhi.jpg/330px-Gu_Kaizhi.jpg",
@@ -11242,6 +11691,12 @@
     "bytes": 11960,
     "at": "2026-12-07"
   },
+  "a-hans-richter": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/St._Blasien-_Pressekonferenz_des_Kammerschauspiels_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._055109b.jpeg/330px-St._Blasien-_Pressekonferenz_des_Kammerschauspiels_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._055109b.jpeg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/77971bf412e6b41b2b9208efd245e8ca89dd354029def362aed80214ab761ba4.webp",
+    "bytes": 10298,
+    "at": "2026-12-15"
+  },
   "a-hans-rottenhammer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Brueghel_Rottenhammer_Flight_into_Egypt.jpg/1280px-Brueghel_Rottenhammer_Flight_into_Egypt.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/81815332fe13058c0776a34f3762a5b25e3b38aefeb86a04330421d709708b83.webp",
@@ -11344,6 +11799,12 @@
     "bytes": 7572,
     "at": "2026-12-13"
   },
+  "a-harriet-goodhue-hosmer": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Engraving_of_Harriet_Hosmer.jpg/330px-Engraving_of_Harriet_Hosmer.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/50291294e8f9b447bc005e66699b03a15cb62cd7284ebc66a759df223c0af1ad.webp",
+    "bytes": 7794,
+    "at": "2026-12-15"
+  },
   "a-harrington-mann": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Harrington_Mann_LCCN2014718885.jpg/330px-Harrington_Mann_LCCN2014718885.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1246bc81d147040a1236fa3329df780ca70f66e9d42db4603e01e44323688bc8.webp",
@@ -11367,6 +11828,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/743a8fdf011777c100074166a48e38b41745ec7c3d20a9be7572c26d31c85197.webp",
     "bytes": 9612,
     "at": "2026-12-13"
+  },
+  "a-harry-warnecke": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Harry_Warnecke%2C_Daily_News%2C_inspecting_smashed_cameras_%28cropped%29.jpg/330px-Harry_Warnecke%2C_Daily_News%2C_inspecting_smashed_cameras_%28cropped%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d6db13efffa68b35e96577267293d635e4126862dc35b6a50be8086d57a6e123.webp",
+    "bytes": 17214,
+    "at": "2026-12-15"
   },
   "a-harry-warnecke-1900-1984": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-9500834C_1&max=500",
@@ -11397,6 +11864,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/703f4fb1d01fae57c5fa18699e5102287ee3ce93756b9294b469f1c45d5da2e9.webp",
     "bytes": 8306,
     "at": "2026-12-14"
+  },
+  "a-hayley-lever": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HLever.jpg/330px-HLever.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/764c918b738cbbc631c33e8a89e03f7891fab6c9259837e35578b02721883d06.webp",
+    "bytes": 3758,
+    "at": "2026-12-15"
   },
   "a-heinrich-aldegrever": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Autoportrait_-_Aldegrever_-_Mus%C3%A9e_Cond%C3%A9.jpg/330px-Autoportrait_-_Aldegrever_-_Mus%C3%A9e_Cond%C3%A9.jpg",
@@ -11763,6 +12236,17 @@
     "bytes": 13926,
     "at": "2026-12-01"
   },
+  "a-henry-kirke-brown": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Henry_Kirke_Brown_-_by_Brady%27s_National_Photographic_Portrait_Studio_%28c._1870%29.jpg/330px-Henry_Kirke_Brown_-_by_Brady%27s_National_Photographic_Portrait_Studio_%28c._1870%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/fe9d6bb9bcaec36ce520d245e381324e7a669608accbd91bbe1801356af9744d.webp",
+    "bytes": 8670,
+    "at": "2026-12-15"
+  },
+  "a-henry-l-chase": {
+    "src": "https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_51Kalama-000002&max=500",
+    "fail": "2026-12-15",
+    "error": "HTTP Error 404: Not Found"
+  },
   "a-henry-l-chase-1831-1901": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_51Kalama-000002&max=500",
     "fail": "2026-12-12",
@@ -11773,6 +12257,18 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8dccb3e7ba8c1096e1e1b16dda5c22c7c0fa811c841a6c483740c95b06d14186.webp",
     "bytes": 9892,
     "at": "2026-12-10"
+  },
+  "a-henry-major": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Major_Henrik%2C_1924.jpg/330px-Major_Henrik%2C_1924.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/2a78b9c8d2362d56b9cb80fb8187fbe28a62986f8da3be12fb3ffe5610c33e77.webp",
+    "bytes": 14684,
+    "at": "2026-12-15"
+  },
+  "a-henry-moore": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Henry_Moore_5_Allan_Warren.jpg/330px-Henry_Moore_5_Allan_Warren.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7ad906ba44ccfcc0bde4b25432ec5d5cd307ad64576586f5453b01513edcf899.webp",
+    "bytes": 9166,
+    "at": "2026-12-15"
   },
   "a-henry-moret": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Moret_henry.jpg/330px-Moret_henry.jpg",
@@ -11822,6 +12318,12 @@
     "bytes": 5464,
     "at": "2026-12-01"
   },
+  "a-henry-salem-hubbell": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/%22Self_Portrait%22_by_Henry_Salem_Hubbell.jpg/330px-%22Self_Portrait%22_by_Henry_Salem_Hubbell.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3a8d9e3580b2f3ee08a82e3eb850897d58f14ba90b8fb9a279ca2c659c7553f2.webp",
+    "bytes": 3948,
+    "at": "2026-12-15"
+  },
   "a-henry-scott-tuke": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Portrait_of_Henry_Scott_Tuke%2C_artist_%281858-1929%29_%E2%80%93_Tate_Archive.jpg/330px-Portrait_of_Henry_Scott_Tuke%2C_artist_%281858-1929%29_%E2%80%93_Tate_Archive.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/538c48e60616630285d81fdf6d48c575112c7ce709fc540643b76d435b2111f0.webp",
@@ -11839,6 +12341,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b0d4a6ddce1ca84d39d445e3aa4c6197a15cec82ceb9f6dfdd52219f5f104239.webp",
     "bytes": 9542,
     "at": "2026-12-10"
+  },
+  "a-henry-ulke": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/PSM_V59_D022_Henry_Ulke.png/330px-PSM_V59_D022_Henry_Ulke.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/79774b6bc41e93ca0c17c1902977e996c441c0f0e2d7864ee430d9323e4bb1e3.webp",
+    "bytes": 8138,
+    "at": "2026-12-15"
   },
   "a-henry-wallis": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Henry_Wallis.jpg/1280px-Henry_Wallis.jpg",
@@ -12028,8 +12536,9 @@
   },
   "a-hon-ami-koetsu": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Hon%27ami_Koetsu.jpg/330px-Hon%27ami_Koetsu.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/08830974be83c0886da9035b817ae56e464303afb30171c7f1b1ae3709a9204a.webp",
+    "bytes": 17878,
+    "at": "2026-12-15"
   },
   "a-honore-daumier": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Honore_Daumier-Nadar.jpg/330px-Honore_Daumier-Nadar.jpg",
@@ -12987,6 +13496,12 @@
     "bytes": 22356,
     "at": "2026-12-06"
   },
+  "a-jacobus-ludovicus-cornet": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Zelfportret_van_Jacobus_Ludovicus_Cornet.jpg/330px-Zelfportret_van_Jacobus_Ludovicus_Cornet.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5a48eba70702c73342e6188bb9aa5eab17fa2fdfd7165645647ce1c8837ed393.webp",
+    "bytes": 11862,
+    "at": "2026-12-15"
+  },
   "a-jacobus-mancadan": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Mancadan_goats_in_mountainous_landscape.jpg/1280px-Mancadan_goats_in_mountainous_landscape.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b0cc239af3cfacafc8568588e96eb358ac5e832b69c7c3d9d71000cd97fdb140.webp",
@@ -13275,6 +13790,12 @@
     "bytes": 14966,
     "at": "2026-12-11"
   },
+  "a-james-barton-longacre": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Longacre_self_portrait_1845.jpg/330px-Longacre_self_portrait_1845.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/52e75267f6b2687f4cbadf25a1cf4311ffe13e6c4bee14c204e0781e9c967062.webp",
+    "bytes": 8992,
+    "at": "2026-12-15"
+  },
   "a-james-barton-longacre-11-aug-1794-1-jan-1869": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-NPG_77_293&max=500",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7abcf04f973307677761f831f8220737cae25e78e1879b063515bb126cdeffa1.webp",
@@ -13328,6 +13849,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5c14325ce5183495bc51ab0f6fb1fb3f8409b2d15065cf69b18672bc5efeb43f.webp",
     "bytes": 10312,
     "at": "2026-12-03"
+  },
+  "a-james-gibbs": {
+    "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Frs.cms.hu-berlin.de%2Fikb_mediathek%2Fpages%2Fdownload.php%3Fref%3D1840&type=IMAGE",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/edb2ec6631872c1230a0f203f63a2f30cd80e43dfa93f98c3fbd5c8554912f35.webp",
+    "bytes": 10706,
+    "at": "2026-12-15"
   },
   "a-james-gillray": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Jamesgillrayportrait.jpg/330px-Jamesgillrayportrait.jpg",
@@ -13706,8 +14233,9 @@
   },
   "a-jan-miel": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Portrait_of_Jan_Miel.tiff/330px-Portrait_of_Jan_Miel.tiff.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/27fe42f96c0a9565dbcd0bffd64c317a71a3d2e430732c71e79d05568406dc4f.webp",
+    "bytes": 7954,
+    "at": "2026-12-15"
   },
   "a-jan-miense-molenaer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Jan_Miense_Molenaer_-_self_portrait_1640.jpg/330px-Jan_Miense_Molenaer_-_self_portrait_1640.jpg",
@@ -14206,6 +14734,12 @@
     "bytes": 3524,
     "at": "2026-12-12"
   },
+  "a-jean-charles-krafft": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/JF_face.jpg/330px-JF_face.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d9fb11b395feadbf74eb729cda89c12602aa49cf4d35625a7d5df988af95f9d3.webp",
+    "bytes": 14606,
+    "at": "2026-12-15"
+  },
   "a-jean-christophe-alexandre": {
     "src": "https://images.metmuseum.org/CRDImages/ad/web-large/APS6809.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b03ed0fe1de7174773a46c302a2bc24e811552c0ce7ee24cfed41883c2956d62.webp",
@@ -14411,9 +14945,10 @@
     "at": "2026-12-10"
   },
   "a-jean-louis-voille": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Anna_Stroganova_by_Voille_%28c._1790%2C_Pushkin_museum%29_FRAME.jpg/500px-Anna_Stroganova_by_Voille_%28c._1790%2C_Pushkin_museum%29_FRAME.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a51a4de4b31ae7d341434468afc446ec16e9dda217d3ccab4046d4a934d70bc3.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/730af1c7a55cddfef1ec03f3d1c1036e4f9c98b2d5a83c753d6c3ea14b5812fa.webp",
+    "bytes": 7710,
+    "at": "2026-12-15"
   },
   "a-jean-malouel": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/La_Grande_Piet%C3%A0_ronde_-_attribu%C3%A9_%C3%A0_Jean_Malouel_-_Mus%C3%A9e_du_Louvre_Peintures_MI_692.jpg/1280px-La_Grande_Piet%C3%A0_ronde_-_attribu%C3%A9_%C3%A0_Jean_Malouel_-_Mus%C3%A9e_du_Louvre_Peintures_MI_692.jpg",
@@ -14461,6 +14996,12 @@
     "src": "https://www.artic.edu/iiif/2/d80c1fcb-0880-d345-6d45-a9b1c7799199/full/400,/0/default.jpg",
     "fail": "2026-12-12",
     "error": "HTTP Error 403: Forbidden"
+  },
+  "a-jean-pierre-dantan": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Alexis-Joseph_Perignon_-_Jean-Pierre_Dantan_%281800-1869%29%2C_sculpteur%2C_modelant_le_buste_de_P%C3%A9rignon%2C_en_1848_-_P940_-_Mus%C3%A9e_Carnavalet.jpg/330px-Alexis-Joseph_Perignon_-_Jean-Pierre_Dantan_%281800-1869%29%2C_sculpteur%2C_modelant_le_buste_de_P%C3%A9rignon%2C_en_1848_-_P940_-_Mus%C3%A9e_Carnavalet.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/76e93bf65b94c044b01fe22775417a2545d92700253800708bd85f7056c92a86.webp",
+    "bytes": 8724,
+    "at": "2026-12-15"
   },
   "a-jean-pierre-saint-ours": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Copie_d%27apr%C3%A8s_l%27autoportrait_de_Jean-Pierre_Saint-Ours_de_la_Soci%C3%A9t%C3%A9_des_Arts_de_Gen%C3%A8ve_%28recto%29.jpg/330px-Copie_d%27apr%C3%A8s_l%27autoportrait_de_Jean-Pierre_Saint-Ours_de_la_Soci%C3%A9t%C3%A9_des_Arts_de_Gen%C3%A8ve_%28recto%29.jpg",
@@ -14630,6 +15171,12 @@
     "bytes": 16758,
     "at": "2026-12-12"
   },
+  "a-jessie-tarbox-beals": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Jessie_Tarbox_Beals_with_camera_Schlesinger_Library.jpg/330px-Jessie_Tarbox_Beals_with_camera_Schlesinger_Library.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/70f54b88c2b834e38a32a1ecb4944ebe688ae6f5883150579ecb38efd60c296c.webp",
+    "bytes": 10518,
+    "at": "2026-12-15"
+  },
   "a-jiang-song": {
     "src": "https://images.metmuseum.org/CRDImages/as/web-large/DP-44706-002.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/634d5e837adc97758040cbb083e177c7859720e78d38fb4e8f349864b101a440.webp",
@@ -14749,6 +15296,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/fca444240c7a7ef9ee48ca4d348de1bf8ac383e7db4e2a5084b304d2043f1525.webp",
     "bytes": 5742,
     "at": "2026-12-12"
+  },
+  "a-joel-tanner-hart": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/MugnierClayStatueCanalB.jpg/1280px-MugnierClayStatueCanalB.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ff989e77b1bf65056af220ed81a9be4cfd0e8ba8c145e43fe2d7c869e447ac8a.webp",
+    "bytes": 9474,
+    "at": "2026-12-15"
   },
   "a-johan-baptist-govaerts": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Johan_Baptist_Govaerts_-_Still_life_of_flowers_and_a_bird%27s_nest_on_a_stone_ledge.jpg/1280px-Johan_Baptist_Govaerts_-_Still_life_of_flowers_and_a_bird%27s_nest_on_a_stone_ledge.jpg",
@@ -15175,6 +15728,12 @@
     "bytes": 10696,
     "at": "2026-12-12"
   },
+  "a-john-chester-buttre": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Self_portrait_LCCN2003666384_%28cropped%29.jpg/330px-Self_portrait_LCCN2003666384_%28cropped%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/37301c1f98b556179577a58f0e1a0c6400dc3641cdb29bf6df7fc46e4f6596a2.webp",
+    "bytes": 11612,
+    "at": "2026-12-15"
+  },
   "a-john-christian-schetky": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/John_Christian_Schetky.jpg/330px-John_Christian_Schetky.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/82bf84471872c24b001d476a19183a9520e4bc256fb373823c317d829d5c8501.webp",
@@ -15211,11 +15770,23 @@
     "bytes": 6832,
     "at": "2026-12-03"
   },
+  "a-john-decker": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Leopold_von_der_Decken.JPG/330px-Leopold_von_der_Decken.JPG",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/cf377c56d80bcb896b0a74391d6c0139b53d64be1218546ac2abe5d8371e674d.webp",
+    "bytes": 5638,
+    "at": "2026-12-15"
+  },
   "a-john-dillwyn-llewelyn": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Johndillwyn_thoughful.jpg/330px-Johndillwyn_thoughful.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/fab9c873bdc0aa65d6604bffb8abe5a99f97b388a1214bb02bdb203a639c73b6.webp",
     "bytes": 10618,
     "at": "2026-12-06"
+  },
+  "a-john-downman": {
+    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP820961.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/46d3cad39c9ee77716e88244647dad1349c4711a622c654394e5622e333d9489.webp",
+    "bytes": 8558,
+    "at": "2026-12-15"
   },
   "a-john-durand": {
     "src": "https://api.nga.gov/iiif/71bff401-25ab-4643-b01e-33970c81f063/full/!600,600/0/default.jpg",
@@ -15277,6 +15848,12 @@
     "bytes": 3384,
     "at": "2026-12-05"
   },
+  "a-john-frazee": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Self-portrait_by_John_Frazee%2C_1827%2C_plaster%2C_from_the_National_Portrait_Gallery_-_NPG-8200334A_1.jpg/330px-Self-portrait_by_John_Frazee%2C_1827%2C_plaster%2C_from_the_National_Portrait_Gallery_-_NPG-8200334A_1.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c2b855c2aecb3cdaf12aac55e899e2ecf08f3e47f6d9213903584e0295b4cf30.webp",
+    "bytes": 4556,
+    "at": "2026-12-15"
+  },
   "a-john-frederick-herring-sr": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/J_F_Herring.jpg/330px-J_F_Herring.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9b0dbe084833be30cfefab4472c8a91aec51dc9da2c4f84ca67ec3ed6a58a844.webp",
@@ -15297,8 +15874,9 @@
   },
   "a-john-gadsby-chapman": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/1263_-_Chapman_J-G_01_%28cropped%29.jpg/330px-1263_-_Chapman_J-G_01_%28cropped%29.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a6c178437c0056d208fc380235c69a9d98499628ce8995fd1c3f812f4d50774e.webp",
+    "bytes": 13170,
+    "at": "2026-12-15"
   },
   "a-john-george-brown": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/John_George_Brown_-_Self-portrait_%281908%29.jpg/330px-John_George_Brown_-_Self-portrait_%281908%29.jpg",
@@ -15445,9 +16023,10 @@
     "at": "2026-12-08"
   },
   "a-john-l-harding": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/John_L_Harding_-_Portrait_of_Capt._Charles_J._Bunker_-_26.25_-_Indianapolis_Museum_of_Art.jpg/500px-John_L_Harding_-_Portrait_of_Capt._Charles_J._Bunker_-_26.25_-_Indianapolis_Museum_of_Art.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/213d3d85bf033051b790ea26cb231df342378b5abdbb0fddf19b0ad8718b947d.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/653d9b7c8cba0709974e26ed6d64a95b68da83393ce02371f350f8ba1974ec95.webp",
+    "bytes": 3890,
+    "at": "2026-12-15"
   },
   "a-john-la-farge": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Portrait_of_John_LaFarge.jpg/330px-Portrait_of_John_LaFarge.jpg",
@@ -15460,6 +16039,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f1010577bfb2643731a17fbf24d1f4ea49c8c488faad4970695d08f3c87c5a79.webp",
     "bytes": 4180,
     "at": "2026-12-03"
+  },
+  "a-john-leech": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/JohnLeechHimself.jpg/330px-JohnLeechHimself.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/eb8d2d9ded49de7715feb5582219726fa88481f9563099430394642398649fab.webp",
+    "bytes": 15746,
+    "at": "2026-12-15"
   },
   "a-john-linnell": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/John_Linnell_by_John_Linnell.jpg/330px-John_Linnell_by_John_Linnell.jpg",
@@ -15539,6 +16124,12 @@
     "bytes": 13320,
     "at": "2026-12-03"
   },
+  "a-john-plumbe-jr": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/1846_SelfPortrait_detail_byJohnPlumbe.png/330px-1846_SelfPortrait_detail_byJohnPlumbe.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/116ffbf52740c51341b64054e519f9a28f9b443b802981cf2167fa3951bc7ca6.webp",
+    "bytes": 11306,
+    "at": "2026-12-15"
+  },
   "a-john-plumbe-jr-13-jul-1809-28-may-1857": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-NPG_78_84_MPatterson-000001&max=500",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/849bddc087aa653b81d620ae9156b0f16b3d21d9fb4f130fe03409b77d54af57.webp",
@@ -15591,6 +16182,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/454c3397751c0e42fe78cc340fc68d526b358b124ee67a6bb3a274829609e726.webp",
     "bytes": 5812,
     "at": "2026-12-11"
+  },
+  "a-john-rubens-smith": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/John_Rubens_Smith_self-portrait_ca._1817.jpg/330px-John_Rubens_Smith_self-portrait_ca._1817.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c099ca61faeb0082ec12a132befeeda77ffebb5c75ad6051d181865b96a8ddeb.webp",
+    "bytes": 5746,
+    "at": "2026-12-15"
   },
   "a-john-ruskin": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/John_Ruskin_1863.jpg/330px-John_Ruskin_1863.jpg",
@@ -15663,6 +16260,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6d9bab48f4750e5b268fdcd98b28ee96190e2e60b6d13393535d63f401608c9d.webp",
     "bytes": 13394,
     "at": "2026-12-10"
+  },
+  "a-john-tenniel": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/John_Tenniel.png/330px-John_Tenniel.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3fbb50951b389df3c9059eace797e2141b9ed3743323671b221ba0bc66414b62.webp",
+    "bytes": 11900,
+    "at": "2026-12-15"
   },
   "a-john-thomson": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/John_Thomson_%28cropped_from_Two_Manchu_soldiers_with_John_Thomson._Wellcome_L0056003%29.jpg/330px-John_Thomson_%28cropped_from_Two_Manchu_soldiers_with_John_Thomson._Wellcome_L0056003%29.jpg",
@@ -15784,6 +16387,12 @@
     "bytes": 13716,
     "at": "2026-12-14"
   },
+  "a-jonas-lie": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Jonas_Lie_painter.jpg/330px-Jonas_Lie_painter.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/787744faf575a27861aa5cbbe315009710ee2158cb3ddbfc6c957c2762519271.webp",
+    "bytes": 3854,
+    "at": "2026-12-15"
+  },
   "a-jonas-welch-holman": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Jonas_Welch_Holman_-_Woman_with_a_Book_-_1946.393_-_Art_Institute_of_Chicago.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/2ee86ce5edda9e30b50fe87ec8b3b764add77b0b94338b62ed5f15523556837e.webp",
@@ -15879,6 +16488,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b45d4e9d8c99ae733ee466c322b9779503b52a2639129773c89b433d9c353aa6.webp",
     "bytes": 12304,
     "at": "2026-12-03"
+  },
+  "a-jose-maria-mora": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Jose_Maria_Mora.jpg/330px-Jose_Maria_Mora.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c267a57487bca0a3cdac276f763fd8f709e816737ae278f5caf24be49ca6d3ba.webp",
+    "bytes": 11114,
+    "at": "2026-12-15"
   },
   "a-josef-abel": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Abel%2C_Joseph_-_Self-Portrait_in_the_Studio_crop.jpg/330px-Abel%2C_Joseph_-_Self-Portrait_in_the_Studio_crop.jpg",
@@ -16054,9 +16669,10 @@
     "at": "2026-12-01"
   },
   "a-joseph-nickolls": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Joseph_Nickolls_-_The_Thames_at_Westminster_Abbey_-_BF.1986.11_-_Museum_of_Fine_Arts.jpg/500px-Joseph_Nickolls_-_The_Thames_at_Westminster_Abbey_-_BF.1986.11_-_Museum_of_Fine_Arts.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c12f8ed59149e5711786d17833ad15a18e635f4b3ded97ac7b3f99ddf20d7540.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e5ffe11ba34a65334ab745baf90923ff3650a88fea59cbd66d3f135a4bbb8323.webp",
+    "bytes": 7972,
+    "at": "2026-12-15"
   },
   "a-joseph-nigg": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Anonymous_-_Bildnis_Joseph_Nigg_-_3595_-_Kunsthistorisches_Museum.jpg/330px-Anonymous_-_Bildnis_Joseph_Nigg_-_3595_-_Kunsthistorisches_Museum.jpg",
@@ -16136,6 +16752,12 @@
     "bytes": 7990,
     "at": "2026-12-09"
   },
+  "a-joseph-von-fuhrich": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Joseph_von_Fuehrich.jpg/330px-Joseph_von_Fuehrich.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a645a845af1a511553aa2fa0540ab8feceb98564476be209f0fe8137b5b88674.webp",
+    "bytes": 15276,
+    "at": "2026-12-15"
+  },
   "a-joseph-whiting-stock": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Mary_Jane_Smith_-_Joseph_Whiting_Stock.png/1280px-Mary_Jane_Smith_-_Joseph_Whiting_Stock.png",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6647bd333ce372837e871b609e193bf5b681793d59c537018f79ebe1adfa8246.webp",
@@ -16159,6 +16781,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1ea25950928fe3f28c65781fe206d6f8dfd6cd48c9808cbd14680858da43cb8f.webp",
     "bytes": 6670,
     "at": "2026-12-01"
+  },
+  "a-joshua-cristall": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Joshua_Cristall_-_Latona_and_the_Lycian_Peasants_-_96.1210_-_Museum_of_Fine_Arts.jpg/500px-Joshua_Cristall_-_Latona_and_the_Lycian_Peasants_-_96.1210_-_Museum_of_Fine_Arts.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/56d218129658da15d850947300e24488ac432ec72ebf9384f473599febf9a6db.webp",
+    "bytes": 18470,
+    "at": "2026-12-15"
   },
   "a-joshua-johnson": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Joshua_Johnson_-_Mrs._Andrew_Bedford_Bankson_and_Son%2C_Gunning_Bedford_Bankson_-_1998.315_-_Art_Institute_of_Chicago.jpg/500px-Joshua_Johnson_-_Mrs._Andrew_Bedford_Bankson_and_Son%2C_Gunning_Bedford_Bankson_-_1998.315_-_Art_Institute_of_Chicago.jpg",
@@ -16368,6 +16996,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c0381e42be88bd20a0fc0818e9273ff32ce30470e4268db5ac880d99bd373531.webp",
     "bytes": 9886,
     "at": "2026-12-05"
+  },
+  "a-jules-dalou": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Dalou_dans_son_atelier.jpg/330px-Dalou_dans_son_atelier.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d9efaf10da202542608a15d611f2bde113011dfbfdcc589a7488393f4c7e4e5b.webp",
+    "bytes": 16272,
+    "at": "2026-12-15"
   },
   "a-jules-dupre": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Jules_Dupr%C3%A9_autoportrait.jpg/330px-Jules_Dupr%C3%A9_autoportrait.jpg",
@@ -16731,8 +17365,9 @@
   },
   "a-karel-van-der-pluym": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Karel_van_der_Pluym_-_Old_Man_Holding_a_Pair_of_Spectacles_-_WGA17984.jpg/330px-Karel_van_der_Pluym_-_Old_Man_Holding_a_Pair_of_Spectacles_-_WGA17984.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e7788156a49ac133eed6af80391148a985456a7e23bd68b20755f745afaefdb0.webp",
+    "bytes": 7384,
+    "at": "2026-12-15"
   },
   "a-karel-van-mander-iii": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Kunstneren_med_sin_familie.jpg/330px-Kunstneren_med_sin_familie.jpg",
@@ -17093,8 +17728,9 @@
   },
   "a-koikawa-harumasa": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Hanging_scroll%2C_painting_%28BM_1992%2C0625%2C0.1_1%29.jpg/330px-Hanging_scroll%2C_painting_%28BM_1992%2C0625%2C0.1_1%29.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/89c3c2342b3c0614975d4728d5bc15867ed52515a640c53784b32791abc1eade.webp",
+    "bytes": 8374,
+    "at": "2026-12-15"
   },
   "a-kolman-helmschmid": {
     "src": "https://images.metmuseum.org/CRDImages/aa/web-large/DP-22969-001.jpg",
@@ -17448,6 +18084,12 @@
     "bytes": 5978,
     "at": "2026-12-03"
   },
+  "a-leon-joseph-florentin-bonnat": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/L%C3%A9on_Bonnat_-_Autoportrait.jpg/330px-L%C3%A9on_Bonnat_-_Autoportrait.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/28407a4a61190e952b1894410f1cb145b52a771c1f35021b2b918a920ad04755.webp",
+    "bytes": 8996,
+    "at": "2026-12-15"
+  },
   "a-leon-marcotte": {
     "src": "https://images.metmuseum.org/CRDImages/ad/web-large/98777.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/369900a0fab9dc93472046d3c73eb1bde12ab24a08721db51d534b874cfc1aca.webp",
@@ -17543,6 +18185,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9347240097cd93e488fa6ec885108ac79870351947485f186f9e80d261384cac.webp",
     "bytes": 4068,
     "at": "2026-12-06"
+  },
+  "a-lewis-wickes-hine": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Lewis_Hine_selfportrait.jpg/330px-Lewis_Hine_selfportrait.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/01be87d903084da7675d0be4f25f05ed471047602dcaaeffe883809e573243de.webp",
+    "bytes": 12466,
+    "at": "2026-12-15"
   },
   "a-lewis-wickes-hine-american-1874-1940": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2011_165_11&max=500",
@@ -17732,8 +18380,9 @@
   },
   "a-lodovico-carracci": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Emilian_School%2C_17th-century_-_Portrait_of_Ludovico_Carracci.jpg/330px-Emilian_School%2C_17th-century_-_Portrait_of_Ludovico_Carracci.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6181033508b332f7c5b58799bbffc264e0e767bb0193d801509ad7e214144ca1.webp",
+    "bytes": 7058,
+    "at": "2026-12-15"
   },
   "a-loewy-et-puiseux": {
     "src": "https://api.nga.gov/iiif/e647397f-9760-44b2-a371-845c3c7e3f5b/full/!600,600/0/default.jpg",
@@ -18005,6 +18654,12 @@
     "bytes": 10052,
     "at": "2026-12-12"
   },
+  "a-louis-maurer": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Louis_Maurer_before1900.jpg/330px-Louis_Maurer_before1900.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6bb2c53d9fc9b1e3e6e53471e62fb997ba28e1a5cb553c2d76925a296c2ad92f.webp",
+    "bytes": 11224,
+    "at": "2026-12-15"
+  },
   "a-louis-maurice-boutet-de-monvel": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Louis-Maurice_Boutet_de_Monvel_-_photo_atelier_Nadar.jpg/330px-Louis-Maurice_Boutet_de_Monvel_-_photo_atelier_Nadar.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4563c649bbf6bc5228188ec9549e7b9f283d81f2f62cbb939cc73fadf907fdf8.webp",
@@ -18249,6 +18904,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c38fd6a14be2ec8aa0f5aa0eb81ef87819649b1bc5ff90cd414deddf17f9d4cb.webp",
     "bytes": 16362,
     "at": "2026-12-12"
+  },
+  "a-ludger-tom-ring-the-younger": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Self_portrait%2C_by_Ludger_Tom_Ring_the_Younger.jpg/330px-Self_portrait%2C_by_Ludger_Tom_Ring_the_Younger.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bbfe7c301b2a901164996ff02c6eaf2313d8225e8d8f9e7562e16c8a45d5e663.webp",
+    "bytes": 7866,
+    "at": "2026-12-15"
   },
   "a-ludolf-bakhuizen": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Zelfportret_Bakhuizen.jpg/330px-Zelfportret_Bakhuizen.jpg",
@@ -18507,6 +19168,12 @@
     "bytes": 7372,
     "at": "2026-12-07"
   },
+  "a-manuel-joachim-de-franca": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Manuel_Joachim_de_Franca%2C_American_%28born_Portugal%29_-_Portrait_of_Matthew_Huizinga_Messchert_-_Google_Art_Project.jpg/1280px-Manuel_Joachim_de_Franca%2C_American_%28born_Portugal%29_-_Portrait_of_Matthew_Huizinga_Messchert_-_Google_Art_Project.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/52647426a13a2dcf223c6904f96cb6d46d6524b9cb3d0947864441fe67e048f1.webp",
+    "bytes": 9512,
+    "at": "2026-12-15"
+  },
   "a-marcantonio-franceschini": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Franceschini_Marcantonio.jpg/330px-Franceschini_Marcantonio.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bc3380d3fa3dcce1b48439b588e5f1884be53ad116a08bab03e6e42be8d7a4ca.webp",
@@ -18579,6 +19246,12 @@
     "bytes": 12638,
     "at": "2026-12-12"
   },
+  "a-marcus-aurelius-root": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Marcus_Aurelius_Root.jpg/330px-Marcus_Aurelius_Root.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3f53e383398ae750f7c8b453dfc3cce8903dc6632a43ee14e4394f3561f77494.webp",
+    "bytes": 9122,
+    "at": "2026-12-15"
+  },
   "a-marcus-gheeraerts-the-younger": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Wenceslas_Hollar_-_Mark_Gheeraerts.jpg/330px-Wenceslas_Hollar_-_Mark_Gheeraerts.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8d0547b76b9c0e88b8f6a44cc519b2f6d663c2b4d92a2c697445181cf9d65356.webp",
@@ -18644,6 +19317,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7ebe27ccb317add3251115ce350c11777e4c293479c84269e902b7e7d17f7eb2.webp",
     "bytes": 7756,
     "at": "2026-12-01"
+  },
+  "a-marie-alexandre-alophe": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Self-portrait-by-Alexandre-Menut-Alophe.jpg/330px-Self-portrait-by-Alexandre-Menut-Alophe.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/0842e1cb4ce0908d4d82ffe40c406e09f02513cc4e628421d9e095369eac1249.webp",
+    "bytes": 16910,
+    "at": "2026-12-15"
   },
   "a-marie-antoinette-marcotte": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Marcotte_Marie_Antoinette_%28c_1904%29.jpg/330px-Marcotte_Marie_Antoinette_%28c_1904%29.jpg",
@@ -18716,6 +19395,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ad9aa0cc75c0e08c33fa63d74e39fbbd19f68099a416794777bc0c26cb3aff74.webp",
     "bytes": 19672,
     "at": "2026-12-03"
+  },
+  "a-marius-de-zayas": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/DeZayas.jpg/330px-DeZayas.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bd9ec5114441251c4a28d69175bc6db47fa04cb980f7f66bb728e5fd2498ae2f.webp",
+    "bytes": 6150,
+    "at": "2026-12-15"
   },
   "a-mark-gertler": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Mark_Gertler_from_NPG_%28cropped%29.jpg/330px-Mark_Gertler_from_NPG_%28cropped%29.jpg",
@@ -19441,6 +20126,12 @@
     "bytes": 6048,
     "at": "2026-12-01"
   },
+  "a-matsumura-keibun": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Quail_Feeding_Amidst_Susuki_and_Kikyo_by_Matsumura_Keibun_-_BMA.jpg/330px-Quail_Feeding_Amidst_Susuki_and_Kikyo_by_Matsumura_Keibun_-_BMA.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d352c829de46447666fd7bb59f128bdd6135c0ff9737c4f126560e424a8b1bae.webp",
+    "bytes": 7740,
+    "at": "2026-12-15"
+  },
   "a-matteo-de-pasti": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Matteo_Pasti.jpg/330px-Matteo_Pasti.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/59aa14f9ac3b9bc4476001a4dcc70e89fc38df8b322371a88d6d8fcbe515a49e.webp",
@@ -19561,6 +20252,12 @@
     "bytes": 6646,
     "at": "2026-12-01"
   },
+  "a-max-kalish": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Man_of_Steel_by_Max_Kalish_1933_Smithsonian.jpg/330px-Man_of_Steel_by_Max_Kalish_1933_Smithsonian.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7ec605ae50386a46cd653b7ba6a708b9b652a03b90997034270756700302ec94.webp",
+    "bytes": 4838,
+    "at": "2026-12-15"
+  },
   "a-max-klinger": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Max_Klinger_by_Nicola_Perscheid_c1900.jpg/330px-Max_Klinger_by_Nicola_Perscheid_c1900.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/528b4537640d00baab704968ad6a77f44fc7ac51d7289772254862b17094dcb0.webp",
@@ -19572,6 +20269,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/86db887b4f7df777d5af84167ff93fe2aaec37b4debf9d105e31576a7a348cd5.webp",
     "bytes": 7770,
     "at": "2026-12-11"
+  },
+  "a-max-rosenthal": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Max_Rosenthal_%28drawing%29.tif/330px-Max_Rosenthal_%28drawing%29.tif.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b30c2c37596074ff6a8fe974d9195da49f46e5351eedba83ac0484f2f6f5c4a2.webp",
+    "bytes": 7056,
+    "at": "2026-12-15"
   },
   "a-max-schmidt": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Max_Schmidt.jpg/1280px-Max_Schmidt.jpg",
@@ -19638,6 +20341,12 @@
     "bytes": 4466,
     "at": "2026-12-03"
   },
+  "a-medardo-rosso": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Medardo_Rosso_%281890%29.jpg/330px-Medardo_Rosso_%281890%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/46f7e2b085682a9783c0059d872ef2e26cb13d979fe5d3e4b7619de3b8ca5842.webp",
+    "bytes": 9356,
+    "at": "2026-12-15"
+  },
   "a-mei-qing": {
     "src": "https://openaccess-cdn.clevelandart.org/1979.50/1979.50_web.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/98d081d5a294984745166f412cc1deee69971f9b03690eaa2ba06d87d5df6c97.webp",
@@ -19662,9 +20371,10 @@
     "error": "HTTP Error 403: Forbidden"
   },
   "a-meister-von-sierentz": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Saint_Georg_%E2%80%93_Master_of_Sierentz.jpg/500px-Saint_Georg_%E2%80%93_Master_of_Sierentz.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/68db1661f5ee6620105aca15afcdb0f6bb45d6b2fd932c5cb777673237b04345.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/cc8682492e658cc6b45c31f6aa5221d94e0ffc017477b5ad3209f244e9cb7423.webp",
+    "bytes": 16368,
+    "at": "2026-12-15"
   },
   "a-melchior-d-hondecoeter": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Portrait_of_Melchior_d%27Hondecoeter_2.jpg/330px-Portrait_of_Melchior_d%27Hondecoeter_2.jpg",
@@ -19683,6 +20393,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/dd5d4dac8d8d468bc3f78939544c7394768da8b96c90ef3c43be7a695139fc8c.webp",
     "bytes": 9730,
     "at": "2026-12-12"
+  },
+  "a-menzies-dickson": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Fijian_Chiefs_%26_Dwarf%2C_photograph_by_Menzies_Dickson.jpg/1280px-Fijian_Chiefs_%26_Dwarf%2C_photograph_by_Menzies_Dickson.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7bcb23146e4b8b1255a0bcd307a1ac5b8eb160c48f8813f4972e8064e736b124.webp",
+    "bytes": 7230,
+    "at": "2026-12-15"
   },
   "a-mercedes-benz": {
     "src": "https://api.europeana.eu/thumbnail/v2/url.json?uri=https%3A%2F%2Fwww.searchculture.gr%2Faggregator%2Fthumbnails%2Fedm-record%2FDigNoesis%2F000191-02133&type=IMAGE",
@@ -19794,8 +20510,9 @@
   },
   "a-michele-da-verona": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Verona_Madonna%26Child.jpg/330px-Verona_Madonna%26Child.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/162e7d665d265d94d3edc2dc277dee037080617ef359c6969a57875ffeb880e7.webp",
+    "bytes": 18384,
+    "at": "2026-12-15"
   },
   "a-michele-giambono": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/San_Trovaso_%28Venice%29_-_San_Cris%C3%B3gono_a_caballo_-_Michele_Giambono.jpg/330px-San_Trovaso_%28Venice%29_-_San_Cris%C3%B3gono_a_caballo_-_Michele_Giambono.jpg",
@@ -19919,8 +20636,9 @@
   },
   "a-mir-sayyid-ali": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Mir_Sayyid_Ali_autoportrait.jpg/330px-Mir_Sayyid_Ali_autoportrait.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bd370ffcfdf213c78b124d297b1632b8b98c2e200012332eb5954709d6ca8a4a.webp",
+    "bytes": 13678,
+    "at": "2026-12-15"
   },
   "a-miyagawa-choshun": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/MET_DP-12232-115.jpg/330px-MET_DP-12232-115.jpg",
@@ -20011,6 +20729,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/aa34a9db6fca15e3f12f055bb213467e969c1462259492679776a089e24fc82f.webp",
     "bytes": 13166,
     "at": "2026-12-08"
+  },
+  "a-mortimer-menpes": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Mortimer_Menpes%2C_Self-Portrait%2C_1916-1917%2C_NGA_70353.jpg/330px-Mortimer_Menpes%2C_Self-Portrait%2C_1916-1917%2C_NGA_70353.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9417c868d8fab35b8116ac64dd76987d07135ff5853df485c0b86874994ab73f.webp",
+    "bytes": 12302,
+    "at": "2026-12-15"
   },
   "a-morton-livingston-schamberg": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Schamberg_selbstportrait_600.jpg/330px-Schamberg_selbstportrait_600.jpg",
@@ -20115,9 +20839,10 @@
     "at": "2026-12-01"
   },
   "a-nakabayashi-chikkei": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Scholars_Enjoying_Tea_LACMA_AC1994.146.1_%282_of_2%29.jpg/500px-Scholars_Enjoying_Tea_LACMA_AC1994.146.1_%282_of_2%29.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ea9f49b2bad64fdc92d7868c816af044a2a3f4179663d94884e9fc76a025f656.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b77ff7d914e59cf1f26a37d790980da4b7cd5a471e072b96267df9f2fbc6a909.webp",
+    "bytes": 10252,
+    "at": "2026-12-15"
   },
   "a-nakabayashi-chikuto": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Landscape_and_calligraphy_by_Nakabayashi_Chikuto_from_an_album_of_six_landscapes%2C_1820%2C_Honolulu_Museum_of_Art.jpg/1280px-Landscape_and_calligraphy_by_Nakabayashi_Chikuto_from_an_album_of_six_landscapes%2C_1820%2C_Honolulu_Museum_of_Art.jpg",
@@ -20130,6 +20855,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4e15471432128eef70f9fdb8ffcd51e298e8822edcd667613627c12b6c4ebc38.webp",
     "bytes": 8508,
     "at": "2026-12-12"
+  },
+  "a-napoleon-sarony": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Napoleon_Sarony_%28self-portrait%29.jpg/330px-Napoleon_Sarony_%28self-portrait%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bc052b943d224bbbae8a2929cb950bb2d336c74b7bc51e7bbe6eb35affca9f2e.webp",
+    "bytes": 8666,
+    "at": "2026-12-15"
   },
   "a-napoleon-sarony-9-mar-1821-9-nov-1896": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-NPG_82_152&max=500",
@@ -20564,9 +21295,10 @@
     "at": "2026-12-03"
   },
   "a-nicolas-rodriguez-juarez": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Holy_Family_%28La_sagrada_familia%29_LACMA_M.2008.118.jpg/500px-The_Holy_Family_%28La_sagrada_familia%29_LACMA_M.2008.118.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/113192a87d5f9701a087359d8d96676fcb41d336f4ba3aeb00f548b9e488766d.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f9e46546d686fa1606f6ce37078bd73ada2befe21e9f3bd1df751acdcfa1e21d.webp",
+    "bytes": 7096,
+    "at": "2026-12-15"
   },
   "a-nicolas-tournier": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Augustins_-_Le_portement_de_la_croix_-_Nicolas_Tournier.jpg/1280px-Augustins_-_Le_portement_de_la_croix_-_Nicolas_Tournier.jpg",
@@ -20873,6 +21605,12 @@
     "bytes": 19842,
     "at": "2026-12-02"
   },
+  "a-ole-peter-hansen-balling": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ole_Peter_Hansen_Balling_-_Grant_and_His_Generals_-_Google_Art_Project.jpg/1280px-Ole_Peter_Hansen_Balling_-_Grant_and_His_Generals_-_Google_Art_Project.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6247a3d27c3d167c50b11bfad7eeb4350fd85c41a1659ab1bba3f0a6a540b289.webp",
+    "bytes": 13388,
+    "at": "2026-12-15"
+  },
   "a-olga-rozanova": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Rozanova.jpg/330px-Rozanova.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/347aa6533e1c70f9e3f15377ec55e7a99ca6ae8f4911665a357b3b5a7a98a34f.webp",
@@ -20927,6 +21665,12 @@
     "bytes": 9534,
     "at": "2026-12-03"
   },
+  "a-orlando-scott-goff": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Orlando_Scott_Goff_1907_-_funeral_card_of_1916.jpg/330px-Orlando_Scott_Goff_1907_-_funeral_card_of_1916.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/fce1862466ea4700e2159bf380fa9ec9595f05a2dcfe75f3e858ea38adf557f8.webp",
+    "bytes": 6136,
+    "at": "2026-12-15"
+  },
   "a-orsola-maddalena-caccia": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Fruit_and_Flowers_-_MET_DP-19715-001.jpg/330px-Fruit_and_Flowers_-_MET_DP-19715-001.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f9e7bc648f8ffddc34f268c94549d24968659e88687f7b73926984f8d3cf2f13.webp",
@@ -20939,11 +21683,23 @@
     "bytes": 16292,
     "at": "2026-12-04"
   },
+  "a-oscar-bluemner": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Self-Portrait_%28Bluemner%29.jpg/330px-Self-Portrait_%28Bluemner%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b395a6caf79163f852a7a8f45ad1316f21d0de8f808630601bcf9213bf04f99e.webp",
+    "bytes": 14252,
+    "at": "2026-12-15"
+  },
   "a-oscar-bluemner-american-b-prenzlau-germany-18671938": {
     "src": "https://ids.si.edu/ids/deliveryService?id=HMSG-78.9-000001&max=500",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/af7d78f5f7278d3ec6982a51f84d9b285f82d6f4704d988d490f80bb2a894e82.webp",
     "bytes": 18540,
     "at": "2026-12-03"
+  },
+  "a-oscar-edward-cesare": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Oscar_Cesare.jpg/330px-Oscar_Cesare.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d26fb7688dcf5cbf34cb1cfc1640e416eafd7731c9679fed539dce359dafc145.webp",
+    "bytes": 14492,
+    "at": "2026-12-15"
   },
   "a-oscar-gustav-rejlander": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Rejlander%2C_1873_double_selfportrait.jpeg/330px-Rejlander%2C_1873_double_selfportrait.jpeg",
@@ -21022,6 +21778,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b20bcbd18466f14fb715eacfde5c37699f7d468583fce2719a7d5ea887a51242.webp",
     "bytes": 18512,
     "at": "2026-12-03"
+  },
+  "a-otto-pankok": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Otto_Pankok_gemalt_von_Adalbert_Trillhaase%2C_1920er_Jahre.jpg/330px-Otto_Pankok_gemalt_von_Adalbert_Trillhaase%2C_1920er_Jahre.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/807f346188ff95b08b9c22f1dac5dd272c9b3ad184662ad659b6039a15be4b64.webp",
+    "bytes": 13672,
+    "at": "2026-12-15"
   },
   "a-otto-stark": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Self-Portrait%2C_Otto_Stark_%28American%2C_1859%E2%80%931926%29.jpg/330px-Self-Portrait%2C_Otto_Stark_%28American%2C_1859%E2%80%931926%29.jpg",
@@ -21197,8 +21959,9 @@
   },
   "a-pascal-adolphe-jean-dagnan-bouveret": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Pascal_Dagnan-Bouveret.jpg/330px-Pascal_Dagnan-Bouveret.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9c1d3f7657ec3ef83f4ed232037d722775102b4973a8280b3efc3e18e85b10eb.webp",
+    "bytes": 10338,
+    "at": "2026-12-15"
   },
   "a-pascal-dagnan-bouveret": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Pascal_Dagnan-Bouveret.jpg/330px-Pascal_Dagnan-Bouveret.jpg",
@@ -21325,6 +22088,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/95ad8c5fb404b3c2fe1cc460b327698b677c3846e6aa3beb73f90492ec95094f.webp",
     "bytes": 13560,
     "at": "2026-12-12"
+  },
+  "a-paul-nash": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Paul_Nash_in_1922.jpg/330px-Paul_Nash_in_1922.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/958cc87c59457562e5c7f0037797711c027a3db7e3df33a4021c81e4f2c8b499.webp",
+    "bytes": 3868,
+    "at": "2026-12-15"
   },
   "a-paul-ranson": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Portr%C3%A4t_Paul_Ranson.jpg/330px-Portr%C3%A4t_Paul_Ranson.jpg",
@@ -21769,6 +22538,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d36e20223b78e50aff72665d46518420c1370ac41ec8077d988793264723b531.webp",
     "bytes": 7226,
     "at": "2026-12-01"
+  },
+  "a-philippe-galle": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Portrait_of_Philips_Galle_002.jpg/330px-Portrait_of_Philips_Galle_002.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6bb44c9f6ee36cbc26aea7b8bd2cbe37a581dc1cde9b776e64279417554b38f1.webp",
+    "bytes": 20738,
+    "at": "2026-12-15"
   },
   "a-philippe-jacques-linder": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Philippe-Jacques_Linder_-_Autumn_-_1955.793_-_Clark_Art_Institute.tiff/lossy-page1-1920px-Philippe-Jacques_Linder_-_Autumn_-_1955.793_-_Clark_Art_Institute.tiff.jpg",
@@ -22224,6 +22999,12 @@
     "bytes": 4814,
     "at": "2026-12-03"
   },
+  "a-pieter-tanje": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Pieter_Tanj%C3%A9%2C_by_Pieter_Tanj%C3%A9.jpg/330px-Pieter_Tanj%C3%A9%2C_by_Pieter_Tanj%C3%A9.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/777a6fa0734ec67d311a116a0a68e9a8a420198c905b97bef52215ab1a8931c7.webp",
+    "bytes": 13286,
+    "at": "2026-12-15"
+  },
   "a-pieter-van-bloemen": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Peter_van_Bloemen_-_Riders_Resting_at_a_Military_Encampment.jpg/1280px-Peter_van_Bloemen_-_Riders_Resting_at_a_Military_Encampment.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8e66121b21a92664d01640eb3d5835fd1ee950013264421dc84d30f0abf986d8.webp",
@@ -22365,6 +23146,12 @@
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Pinturicchio_self.jpg/330px-Pinturicchio_self.jpg",
     "fail": "2026-12-11",
     "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+  },
+  "a-pirie-macdonald": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Pirie_MacDonald_1909.jpg/330px-Pirie_MacDonald_1909.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bb4d4b5905e78d9ea4c56c62b39f95980edb3994be4df31fedcd88cdfda73706.webp",
+    "bytes": 11632,
+    "at": "2026-12-15"
   },
   "a-pisanello": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Antonio_marescotti%2C_pisanello.JPG/330px-Antonio_marescotti%2C_pisanello.JPG",
@@ -22703,9 +23490,10 @@
     "at": "2026-12-01"
   },
   "a-ralph-eleaser-whiteside-earl": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Ralph_Eleaser_Whiteside_Earl_-_Portrait_of_Andrew_Jackson_-_B.68.22_-_Museum_of_Fine_Arts.jpg/500px-Ralph_Eleaser_Whiteside_Earl_-_Portrait_of_Andrew_Jackson_-_B.68.22_-_Museum_of_Fine_Arts.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5e011886b17d720aa731a893fde5035395e291a185900eb52932eca0c967dfcf.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/8493252bbbc25a81c45d961f66728b819c1166f686d51fd6b0b8d56b1220fbcd.webp",
+    "bytes": 2970,
+    "at": "2026-12-15"
   },
   "a-ralph-wood-the-younger": {
     "src": "https://images.metmuseum.org/CRDImages/es/web-large/DP-1372-023.jpg",
@@ -22886,6 +23674,12 @@
     "bytes": 16436,
     "at": "2026-12-09"
   },
+  "a-richard-ansdell": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/AnsdellPortrait.JPG/330px-AnsdellPortrait.JPG",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7e0fae178dbfd7139c22180eadd62f49cc670574c6afa3fa7efbcbaf92bca9f8.webp",
+    "bytes": 13480,
+    "at": "2026-12-15"
+  },
   "a-richard-barrett-davis": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Richard_Barrett_Davis_-_George_Mountford%2C_Huntsman_to_the_Quorn%2C_and_W._Derry%2C_Whipper-In%2C_at_John_O%27Gaunt%27s_Gorse%2C_near_Mel..._-_Google_Art_Project.jpg/1280px-Richard_Barrett_Davis_-_George_Mountford%2C_Huntsman_to_the_Quorn%2C_and_W._Derry%2C_Whipper-In%2C_at_John_O%27Gaunt%27s_Gorse%2C_near_Mel..._-_Google_Art_Project.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bc364139cef64176377db822aa995ef46ef7d761b943eb7ccbc410179e62d782.webp",
@@ -23055,9 +23849,10 @@
     "at": "2026-12-03"
   },
   "a-robert-edge-pine": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Robert_Pine_-_The_young_sportsman_-_Google_Art_Project.jpg/500px-Robert_Pine_-_The_young_sportsman_-_Google_Art_Project.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7f1600c54dccb32c75fb7e06abe3287b9341a85f87c325c8a7328fa5331b0fbe.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/346e439607882331b2e0454358276d93d028463da04ebba9e485e313301dcbaf.webp",
+    "bytes": 4850,
+    "at": "2026-12-15"
   },
   "a-robert-feke": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Robert_Feke_self-portrait.jpg/330px-Robert_Feke_self-portrait.jpg",
@@ -23569,6 +24364,12 @@
     "bytes": 13512,
     "at": "2026-12-12"
   },
+  "a-samuel-johnson-woolf": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Samuel_Johnson_Woolf_%281880%E2%80%931948%29_self_portrait.png/330px-Samuel_Johnson_Woolf_%281880%E2%80%931948%29_self_portrait.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3a84152e4556cedf6dd3dab339f95e1946b06f1acffb5c2529238c22e47f2ff0.webp",
+    "bytes": 7506,
+    "at": "2026-12-15"
+  },
   "a-samuel-johnson-woolf-12-feb-1880-3-dec-1948": {
     "src": "https://ids.si.edu/ids/deliveryService?id=NPG-NPG_87_181&max=500",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/78c9e55c6d85087ffc2e7e114a0bc4a7a1b739ab6f05312171ae0dd1d72c6813.webp",
@@ -23969,9 +24770,10 @@
     "at": "2026-12-03"
   },
   "a-shuki-okamoto": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Birds_and_Flowers_LACMA_M.77.146_%281_of_11%29.jpg/500px-Birds_and_Flowers_LACMA_M.77.146_%281_of_11%29.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/804d4dbc8529462d6286c3a57580b4865a4607d1663b27312ea91024ce1c9b32.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/95ab85a16cc4eb05aca44a07e90b017bfe5d5be05661c683b10a84a3b225710c.webp",
+    "bytes": 3102,
+    "at": "2026-12-15"
   },
   "a-sienese-16th-century": {
     "src": "https://api.nga.gov/iiif/b6a5d33f-8b9c-4a97-bd2b-44a0f8bbee9c/full/!600,600/0/default.jpg",
@@ -24274,9 +25076,10 @@
     "at": "2026-12-01"
   },
   "a-sophie-lienard": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Sophie_Lienard_-_Fran%C3%A7ois_Orl%C3%A9ans%2C_Prince_de_Joinville_-_28-1933.92_-_Saint_Louis_Art_Museum.jpg/500px-Sophie_Lienard_-_Fran%C3%A7ois_Orl%C3%A9ans%2C_Prince_de_Joinville_-_28-1933.92_-_Saint_Louis_Art_Museum.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/abb53dabbd1e8bdc3c56aec30e293e0d67b620f527078b3e1ba4da2dadbe9fb8.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/466441659e0dc57d400fe1cb7c352c286a897af95647e2ffe7696769e48fafa5.webp",
+    "bytes": 7098,
+    "at": "2026-12-15"
   },
   "a-south-netherlandish-painter": {
     "src": "https://images.metmuseum.org/CRDImages/ep/web-large/DP164815.jpg",
@@ -24528,6 +25331,12 @@
     "bytes": 10016,
     "at": "2026-12-10"
   },
+  "a-sumner-bradley-heald": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Sumner_Bradley_Heald_%28cropped%29.jpg/330px-Sumner_Bradley_Heald_%28cropped%29.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/93eddf1107325d8d39d3e2e1568e65a6b4b23ae6baad14d6e33a76ec8333f285.webp",
+    "bytes": 14060,
+    "at": "2026-12-15"
+  },
   "a-sur-das-gujarati": {
     "src": "https://openaccess-cdn.clevelandart.org/1960.44/1960.44_web.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/692f0e913df459a4f5d250b42906825d485441ea245f2735d9a59c90014f6a75.webp",
@@ -24661,9 +25470,10 @@
     "at": "2026-12-01"
   },
   "a-tangdai": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Qing_Court_Artists_-_The_New_City_of_Feng.jpg/500px-Qing_Court_Artists_-_The_New_City_of_Feng.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/30bd3ac40491db6c3a9816dccf30ea6876c5b759e136f22d775a86f81f76e0e1.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/0ff991570e3432d3cfe020a78338bf3909e7ae98cd0509088c43d76b712f7ba1.webp",
+    "bytes": 13298,
+    "at": "2026-12-15"
   },
   "a-tani-buncho": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Portrait_of_Tani_Bunch%C5%8D.jpg/330px-Portrait_of_Tani_Bunch%C5%8D.jpg",
@@ -24808,6 +25618,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/0de695e2f4e3cc938fb4780481ac75b009d969c7c47ea0d657b1b651dc1de600.webp",
     "bytes": 9946,
     "at": "2026-12-03"
+  },
+  "a-theobald-chartran": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Theobald_Chartran_by_Reutlinger.png/330px-Theobald_Chartran_by_Reutlinger.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c991b46bb60cfdf031916dc16ab5d62f34777b6a643247f1c4d37430a28d37e4.webp",
+    "bytes": 4666,
+    "at": "2026-12-15"
   },
   "a-theodoor-rombouts": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Anthony_van_Dyck_-_Theodoor_Rombouts.JPG/330px-Anthony_van_Dyck_-_Theodoor_Rombouts.JPG",
@@ -24965,6 +25781,12 @@
     "bytes": 10084,
     "at": "2026-12-12"
   },
+  "a-thomas-addison-richards": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Thomas_Addison_Richards_%281820%E2%80%931900%29.png/330px-Thomas_Addison_Richards_%281820%E2%80%931900%29.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/08ca3370ce509de0b8139d99847038d4bc40c89f850e0521d078129df70c4cba.webp",
+    "bytes": 8792,
+    "at": "2026-12-15"
+  },
   "a-thomas-annan": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Thomas_Annan2.jpg/330px-Thomas_Annan2.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/650367923311f4d412cf4830db9c67d5f7a04a550076b8a30d55d848b6eed7ac.webp",
@@ -25086,9 +25908,10 @@
     "at": "2026-12-08"
   },
   "a-thomas-flintoff": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Thomas_Flintoff_-_Sam_Houston_-_B.73.1_-_Museum_of_Fine_Arts.jpg/500px-Thomas_Flintoff_-_Sam_Houston_-_B.73.1_-_Museum_of_Fine_Arts.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/6ddd2ea5af89c27f57b6c3b8472c7bc1dd6059e700ff5e75e2b2e2bb049b5fff.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f30908ce6298a50c224717ef1946cb748b97aec74b3e30b8f54c7f090164b6b2.webp",
+    "bytes": 3072,
+    "at": "2026-12-15"
   },
   "a-thomas-forster": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Portrait_of_Thomas_Forster_%282%29.jpg/330px-Portrait_of_Thomas_Forster_%282%29.jpg",
@@ -25107,6 +25930,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9ee701b1aeb4b3dbe71fc04c358fd34e9a3e8ff5329720a02d41ec4e7f10e0c5.webp",
     "bytes": 6336,
     "at": "2026-12-01"
+  },
+  "a-thomas-gimbrede": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Self-portrait_MET_ap38.146.7.jpg/330px-Self-portrait_MET_ap38.146.7.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7aa7337e5572bec23deca1b5f13b78f9f34931f2ac85b923c26bb62b1543327e.webp",
+    "bytes": 6492,
+    "at": "2026-12-15"
   },
   "a-thomas-girtin": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Thomas_Girtin_%281775-1802%29_by_Henry_Edridge.jpg/330px-Thomas_Girtin_%281775-1802%29_by_Henry_Edridge.jpg",
@@ -25688,6 +26517,12 @@
     "bytes": 4550,
     "at": "2026-12-08"
   },
+  "a-utagawa-gountei-sadahide": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ise-ondo_Sadahide.jpg/330px-Ise-ondo_Sadahide.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b1b91b136563189371fd4ef5da62620c4dee66da9b845fe8e9575b0514b8e358.webp",
+    "bytes": 22504,
+    "at": "2026-12-15"
+  },
   "a-utagawa-hiroshige": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Memorial_Portrait_of_Hiroshige%2C_by_Kunisada.jpg/330px-Memorial_Portrait_of_Hiroshige%2C_by_Kunisada.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a14475e088583f0b29cf2bbe74991af46e12339542c9ff097bc6bfc329062a3c.webp",
@@ -25782,6 +26617,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/4ffad91781dbccb4c2314e828f387c4d01ae705893ba2bdf2f31f7114230b0a3.webp",
     "bytes": 6784,
     "at": "2026-12-03"
+  },
+  "a-valentine-green": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Valentine_Green_by_Lemuel_Francis_Abbott.jpg/330px-Valentine_Green_by_Lemuel_Francis_Abbott.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/2f2ced116b7a78b0e3d211fffd5a93a0679251ad48085b4f17ec83edfbf09f45.webp",
+    "bytes": 2516,
+    "at": "2026-12-15"
   },
   "a-valerio-belli": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Valerio_Belli%2C_by_Parmigianino_cropped.jpg/330px-Valerio_Belli%2C_by_Parmigianino_cropped.jpg",
@@ -25931,6 +26772,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/74b6f42a1daa79c59c9aecad85efd1b59fe3a3c29ebe72c3e01f02e8a2c6e8e9.webp",
     "bytes": 5362,
     "at": "2026-12-03"
+  },
+  "a-victor-adam": {
+    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP841225.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/71aee7ebe00d81a974200199ab4773a817652cd7a4444540eb94cd1a8b0b95ad.webp",
+    "bytes": 6912,
+    "at": "2026-12-15"
   },
   "a-victor-albert-prout": {
     "src": "https://api.nga.gov/iiif/efb9ad01-13c6-46ed-8c44-dde379985004/full/!600,600/0/default.jpg",
@@ -26094,6 +26941,12 @@
     "bytes": 13574,
     "at": "2026-12-11"
   },
+  "a-violante-vanni": {
+    "src": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-20903-001.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/efb8c731e3259c23daa9794204ec11cedb0632194febbafcb42a8246fd9d796f.webp",
+    "bytes": 10414,
+    "at": "2026-12-15"
+  },
   "a-virginie-demont-breton": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Virginie_Demont-Breton_1883.jpg/330px-Virginie_Demont-Breton_1883.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d718d124b7ec3bca7cf6a0b65f1e273f255d05eea392188b51e2d9f2a98c205f.webp",
@@ -26201,6 +27054,12 @@
     "bytes": 18578,
     "at": "2026-12-10"
   },
+  "a-wallace-morgan": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Wallace_Morgan.jpg/330px-Wallace_Morgan.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/7ad8cbea092e0fade76fe0dfd3152f04ef9b134f2aea1f9b06063ffdf798fd8b.webp",
+    "bytes": 5592,
+    "at": "2026-12-15"
+  },
   "a-wallerant-vaillant": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Vaillant_Selbstbildnis.jpg/330px-Vaillant_Selbstbildnis.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/9391829dd3785b074bc70b50f8f5561a409723ab1679ae42f49300fd8972c446.webp",
@@ -26280,9 +27139,10 @@
     "at": "2026-12-11"
   },
   "a-wang-chengpei": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/A_Collection_of_Spring_Fortune.jpg/500px-A_Collection_of_Spring_Fortune.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/f47a4431797e27128866d74cdc01119d02fbb7d25145a4159fe5c9cd887d5f20.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/1be8dbce50f3ef2649660e8e5042d5a779885e79803b426dd2d8c95747d28b16.webp",
+    "bytes": 1428,
+    "at": "2026-12-15"
   },
   "a-wang-duo": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/%E7%8E%8B%E9%93%8E.jpg/330px-%E7%8E%8B%E9%93%8E.jpg",
@@ -26982,6 +27842,11 @@
     "bytes": 12314,
     "at": "2026-12-03"
   },
+  "a-william-hunt-diederich": {
+    "src": "https://ids.si.edu/ids/deliveryService?id=CHSDM-C6F392BE61552_02-000001&max=500",
+    "fail": "2026-12-15",
+    "error": "HTTP Error 404: Not Found"
+  },
   "a-william-hunt-diederich-american-b-hungary-18841953": {
     "src": "https://ids.si.edu/ids/deliveryService?id=CHSDM-C6F392BE61552_02-000001&max=500",
     "fail": "2026-12-10",
@@ -26998,6 +27863,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/459911e22c8cfdd8b20500ae3e0a2719768e11a25a62446afd4f59586d685041.webp",
     "bytes": 7926,
     "at": "2026-12-03"
+  },
+  "a-william-james-hubard": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/William_James_Hubard_SelfPortrait.png/330px-William_James_Hubard_SelfPortrait.png",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e21d2d8b1d52c643409bb99c42343b43c86abc8b759ac173fc5b288f2711f7e5.webp",
+    "bytes": 7484,
+    "at": "2026-12-15"
   },
   "a-william-james-muller": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/William_james_muller.jpg/330px-William_james_muller.jpg",
@@ -27119,6 +27990,12 @@
     "bytes": 4638,
     "at": "2026-12-03"
   },
+  "a-william-notman": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Self_portrait_of_William_Notman.jpg/330px-Self_portrait_of_William_Notman.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/cb195a893bf5d98ec106f725c9e186f8b1c680b6051716b202a4f2b4a6b78cd6.webp",
+    "bytes": 9528,
+    "at": "2026-12-15"
+  },
   "a-william-oliver-stone": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Oliver_Stone_by_Gage_Skidmore.jpg/330px-Oliver_Stone_by_Gage_Skidmore.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e6d13ed96d0b1520e498b2c516bdffe3bcc739eba7ba1d89c44de664f343a332.webp",
@@ -27203,6 +28080,12 @@
     "bytes": 17708,
     "at": "2026-12-02"
   },
+  "a-william-sartain": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/William_Sartain_in_his_studio%2C_circa_1900.jpg/330px-William_Sartain_in_his_studio%2C_circa_1900.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ca79fa11fcd760ba22db2d9d098b3fb298485db34c0a5464dee0cf5b3fd82ef3.webp",
+    "bytes": 7878,
+    "at": "2026-12-15"
+  },
   "a-william-sergeant-kendall": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/William_Sargeant_Kendall.jpg/330px-William_Sargeant_Kendall.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/fcf488dbd1200a2b933227c8759d2c34627337eba0fa08fb6ab2fdaaaecea25c.webp",
@@ -27226,6 +28109,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/270a4eaae2257e4505f738de10503f01416f78ac16630a73ba0d43f165e339a6.webp",
     "bytes": 2668,
     "at": "2026-12-03"
+  },
+  "a-william-strickland": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/John_Neagle_-_William_Strickland_%281787-1854%29_-_1950.731_-_Yale_University_Art_Gallery.jpg/330px-John_Neagle_-_William_Strickland_%281787-1854%29_-_1950.731_-_Yale_University_Art_Gallery.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/e7cbd6e1857023ca79962944208dca2f244937e1d0b403ee581a30e71bb70033.webp",
+    "bytes": 8270,
+    "at": "2026-12-15"
   },
   "a-william-strutt": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/William_Strutt_by_William_Strutt.jpg/330px-William_Strutt_by_William_Strutt.jpg",
@@ -27257,6 +28146,12 @@
     "bytes": 4600,
     "at": "2026-12-03"
   },
+  "a-william-valentine-schevill": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/William_Valentine_Schevill_-_William_Howard_Taft_-_Google_Art_Project.jpg/330px-William_Valentine_Schevill_-_William_Howard_Taft_-_Google_Art_Project.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b14582de829e2e827a44960ece9728b0a6284285be8804849162730b8f60ed37.webp",
+    "bytes": 7510,
+    "at": "2026-12-15"
+  },
   "a-william-verstille": {
     "src": "https://images.metmuseum.org/CRDImages/ad/web-large/DP105033.jpg",
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/ef2ea6620414bf83ac03801a6e108123c49c8fba485fc194c7ac5aced5964b0b.webp",
@@ -27273,6 +28168,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/99535250ee4226ef66e43a87a59aba4f66ed25825bf497c1fe6b813a77aacbbc.webp",
     "bytes": 7308,
     "at": "2026-12-06"
+  },
+  "a-william-wetmore-story": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/William_Wetmore_Story_-_Brady-Handy.jpg/330px-William_Wetmore_Story_-_Brady-Handy.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5ae7df1615531cb571b8b25881d81c26f78920e9c522955b3d9e4833e9d9af12.webp",
+    "bytes": 4348,
+    "at": "2026-12-15"
   },
   "a-william-williams": {
     "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/d827f0ca2b783ed11f92b617b56cbdeb22676bdbdc5918ee08fea071733aabbf.webp",
@@ -27291,6 +28192,12 @@
     "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/b88003ccd79a811576dc2c2f3e6f14527114a618a4fcbbd917237487ec14fd52.webp",
     "bytes": 13652,
     "at": "2026-12-10"
+  },
+  "a-winold-reiss": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Winold_Reiss%2C_1920.jpg/330px-Winold_Reiss%2C_1920.jpg",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/3242e7bdc49b56e7602a652c508dd1476a5fd38463267fc0d38620b06421837b.webp",
+    "bytes": 8716,
+    "at": "2026-12-15"
   },
   "a-winslow-homer": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Winslow_Homer_by_Sarony.jpeg/330px-Winslow_Homer_by_Sarony.jpeg",
@@ -27443,8 +28350,9 @@
   },
   "a-xia-chang": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/%E5%A4%8F%E3%AB%A4_%E5%91%89%E9%83%A1%E5%90%8D%E8%B3%A2%E5%9B%B3%E8%B3%9B.jpg/330px-%E5%A4%8F%E3%AB%A4_%E5%91%89%E9%83%A1%E5%90%8D%E8%B3%A2%E5%9B%B3%E8%B3%9B.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/a0b27fa6062053af52140b3017be16005a72a1b4bded39f93f2305b0864ceed5.webp",
+    "bytes": 9014,
+    "at": "2026-12-15"
   },
   "a-xia-gui": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Xia_Gui%2C_Streams_and_Mountains_with_a_Clear_Distant_View%2C_detail.jpg/1280px-Xia_Gui%2C_Streams_and_Mountains_with_a_Clear_Distant_View%2C_detail.jpg",
@@ -27531,9 +28439,10 @@
     "at": "2026-12-03"
   },
   "a-yan-wengui": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/%E6%BA%AA%E5%B1%B1%E6%A5%BC%E8%A7%82%E5%9B%BE%E8%BD%B4.%E4%BC%A0%E5%AE%8B.%E7%87%95%E6%96%87%E8%B4%B5.%E7%BB%98.%E7%BB%A2%E6%9C%AC%E6%B0%B4%E5%A2%A8.%E5%8F%B0%E5%8C%97%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2%E8%97%8F.jpg/500px-%E6%BA%AA%E5%B1%B1%E6%A5%BC%E8%A7%82%E5%9B%BE%E8%BD%B4.%E4%BC%A0%E5%AE%8B.%E7%87%95%E6%96%87%E8%B4%B5.%E7%BB%98.%E7%BB%A2%E6%9C%AC%E6%B0%B4%E5%A2%A8.%E5%8F%B0%E5%8C%97%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2%E8%97%8F.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/c2f5f113c5cce061c6b5aa94ea2f18c78c53bcfceea466887696fdd7fbe9a915.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/5a9f2a3e28c783f1255bba9a2344599b464034345702d9cf44ac88b54331710b.webp",
+    "bytes": 3166,
+    "at": "2026-12-15"
   },
   "a-yanagawa-shigenobu": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/The_Courtesan_Kotozuru_of_the_Tsuruya_Brothel_as_an_Asazuma_Boat_Prostitute_%28Tsuruya_Kotozuru-day%C5%AB_Asazuma-bune%29%2C_from_the_series_Costume_Parade_of_the_Shinmachi_Quarter_in_Osaka_%28%C5%8Csaka_Shinmachi_nerimono%29_MET_LC-TR_112_1_2020_sr1-001.jpg/1280px-thumbnail.jpg",
@@ -27829,9 +28738,10 @@
     "at": "2026-12-03"
   },
   "a-zou-zhilin": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Zou_Zhilin_-_Leisurely_Copying_the_Ancients_-_2004.12A-F_-_Indianapolis_Museum_of_Art.jpg/500px-Zou_Zhilin_-_Leisurely_Copying_the_Ancients_-_2004.12A-F_-_Indianapolis_Museum_of_Art.jpg",
-    "fail": "2026-12-07",
-    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.o"
+    "src": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/66c7f2e17ee50f4b6a60c229188d1cc81732a4ab5390d7803093c279c0025a53.webp",
+    "url": "https://pub-685f237e5a544431bee558c5b29f3291.r2.dev/att/v1/blobs/bf62955eb0160d061a58b571703383da46cb0768e2076becd09d0c5dddd699dd.webp",
+    "bytes": 4738,
+    "at": "2026-12-15"
   },
   "a-zurich-pottery-and-porcelain-factory": {
     "src": "https://images.metmuseum.org/CRDImages/es/web-large/DT7131.jpg",
