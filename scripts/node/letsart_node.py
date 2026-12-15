@@ -198,6 +198,16 @@ def _note_host_down(host: str, err) -> None:
               file=sys.stderr)
 
 
+def _wiki_original(url: str) -> str | None:
+    """upload.wikimedia.org 썸네일 주소 → 원본 파일 주소.
+    …/thumb/3/30/Diana.jpg/1920px-Diana.jpg 는 원본보다 큰 폭을 요청하면 404 다 → 원본으로 받는다."""
+    import re as _re
+    m = _re.match(r"https://upload\.wikimedia\.org/wikipedia/([^/]+)/thumb/([0-9a-fA-F])/([0-9a-fA-F]{2})/([^/]+)/", url)
+    if not m:
+        return None
+    return f"https://upload.wikimedia.org/wikipedia/{m.group(1)}/{m.group(2)}/{m.group(3)}/{m.group(4)}"
+
+
 def fetch(url: str) -> bytes:
     import re as _re
     import socket
@@ -215,6 +225,8 @@ def fetch(url: str) -> bytes:
         # AIC 는 User-Agent 에 주소(+https://…)가 든 요청을 403 으로 막는다 → 권장 헤더 AIC-User-Agent 로 출처를 밝힌다
         headers = {"User-Agent": "LetsArt-Node/2.0", "AIC-User-Agent": "LetsArt-Node (+https://github.com/pyw31337/art)"}
     req = urllib.request.Request(url, headers=headers)
+    alt = _wiki_original(url)   # 썸네일 주소가 404 면 원본 파일 주소로 한 번 더 시도
+    tried_alt = False
     last = None
     for i in range(3):
         try:
@@ -233,6 +245,12 @@ def fetch(url: str) -> bytes:
                 time.sleep(wait)
             elif e.code >= 500:  # 서버 쪽 일시 장애 — 한 번 더
                 time.sleep(2 * (i + 1))
+            elif alt and not tried_alt:
+                tried_alt = True
+                url, alt = alt, None
+                host = urllib.parse.urlparse(url).netloc
+                req = urllib.request.Request(url, headers={"User-Agent": UA})
+                continue
             else:
                 break  # 401·403·404·410: 이 주소는 없다. 다시 시도해도 같다 (주소 하나하나의 문제는 '이미지 없음' 기록으로 정리)
         except (TimeoutError, socket.timeout) as e:
@@ -567,9 +585,11 @@ def local_ai() -> str | None:
         return None
 
 
-def write_heartbeat(node: str, roles: set, ephemeral: bool, vault_path, st: dict, started: str):
+def write_heartbeat(node: str, roles: set, ephemeral: bool, vault_path, st: dict, started: str, only: str | None = None):
     """실행마다 이 기기 상태를 data/state/<node>/heartbeat.json 에 남긴다 → git push 로 서버에 올라가
-    어느 기기에서든 'letsart_node.py fleet' 로 두 대를 함께 점검할 수 있다. 비밀값은 넣지 않는다."""
+    어느 기기에서든 'letsart_node.py fleet' 로 두 대를 함께 점검할 수 있다. 비밀값은 넣지 않는다.
+    --only audio(음성 전용) 회차는 heartbeat_voice.json 에 따로 남긴다 — 본 실행의 진행·오류 기록을
+    30초 뒤에 덮어써 멈춤을 숨기지 않게(2026-12 집 아이맥)."""
     import platform
     import shutil as _sh
     r2 = R2()
@@ -605,7 +625,8 @@ def write_heartbeat(node: str, roles: set, ephemeral: bool, vault_path, st: dict
                       "ledger": {"media": ledger_n("media.jsonl"), "audio": ledger_n("audio.jsonl"), "desc_ko_ai": desc_n}}
     except Exception as e:  # noqa: BLE001  (관제 정보 때문에 실행이 실패하면 안 된다)
         rec["ops"] = {"error": str(e)[:120]}
-    catalog.save_json(catalog.state_dir(node) / "heartbeat.json", rec)
+    name = "heartbeat_voice.json" if only == "audio" else "heartbeat.json"
+    catalog.save_json(catalog.state_dir(node) / name, rec)
 
 
 def cmd_fleet():
@@ -841,7 +862,7 @@ def run_steps(a, node, roles, ephemeral, vault, vault_path):
         print(f"[node] ✗ 이번 회차가 중단되었습니다 — {err}", file=sys.stderr)
         import traceback
         traceback.print_exc()
-    write_heartbeat(node, roles, ephemeral, vault_path, st, started)
+    write_heartbeat(node, roles, ephemeral, vault_path, st, started, only=a.only)
     if not a.no_git:
         when = datetime.now().strftime("%Y-%m-%d %H:%M")
         if a.only == "audio":
