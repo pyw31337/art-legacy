@@ -15,8 +15,14 @@
          steal_after_days 일 넘게 밀린 작품을 돕는다
        - 이미지 이름은 SHA-256. 같은 이미지는 외장하드·R2 어디에도 두 번 저장되지 않는다
        - 원본 주소가 계속 안 되는 작품(403·404·죽은 호스트)은 '이미지 없음'으로 기록해 대기열에서 뺀다 — 30일 뒤 다시 시도
+       - 일시 장애(연결·시간 초과·5xx·429)는 '포기 횟수'를 올리지 않는다 — 기관이 한 시간 죽었다고 그 기관 작품
+         수백 점이 30일 대기열로 빠지지 않게(같은 작품은 6시간 뒤 다시 본다)
        - Met 작품의 원본 주소가 404 면 공식 Open Access API 의 primaryImage·primaryImageSmall 로 다시 찾아 받고,
          그 주소를 data/enrich/met_image_urls/<노드>.jsonl 에 남긴다(사이트 빌드가 죽은 주소 대신 이 주소를 쓴다)
+       - 유럽아나(eu_) 작품의 원본 기관이 닫혔으면(404·401·403·봇 차단 HTML·기관 폐쇄) 유럽아나가 보관한
+         미리보기(api.europeana.eu/thumbnail, 폭 400px)로 살린다. 원장에 lowres·preview 로 남긴다
+         — 일시 장애(회선·시간 초과·5xx)는 원본 화질을 포기하지 않도록 세 번째 시도부터만 보관본을 쓴다
+       - 이미지 자리에 PDF 를 주는 기관은 첫 페이지만 렌더링해 쓴다(PyMuPDF 가 있을 때)
        - 연결이 안 되는 원본 호스트는 3시간 기억해, 기관 몇 곳의 장애가 한 회차 몫(300점)을 다 잡아먹지 않게 한다
        - R2 무료 티어 상한(config/r2_budget.json)을 넘으면 외장하드에만 저장하고 사이트는 미술관 CDN 이미지를 쓴다
   4) audio: 음성 도슨트 MP3 생성 (scripts/enrich/generate_docent_audio.py)
@@ -241,6 +247,59 @@ def _aic_fit(url: str) -> str:
     return url.replace(f"/full/{want},", f"/full/{min(want, w)},")
 
 
+class DownloadError(RuntimeError):
+    """이미지 한 장을 받지 못했다. '주소가 확실히 없다(영구)'와 '지금 안 된다(일시)'를 나눈다."""
+    permanent = False
+
+
+class PermanentDownload(DownloadError):
+    """주소·기관이 확실히 닫혔다 (404·410·401·403·400, 봇 차단 HTML) — 다시 시도해도 같다.
+
+    이런 실패만 '포기 횟수'로 세어 3회 뒤 대기열에서 뺀다. 영구 실패는 세 번 기다릴 이유가 없다.
+    """
+    permanent = True
+
+
+class TransientDownload(DownloadError):
+    """연결 실패·시간 초과·5xx·429 — 회선·기관 쪽 장애다. 작품 주소의 문제가 아니므로
+    포기 횟수를 올리지 않는다(기관이 한 시간 죽었다고 그 기관 작품 수백 점이 30일 대기열로 빠지면 안 된다).
+    """
+    permanent = False
+
+
+def looks_like_image(data: bytes) -> bool:
+    """받은 바이트가 실제 이미지 파일인지 — 봇 차단 HTML(200)을 이미지로 착각해 저장하지 않게."""
+    if not data:
+        return False
+    return (data[:3] == b"\xff\xd8\xff" or data[:8] == b"\x89PNG\r\n\x1a\n"
+            or data[:6] in (b"GIF87a", b"GIF89a") or (data[:4] == b"RIFF" and data[8:12] == b"WEBP")
+            or data[:4] in (b"II*\x00", b"MM\x00*", b"\x00\x00\x01\x00")  # TIFF · ICO(아들립 'icoon.ico' 는 실제 이미지)
+            or data[:12] == b"\x00\x00\x00\x0cjP  \r\n\x87\n" or data[:2] == b"BM")
+
+
+def pdf_first_page_png(data: bytes, max_edge: int = 1920) -> bytes | None:
+    """이미지 자리에 PDF 를 주는 기관이 있다(핀란드 yksa — 책·문서를 PDF 로 내려 준다).
+    첫 페이지만 그림으로 그려 쓴다. 렌더러(PyMuPDF)가 없는 기기에서는 None — 부르는 쪽이 원래대로 실패 처리한다."""
+    if data[:5] != b"%PDF-":
+        return None
+    try:
+        try:
+            import pymupdf as _fitz  # 최신 이름
+        except ImportError:
+            import fitz as _fitz      # 예전 이름
+        import io
+        with _fitz.open(stream=data, filetype="pdf") as doc:
+            if doc.page_count < 1:
+                return None
+            page = doc.load_page(0)
+            rect = page.rect
+            scale = min(3.0, max(1.0, max_edge / max(rect.width, rect.height, 1)))
+            pix = page.get_pixmap(matrix=_fitz.Matrix(scale, scale), alpha=False)
+            return pix.tobytes("png")
+    except Exception:  # noqa: BLE001  (렌더러 없음·PDF 손상 — 이미지가 아닌 응답으로 처리)
+        return None
+
+
 def fetch(url: str) -> bytes:
     import re as _re
     import socket
@@ -250,7 +309,7 @@ def fetch(url: str) -> bytes:
     url = _aic_fit(url)
     host = urllib.parse.urlparse(url).netloc
     if _HOST_DOWN.get(host):
-        raise RuntimeError(f"다운로드 건너뜀 {url}: 원본 호스트 {host} 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다")
+        raise TransientDownload(f"다운로드 건너뜀 {url}: 원본 호스트 {host} 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다")
     headers = {"User-Agent": UA}
     if "artic.edu" in url:
         # AIC 는 User-Agent 에 주소(+https://…)가 든 요청을 403 으로 막는다 → 권장 헤더 AIC-User-Agent 로 출처를 밝힌다
@@ -259,13 +318,23 @@ def fetch(url: str) -> bytes:
     alt = _wiki_original(url)   # 썸네일 주소가 404 면 원본 파일 주소로 한 번 더 시도
     tried_alt = False
     last = None
+    permanent = False  # 이 주소 자체가 없다고 확인됐는가 (401·403·404·410·400·이미지 아닌 응답)
     for i in range(3):
         try:
             _throttle(url)
             with urllib.request.urlopen(req, timeout=20) as r:
                 data = r.read()
+                ctype = (r.headers.get("Content-Type") or "").split(";")[0]
+            if not looks_like_image(data):
+                png = pdf_first_page_png(data)   # 이미지 자리에 PDF 를 주는 기관(첫 페이지만 그림으로)
+                if png:
+                    return png
+                # 200 이어도 HTML(봇 차단·오류·로그인 안내)이면 이미지가 아니다 → 주소가 쓸 수 없다
+                raise PermanentDownload(f"이미지가 아닌 응답 {url}: {ctype or 'Content-Type 없음'} {len(data)}B")
             _HOST_FAILS[host] = 0
             return data
+        except PermanentDownload:
+            raise
         except urllib.error.HTTPError as e:
             last = e
             if e.code == 429:  # 요청이 너무 많다 — 서버가 알려 준 시간(없으면 30초×횟수)만큼 쉰다
@@ -283,7 +352,8 @@ def fetch(url: str) -> bytes:
                 req = urllib.request.Request(url, headers={"User-Agent": UA})
                 continue
             else:
-                break  # 401·403·404·410: 이 주소는 없다. 다시 시도해도 같다 (주소 하나하나의 문제는 '이미지 없음' 기록으로 정리)
+                permanent = True
+                break  # 400·401·403·404·410: 이 주소는 없다. 다시 시도해도 같다 (주소 하나하나의 문제는 '이미지 없음' 기록으로 정리)
         except (TimeoutError, socket.timeout) as e:
             last = e
             _note_host_down(host, e)  # 연결이 안 되면 재시도해도 같다 — 호스트 상태만 기록하고 바로 포기
@@ -299,7 +369,8 @@ def fetch(url: str) -> bytes:
             last = e
             _note_host_down(host, e)
             time.sleep(2 * (i + 1))
-    raise RuntimeError(f"다운로드 실패 {url}: {last}")
+    cls = PermanentDownload if permanent else TransientDownload
+    raise cls(f"다운로드 실패 {url}: {last}")
 
 
 # ------------------------------------------------------------------ Met 원본 주소 재해석
@@ -422,6 +493,10 @@ def download_with_met_fallback(work_id: str, url: str) -> tuple[bytes, str]:
     except MetNoImage:
         raise
     except RuntimeError as first:
+        if _met_object_id(work_id) is None:
+            # Met 이 아닌 기관 — 여기서 판단하지 않는다(404 를 'Met API 후보까지 404'로 오해해
+            # 다른 미술관 작품을 곧바로 30일 대기열로 빼는 일이 있었다). 부르는 쪽(download_for_work)이 처리한다.
+            raise
         # 주소 자체가 없다는 답(404·410)일 때만 '이미지 없음'으로 단정한다 — 연결 실패는 일시 장애일 수 있다
         gone = "HTTP Error 404" in str(first) or "HTTP Error 410" in str(first)
         cands, why, obj = met_image_candidates(work_id, url)
@@ -452,6 +527,89 @@ def download_with_met_fallback(work_id: str, url: str) -> tuple[bytes, str]:
 
 def _url_host(url: str) -> str:
     return urllib.parse.urlparse(urllib.parse.quote(url or "", safe=":/?#[]@!$&'()*+,;=%~")).netloc
+
+
+# ------------------------------------------------------------------ 유럽아나 보관 미리보기
+# 유럽아나는 작품마다 '기관의 원본 주소'를 알려 주지만, 그 기관 사이트가 개편·폐쇄되거나
+# 해외 IP·봇 차단(Anubis·Cloudflare)·토큰 요구로 문을 닫으면 원본을 받을 수 없다.
+# 유럽아나는 수집 당시의 미리보기를 자기 썸네일 서버에 보관하므로(폭 400px), 원본이 닫힌 작품도
+# 이 보관본으로 살릴 수 있다. 해상도가 낮으므로 원장에 lowres 로 남겨 화면이 원본처럼 크게 쓰지 않게 한다.
+EU_PREVIEW_API = "https://api.europeana.eu/thumbnail/v2/url.json"
+EU_PREVIEW_EDGE = 400          # 보관본의 긴 변(px) — 디스플레이용이 아니라 '볼 수 있게' 하는 값
+_EU_LOCK = __import__("threading").Lock()
+_EU_LAST = [0.0]
+_EU_GAP = 0.4                  # 유럽아나 썸네일 서버 요청 사이 간격(초)
+
+
+def eu_preview_url(url: str, thumb_url: str | None) -> str:
+    """유럽아나가 보관한 미리보기 주소. 카탈로그에 저장된 썸네일 주소를 그대로 쓰고,
+    없으면 원본 주소를 두 번 인코딩해 만든다(유럽아나 썸네일 API 규칙: uri 값이 한 번 더 인코딩된 형태)."""
+    if thumb_url and thumb_url.startswith(EU_PREVIEW_API):
+        return thumb_url
+    inner = urllib.parse.quote(urllib.parse.quote(url or "", safe=""), safe="")
+    return f"{EU_PREVIEW_API}?uri={inner}&type=IMAGE"
+
+
+def fetch_eu_preview(preview_url: str) -> bytes:
+    """유럽아나 보관 미리보기를 받는다 (원본 기관이 닫혀도 유럽아나 서버가 들고 있다)."""
+    if not preview_url:
+        raise PermanentDownload("유럽아나 보관 미리보기 주소가 없습니다")
+    last = None
+    for i in range(2):
+        with _EU_LOCK:
+            wait = _EU_LAST[0] + _EU_GAP - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            _EU_LAST[0] = time.time()
+        try:
+            req = urllib.request.Request(preview_url, headers={"User-Agent": UA, "Accept": "image/*"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                data = r.read()
+                ctype = (r.headers.get("Content-Type") or "").split(";")[0]
+            if not looks_like_image(data):
+                raise PermanentDownload(f"유럽아나 보관 미리보기가 이미지가 아님({ctype or '형식 없음'})")
+            return data
+        except PermanentDownload:
+            raise
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code not in (404, 410) and (e.code == 429 or e.code >= 500):  # 잠시 뒤 다시
+                time.sleep(3 * (i + 1))
+                continue
+            break  # 404·410 = 유럽아나도 보관본이 없다
+        except Exception as e:  # noqa: BLE001  (연결·시간 초과)
+            last = e
+            time.sleep(2 * (i + 1))
+    raise TransientDownload(f"유럽아나 보관 미리보기도 받지 못했습니다 {preview_url[:120]}: {last}")
+
+
+def download_for_work(work_id: str, url: str, rec: dict, tries: int = 0) -> tuple[bytes, str, dict]:
+    """이 작품의 이미지를 받는다: ① 기록된 주소 ② 기관별 대체 경로(Met API 재해석)
+    ③ 유럽아나(eu_)이면 보관 미리보기. 돌려주는 값: (이미지 바이트, 실제로 받은 주소, 원장에 남길 표시).
+
+    보관 미리보기는 '원본이 영구히 불가'일 때만 쓴다 — 일시 장애(회선·기관 다운)이면 다음 회차에
+    고화질 원본을 다시 시도할 수 있게 그대로 실패로 남긴다(3번째 시도부터는 보관본으로 살린다).
+    """
+    try:
+        data, used = download_with_met_fallback(work_id, url)
+        return data, used, {}
+    except MetNoImage:
+        raise
+    except Exception as first:  # noqa: BLE001
+        if not work_id.startswith("eu_"):
+            raise
+        permanent = getattr(first, "permanent", False) or isinstance(first, MetNoImage)
+        if not (permanent or tries >= 2):
+            raise  # 일시 장애 — 원본이 돌아올 수 있으니 보관본으로 대신하지 않는다
+        preview = eu_preview_url(rec.get("remote_image_url") or url, rec.get("remote_thumb_url"))
+        try:
+            data = fetch_eu_preview(preview)
+        except Exception as e:  # noqa: BLE001
+            if isinstance(first, TransientDownload) and not permanent:
+                raise first from e
+            raise PermanentDownload(f"{first} · 유럽아나 보관 미리보기도 실패: {e}") from first
+        return data, preview, {"lowres": True, "preview": True, "preview_edge": EU_PREVIEW_EDGE,
+                                "preview_url": preview[:300], "origin_url": (rec.get("remote_image_url") or "")[:300]}
 
 
 def _down_hosts(node: str) -> dict:
@@ -557,6 +715,7 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
         import io
         rec = cat[wid]
         raw = None
+        marks: dict = {}
         legacy = rec.get("vault_blob_sha256") or reuse.get(wid)
         if legacy and vault.has(legacy):
             raw = vault.blob(legacy).read_bytes()  # 이미 볼트에 있는 원화 재사용 (다운로드 0)
@@ -565,9 +724,12 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
         if raw is None:
             # 예전에 다시 찾아 둔 주소가 있으면 그것부터 (죽은 주소를 다시 밟지 않는다)
             src_url = (met_over.get(wid) or {}).get("url") or rec["remote_image_url"]
-            raw, src_url = download_with_met_fallback(wid, src_url)
+            # Met API 재해석 → (유럽아나) 보관 미리보기. tries 는 지금까지 실패한 횟수
+            raw, src_url, marks = download_for_work(wid, src_url, rec, tries=int((counts.get(wid) or {}).get("tries") or 0))
             ext = "webp" if media.is_webp(raw) else ("png" if raw[:8] == b"\x89PNG\r\n\x1a\n" else "jpg")
             orig_dst = vault.root / "originals" / "sources" / f"{wid}.{ext}"
+            if marks.get("lowres"):
+                orig_dst = orig_dst.with_name(f"{wid}.preview.{ext}")  # 보관 미리보기는 원화 자리에 두지 않는다
             if not orig_dst.exists():
                 try:  # 원화 보관은 편의 기능 — 외장하드 사정으로 복사가 안 돼도 이번 작품 처리는 계속한다(다음 회차에 다시 보관)
                     orig_dst.parent.mkdir(parents=True, exist_ok=True)
@@ -584,7 +746,7 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
             if max(ow, oh) <= edge and len(raw) <= len(disp):
                 disp, w, h = raw, ow, oh
         thumb, _, _ = media.to_webp(disp, int(cfg.get("thumb_max_edge", 480)), int(cfg.get("thumb_quality", 70)))
-        return wid, disp, thumb, w, h
+        return wid, disp, thumb, w, h, marks
 
     if ephemeral and not (allowance and allowance > 0):
         # 곧 지울 기기: R2 에 못 올리면 이 기기 외장하드에만 남게 되므로 처리하지 않는다 (집 아이맥이 맡는다)
@@ -605,15 +767,25 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
         futures = {wid: ex.submit(prepare, wid) for wid in batch}
         for wid in batch:
             try:
-                _, disp, thumb, w, h = futures[wid].result()
+                _, disp, thumb, w, h, marks = futures[wid].result()
             except Exception as e:  # noqa: BLE001
                 stats["failed"] += 1
                 failed[wid] = catalog.now_iso()
                 why = str(e)[:200]
                 hard = isinstance(e, MetNoImage)  # Met 이 공개 이미지가 없다고 답함 → 세 번 기다리지 않는다
-                n = 3 if hard else int((counts.get(wid) or {}).get("n") or 0) + 1
-                counts[wid] = {"n": n, "at": catalog.now_iso(), "why": why}
-                if n >= 3:  # 세 번(약 18시간) 다른 회차에서도 안 되면 원본이 없어진 것으로 보고 대기열에서 뺀다
+                # 일시 장애(연결·시간 초과·5xx·호스트 다운)는 주소의 문제가 아니다 → 포기 횟수를 올리지 않고 6시간 뒤 다시
+                transient = isinstance(e, TransientDownload) and not hard
+                cur = counts.get(wid) or {}
+                old_n = int(cur.get("n") or 0)
+                tries = int(cur.get("tries") or 0) + 1
+                if transient:
+                    stats["deferred"] = stats.get("deferred", 0) + 1
+                    counts[wid] = {"n": old_n, "tries": tries, "at": catalog.now_iso(), "why": why}
+                    print(f"  · {wid}: 일시 장애로 보류(포기 횟수 그대로 {old_n}): {why[:120]}", file=sys.stderr)
+                    continue
+                n = 3 if hard else old_n + 1
+                counts[wid] = {"n": n, "tries": tries, "at": catalog.now_iso(), "why": why}
+                if n >= 3:  # 서로 다른 회차에서 세 번 다 영구 실패면 원본이 없어진 것으로 보고 대기열에서 뺀다
                     missing[wid] = {"url": (cat[wid].get("remote_image_url") or "")[:300], "why": why,
                                     "at": catalog.now_iso(), "n": n}
                     counts.pop(wid, None)
@@ -631,7 +803,8 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
                 why = f"볼트 저장 실패: {e}"[:200]
                 failed[wid] = catalog.now_iso()
                 n = int((counts.get(wid) or {}).get("n") or 0) + 1
-                counts[wid] = {"n": n, "at": catalog.now_iso(), "why": why}
+                counts[wid] = {"n": n, "tries": int((counts.get(wid) or {}).get("tries") or 0) + 1,
+                               "at": catalog.now_iso(), "why": why}
                 if n >= 3:
                     missing[wid] = {"url": (cat[wid].get("remote_image_url") or "")[:300], "why": why,
                                     "at": catalog.now_iso(), "n": n}
@@ -668,10 +841,14 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
                     # 기록하지 않음 → 집 아이맥이 다시 처리 (서버에 없는 원화를 완료로 남기지 않는다.
                     # CDN 기관 작품도 원화를 개인 외장하드 볼트에 남기도록 집 아이맥에 맡긴다)
                     continue
-            rows.append({"id": wid, "sha256": sha, "bytes": len(disp), "w": w, "h": h,
-                         "thumb_sha256": tsha, "thumb_bytes": len(thumb), "r2": uploaded, "thumb_r2": thumb_up,
-                         "cdn": cdn, "uploads": ops, "node": node, "at": catalog.now_iso()})
+            row = {"id": wid, "sha256": sha, "bytes": len(disp), "w": w, "h": h,
+                   "thumb_sha256": tsha, "thumb_bytes": len(thumb), "r2": uploaded, "thumb_r2": thumb_up,
+                   "cdn": cdn, "uploads": ops, "node": node, "at": catalog.now_iso()}
+            row.update(marks)   # 유럽아나 보관 미리보기처럼 원본이 아닌 경우 그 사실을 원장에 남긴다(lowres·preview)
+            rows.append(row)
             stats["processed"] += 1
+            if marks.get("lowres"):
+                stats["lowres"] = stats.get("lowres", 0) + 1
             if len(rows) >= 20:
                 catalog.append_jsonl(ledger, rows)
                 catalog.append_jsonl(vault_ledger, rows)

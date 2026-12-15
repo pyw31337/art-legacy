@@ -157,3 +157,30 @@ python3 scripts/enrich/generate_docent_audio.py --provider azure               #
 - **배경음악**: 기본 제공 6곡, 인터넷 주소(mp3 등), 내 기기 음악 파일(IndexedDB). 도슨트가 말할 때 자동으로 소리를 줄입니다.
 - **액자 기본 설정**, **즐겨찾기**(작품 페이지·액자의 ♥).
 - **설정 파일 내려받기/가져오기**: `letsart-settings-YYYY-MM-DD.json`. 다른 기기에서 가져오면 그대로 이어집니다 (덮어쓰기 또는 합치기). 내 기기 음악 파일은 용량 때문에 포함되지 않습니다.
+
+## 11. 이미지가 안 받아질 때 (실패 분류·복구)
+
+`letsart_node.py materialize` 는 실패를 두 종류로 나눠 기록합니다. 이 구분이 대기열이 막히지 않게 하는 핵심입니다.
+
+| 종류 | 예 | 처리 |
+|---|---|---|
+| **영구 실패** `PermanentDownload` | 400·401·403·404·410, 봇 차단(Anubis·Cloudflare) HTML, 이미지가 아닌 응답 | `포기 횟수 +1` → 서로 다른 회차에서 3회면 `image_missing.json` 으로 30일 제외 |
+| **일시 장애** `TransientDownload` | 연결 거부·DNS·시간 초과, 5xx·429, 호스트 다운 스킵 | `포기 횟수 그대로`, 6시간 쿨다운 뒤 다시 시도 (기관이 한 시간 죽었다고 그 기관 작품 수백 점이 30일 빠지지 않게) |
+
+복구 경로
+
+1. **Met** — 원본 주소가 404면 Open Access API 의 `primaryImage`·`primaryImageSmall` 로 다시 찾아 받고, 그 주소를 `data/enrich/met_image_urls/<노드>.jsonl` 에 남깁니다(사이트가 죽은 주소 대신 이 주소를 씁니다).
+2. **유럽아나(`eu_`)** — 원본 기관이 닫혔으면(404·401·403·봇 차단·폐쇄 호스트) 유럽아나가 수집 당시 보관한 **미리보기**(`api.europeana.eu/thumbnail/v2/url.json?uri=…`, 폭 400px)로 살립니다. 원장에 `lowres: true · preview: true · preview_url · origin_url` 로 남고, 사이트 데이터에도 `lowres` 가 전달됩니다. 일시 장애는 원본 화질을 포기하지 않도록 **세 번째 시도부터** 보관본을 씁니다.
+3. **이미지 자리에 PDF** — 첫 페이지만 PyMuPDF 로 렌더링해 씁니다(렌더러가 없는 기기면 그냥 실패 처리).
+4. **위키미디어 썸네일 404** — 원본 파일 주소로 한 번 더, **AIC IIIF** — `info.json` 폭 이하로 요청.
+
+대기열에서 빠진 작품 되돌리기
+
+```bash
+python3 scripts/node/letsart_node.py retry-missing --source eu            # 미리보기
+python3 scripts/node/letsart_node.py retry-missing --source eu --apply    # 적용
+python3 scripts/node/letsart_node.py materialize --work eu_5bcad6c7f0c2dc76   # 한 작품만 끝까지
+python3 scripts/node/letsart_node.py status                                # 남은 대기·이미지 없음 수
+```
+
+유럽아나 저장본은 폭 400px 이라 화면에서 크게 보면 부드럽습니다. 원본 기관이 다시 열리면 `lowres` 기록을 보고 고화질로 교체하면 됩니다(원장에 `origin_url` 이 남아 있습니다).

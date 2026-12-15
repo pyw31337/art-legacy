@@ -677,6 +677,9 @@ def main():
             "korean": bool(a.get("korean")) or "korea" in (a.get("culture") or "").lower(),
             "object": genre in ("object", "sculpture") or (genre not in ("painting", "photo_art", "print") and is_object(a.get("department"), a.get("classification"), a.get("medium"))),
         }
+        if (m or {}).get("lowres"):
+            # 유럽아나 기관 원본이 닫혀 유럽아나 보관 미리보기(400px)로 올린 작품 — 화면이 원화처럼 크게 쓰지 않게 알린다
+            works[a["id"]]["lowres"] = True
 
     # ---------- 4) 작가 키, 연도, 주제, 스토리
     artist_dir = {strip_paren(x.get("name_en", "")).lower(): x for x in artists_dir}
