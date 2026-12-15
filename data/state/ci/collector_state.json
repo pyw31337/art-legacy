@@ -1,18 +1,18 @@
 {
   "aic": {
     "after_id": 0,
-    "updated_at": "2026-12-14T21:55:31+00:00"
+    "updated_at": "2026-12-15T15:19:36+00:00"
   },
   "cma": {
     "skip": 0,
-    "updated_at": "2026-12-14T21:55:54+00:00"
+    "updated_at": "2026-12-15T15:21:26+00:00"
   },
   "met": {
-    "next": 22,
+    "next": 24,
     "streams": {
       "topics": {
-        "word": 209,
-        "got": 732
+        "word": 228,
+        "got": 799
       },
       "paintings:21": {
         "offset": 700,
@@ -111,16 +111,16 @@
         "got": 0
       }
     },
-    "works": 732,
+    "works": 799,
     "done_streams": 14,
-    "updated_at": "2026-12-14T21:59:17+00:00"
+    "updated_at": "2026-12-15T15:26:56+00:00"
   },
   "wd": {
     "count": {
       "orangerie": 13,
       "marmottan": 65,
       "orsay": 411,
-      "louvre": 520,
+      "louvre": 540,
       "lyon": 209,
       "rouen": 99,
       "brera": 190,
@@ -185,11 +185,11 @@
       "walters": 531,
       "toledo": 188,
       "nelson_atkins": 128,
-      "indianapolis": 525,
-      "mia": 525,
+      "indianapolis": 550,
+      "mia": 550,
       "slam": 407,
-      "lacma": 516,
-      "mfah": 525,
+      "lacma": 541,
+      "mfah": 550,
       "getty": 455,
       "tokyo_nm": 48,
       "art_gallery_nsw": 219,
@@ -198,9 +198,9 @@
       "nmk": 4,
       "famsf": 359,
       "npm_taipei": 300,
-      "palace_museum": 46
+      "palace_museum": 47
     },
-    "idx": 66,
+    "idx": 8,
     "exhausted": {
       "vatican": 0,
       "sansevero": 0,
@@ -228,7 +228,7 @@
       "seokguram": 0,
       "korean_masters": 0
     },
-    "updated_at": "2026-12-14T21:59:53+00:00"
+    "updated_at": "2026-12-15T15:31:31+00:00"
   },
   "nga": {
     "per_class": {
@@ -238,7 +238,7 @@
       "Photograph": 1500
     },
     "next_check": "2026-12-17T09:19:49.669216+00:00",
-    "updated_at": "2026-12-14T21:55:54+00:00"
+    "updated_at": "2026-12-15T15:21:26+00:00"
   },
   "eu": {
     "what:painting": {
@@ -313,7 +313,7 @@
       "cursor": "AoREQnyf94S/lwM/Cy8xMTcvXzEwZDM5MDVhX2U3ZGZfNGM2YV84NDZiX2EzMWE4NGNlNGUzMg==",
       "done": false
     },
-    "rr": 102,
+    "rr": 104,
     "topic:seollal": {
       "cursor": "*",
       "done": true
@@ -650,14 +650,22 @@
       "cursor": "AoREQ3nLoqzemwM/Ji8xNDE3L2h0dHBzX19fYXJjaGllZl9ubF9pZF9mb3RvX2E4YzNhOWZhX2QwYjRfMTAyZF9iY2Y4XzAwMzA0ODk3NmQ4NA==",
       "done": false
     },
-    "updated_at": "2026-12-14T21:55:58+00:00"
+    "topic:angel": {
+      "cursor": "AoREQ3+GkrSqlwM/Ei8yMDQ4MDQ3L0NsYXNhdGVfODNlYmVkNWNkMDQ1NDMwMmExZTk4YjU0Yzg0YjQ1ZTg=",
+      "done": false
+    },
+    "topic:sculpture": {
+      "cursor": "AoREQ3+F+b/6nwM/KS8xNTkyL2h0dHBzX19fd3d3X3NlYXJjaGN1bHR1cmVfZ3JfYWdncmVnYXRvcl9lZG1fRGlnUG9zdGFsXzAwMDIwNF82ODYyNA==",
+      "done": false
+    },
+    "updated_at": "2026-12-15T15:21:32+00:00"
   },
   "si": {
     "unit:SAAM": {
-      "start": 3000
+      "start": 3100
     },
     "unit:NPG": {
-      "start": 2900
+      "start": 3000
     },
     "unit:FSG": {
       "start": 100,
@@ -685,13 +693,13 @@
     "topic:rain": {
       "start": 100
     },
-    "calls_last": 1,
+    "calls_last": 2,
     "unit:NMAA": {
       "start": 200
     },
     "topicu:umbrella": {
       "start": 200
     },
-    "updated_at": "2026-12-14T21:55:56+00:00"
+    "updated_at": "2026-12-15T15:21:29+00:00"
   }
 }

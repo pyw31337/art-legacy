@@ -168,7 +168,7 @@
         "done": true
       },
       "earth from space": {
-        "page": 47,
+        "page": 48,
         "done": false
       },
       "star cluster": {
@@ -330,7 +330,7 @@
     }
   },
   "nps": {
-    "fetched": "2026-12-14",
+    "fetched": "2026-12-15",
     "left": 0,
     "seen": [
       "nps_0042923eb57c186c",
@@ -748,6 +748,7 @@
       "nps_2181199db11e6b1d",
       "nps_2182c647300cdd57",
       "nps_2199c74ddca8e418",
+      "nps_21a70f7ce05150e3",
       "nps_21d48293498e1ac9",
       "nps_21f4e4e074ea4650",
       "nps_221b99d960146e11",
@@ -1540,6 +1541,7 @@
       "nps_66788c4db343b029",
       "nps_6689f7ff52b4b11a",
       "nps_66af3228e01696ea",
+      "nps_66c60e23e76dfb05",
       "nps_6705bc925b9af6a6",
       "nps_671db92681b42f53",
       "nps_674da51941dc8491",
