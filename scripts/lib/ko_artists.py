@@ -46,3 +46,36 @@ _PLACE = {"강원"}
 def is_nonperson(name: str) -> bool:
     n = re.sub(r"\s+", "", name or "")
     return bool(n) and (n in _PLACE or bool(_FORMAT.match(n)) or bool(_ORG.search(n)))
+
+
+# 작가 칸에 '누구인지 모른다'는 뜻으로 적힌 영문 표기 — Unidentified·Anonymous·'American 19th Century'·'French Painter' 같은 값.
+# 사람 이름이 아니므로 작가 목록에서 빼고 '작가 미상'으로 돌린다(작품은 그대로 둔다).
+_UNK_START = re.compile(r"^(unidentified|unknown|anonymous|anon\b|artist unknown|-+$|\d+_person$|\d+\s*-\s)", re.I)
+_NATIONS = (
+    "american british english french german italian dutch flemish spanish japanese chinese korean indian russian swiss austrian "
+    "netherlandish danish swedish norwegian polish hungarian bohemian portuguese mexican persian turkish egyptian greek roman "
+    "florentine venetian paduan sienese bolognese lombard neapolitan genoese umbrian ferrarese north south central "
+    "northern southern eastern western italian deruta nuremberg augsburg cologne scottish irish belgian flanders brabant "
+    "catalan islamic byzantine etruscan tuscan emilian"
+).split()
+_DESCR = set("painter sculptor artist printmaker school master potter draftsman goldsmith engraver illuminator photographer designer "
+             "dynasty qing ming song tang yuan joseon or and after the antique century early late mid".split())
+_CENTURY = re.compile(r"^\d{1,2}(st|nd|rd|th)$")
+_FIRM = re.compile(
+    r"\b(company|manufactory|factory|lithograph\w*|ltd\.?|société anonyme|bank note|wood engraving|porcelain|pottery|theatre|"
+    r"aeronautics and space|tobacco|publishing house|summit|& co\b)|\bco\.($|,|\s)|\bstudio$",
+    re.I,
+)
+_CULTURE = re.compile(r"^[A-Z][a-z]+ artist$")
+
+
+def is_unknown_en(name: str) -> bool:
+    n = (name or "").strip()
+    if not n:
+        return False
+    if _UNK_START.search(n) or _FIRM.search(n) or _CULTURE.match(n):
+        return True
+    toks = [t for t in re.split(r"[\s,()/]+", n.lower()) if t]
+    if toks and toks[0] in _NATIONS:   # 'Italian 16th Century' / 'French Painter' / 'Netherlandish 17th or 18th Century'
+        return all(t in _NATIONS or t in _DESCR or _CENTURY.match(t) or t in ("century", "centuries") for t in toks)
+    return False
