@@ -8,11 +8,11 @@
     "updated_at": "2026-12-15T21:26:18+00:00"
   },
   "met": {
-    "next": 13,
+    "next": 15,
     "streams": {
       "topics": {
-        "word": 20,
-        "got": 2873
+        "word": 43,
+        "got": 2905
       },
       "paintings:11": {
         "offset": 2200,
@@ -242,8 +242,8 @@
         "got": 0
       }
     },
-    "works": 2903,
+    "works": 2935,
     "done_streams": 34,
-    "updated_at": "2026-12-15T19:30:37+00:00"
+    "updated_at": "2026-12-15T21:31:21+00:00"
   }
 }

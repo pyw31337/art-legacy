@@ -1,8 +1,8 @@
 {
   "eu_ebeb392857b44fc9": {
-    "n": 1,
-    "at": "2026-12-13T22:58:26+00:00",
-    "why": "No module named 'PIL'"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c2d40>"
   },
   "emu_PS0100301300100000700000": {
     "n": 1,
@@ -15,24 +15,24 @@
     "why": "No module named 'PIL'"
   },
   "eu_7257c6cc5deaf3e1": {
-    "n": 1,
-    "at": "2026-12-13T22:58:26+00:00",
-    "why": "No module named 'PIL'"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c2e80>"
   },
   "eu_8d17e643a1fc3525": {
-    "n": 1,
-    "at": "2026-12-13T22:58:26+00:00",
-    "why": "No module named 'PIL'"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c3a10>"
   },
   "eu_8a080107cf69ca47": {
-    "n": 1,
-    "at": "2026-12-13T22:58:26+00:00",
-    "why": "No module named 'PIL'"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x15f1e22a0>"
   },
   "eu_1eb71ff06af1e2ad": {
-    "n": 1,
-    "at": "2026-12-13T22:58:26+00:00",
-    "why": "No module named 'PIL'"
+    "n": 2,
+    "at": "2026-12-15T21:32:09+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c3920>"
   },
   "eu_7dd7f0f42acddccd": {
     "n": 1,
@@ -100,14 +100,14 @@
     "why": "No module named 'PIL'"
   },
   "eu_062ccec72f31f2ac": {
-    "n": 1,
-    "at": "2026-12-13T22:58:27+00:00",
-    "why": "No module named 'PIL'"
+    "n": 2,
+    "at": "2026-12-15T21:32:09+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x15f1e2200>"
   },
   "eu_066c99df9f85b132": {
-    "n": 1,
-    "at": "2026-12-13T22:58:27+00:00",
-    "why": "No module named 'PIL'"
+    "n": 2,
+    "at": "2026-12-15T21:32:09+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x15f1e23e0>"
   },
   "eu_bda6f3f61e7ace45": {
     "n": 1,
@@ -1115,53 +1115,53 @@
     "why": "cannot identify image file <_io.BytesIO object at 0x1453fdc10>"
   },
   "eu_12338bf62ca45c3e": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7d350>"
+    "n": 2,
+    "at": "2026-12-15T21:31:40+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x16597eb60>"
   },
   "eu_15f1fceaa45ac72d": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7d4e0>"
+    "n": 2,
+    "at": "2026-12-15T21:31:40+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x15f224720>"
   },
   "eu_e2bbac661143e56b": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7d1c0>"
+    "n": 2,
+    "at": "2026-12-15T21:31:40+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x15f2247c0>"
   },
   "eu_f5c76c508c5588cd": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7c040>"
+    "n": 2,
+    "at": "2026-12-15T21:31:40+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x110504c70>"
   },
   "eu_b0c4344453518a61": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7d800>"
+    "n": 2,
+    "at": "2026-12-15T21:31:42+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659a6930>"
   },
   "wd_Q18685851": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:31:42+00:00",
     "why": "다운로드 실패 https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Canon_Ludovico_di_Terzi_by_Giovanni_Battista_Moroni.jpg/1920px-Canon_Ludovico_di_Terzi_by_Giovanni_Battista_Moroni.jpg: HTTP Error 404"
   },
   "eu_8dce4e3016c4703b": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7dd50>"
+    "n": 2,
+    "at": "2026-12-15T21:31:42+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659a7100>"
   },
   "eu_f6de46f8bc20d871": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7e020>"
+    "n": 2,
+    "at": "2026-12-15T21:31:42+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659a7010>"
   },
   "eu_f050ba972b65784f": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7e1b0>"
+    "n": 2,
+    "at": "2026-12-15T21:31:43+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659a6ac0>"
   },
   "eu_f8e24a19bcf8cfd7": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:31:43+00:00",
     "why": "다운로드 실패 https://studiezaal.nijmegen.nl/HttpHandler//icoon.ico?file=20080896: HTTP Error 403: Forbidden"
   },
   "eu_f71c31e02f2e22ca": {
@@ -1245,34 +1245,34 @@
     "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb5475.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_658e45556add5e73": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7ed90>"
+    "n": 2,
+    "at": "2026-12-15T21:31:43+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659a73d0>"
   },
   "si_ld1-1650097804973-1650097811313-0": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:31:43+00:00",
     "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NMAAHC-2011_75_15_1_001&max=1920: HTTP Error 404: Not Found"
   },
   "si_ld1-1643399756728-1643399814033-1": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:31:43+00:00",
     "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_2007_333Pray-000001&max=1920: HTTP Error 404: Not Found"
   },
   "si_ld1-1643399756728-1643399796322-0": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:31:44+00:00",
     "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-NPG_75_28Lincolns-000002&max=1920: HTTP Error 404: Not Found"
   },
   "eu_20da79bf49662f5f": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7f4c0>"
+    "n": 2,
+    "at": "2026-12-15T21:31:45+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1651e6fc0>"
   },
   "eu_fa1ea4353d96098a": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7f290>"
+    "n": 2,
+    "at": "2026-12-15T21:31:45+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x15f2258a0>"
   },
   "eu_461636ecf4d439dd": {
     "n": 1,
@@ -1305,9 +1305,9 @@
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/1/0/53746_ca_object_representations_media_181060_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_3e936f730ee5a675": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7f330>"
+    "n": 2,
+    "at": "2026-12-15T21:31:46+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659a7510>"
   },
   "eu_06b7e185878d31ce": {
     "n": 1,
@@ -1330,39 +1330,39 @@
     "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/74146712-7ec4-47c4-9ca2-e81c79229fd7.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_92d041407bdc7116": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x12370dcb0>"
+    "n": 2,
+    "at": "2026-12-15T21:31:46+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659a7290>"
   },
   "eu_18ec033ccbef896f": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7f7e0>"
+    "n": 2,
+    "at": "2026-12-15T21:31:46+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c0630>"
   },
   "eu_85404561580a7aeb": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7f920>"
+    "n": 2,
+    "at": "2026-12-15T21:32:01+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c0b80>"
   },
   "eu_e886552f6468f3e3": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7fab0>"
+    "n": 2,
+    "at": "2026-12-15T21:32:01+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c0ef0>"
   },
   "eu_a1dbb3e31fe79416": {
-    "n": 1,
-    "at": "2026-12-14T03:33:58+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7fe20>"
+    "n": 2,
+    "at": "2026-12-15T21:32:01+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c1210>"
   },
   "eu_be2573248d96929b": {
-    "n": 1,
-    "at": "2026-12-14T03:34:03+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7f150>"
+    "n": 2,
+    "at": "2026-12-15T21:32:01+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c15d0>"
   },
   "eu_5df3751bc421d151": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7fec0>"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c0590>"
   },
   "eu_ff340786b0cbc2e4": {
     "n": 1,
@@ -1370,28 +1370,28 @@
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/5/8/96373_ca_object_representations_media_175814_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_e0314b3a729ce2e7": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7fc40>"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c0270>"
   },
   "eu_ea5daa85090c1f8a": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
     "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=695998&size=extra_large&org=43094: HTTP Error 401: "
   },
   "eu_b226ad239394d4c3": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
     "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=928058&size=extra_large&org=43094: HTTP Error 401: "
   },
   "eu_c27f7880df02d9e1": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
     "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=291529&size=extra_large&org=39091: HTTP Error 401: "
   },
   "eu_8ce382e0e786b99a": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
     "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=230356&size=extra_large&org=39091: HTTP Error 401: "
   },
   "eu_3a9a0f9f2e6baffc": {
@@ -1415,9 +1415,9 @@
     "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS321.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_bc5a89c44cc45cbb": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129baf830>"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c23e0>"
   },
   "eu_a07f2071f2c10468": {
     "n": 1,
@@ -1435,9 +1435,9 @@
     "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/58e18d37-5daa-4333-9259-0bdeeb235574.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_956c1b253d2f5034": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129bafd30>"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c21b0>"
   },
   "eu_06cb3719047da89e": {
     "n": 1,
@@ -1465,29 +1465,29 @@
     "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/d6ab9957-7f18-4fab-b05e-8f5b0e726738.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_7a538f73b3fd4c58": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7ec50>"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c2520>"
   },
   "eu_4eaac428777a9404": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129bafc40>"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c2070>"
   },
   "eu_5b4e5d3652b7d2e5": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129b7f1a0>"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c26b0>"
   },
   "eu_5644d9cf065f0c6b": {
-    "n": 1,
-    "at": "2026-12-14T03:34:05+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129baff60>"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c2750>"
   },
   "eu_5dcc51b883dd8901": {
-    "n": 1,
-    "at": "2026-12-14T03:34:06+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129bafab0>"
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c1c60>"
   },
   "eu_89e2426d55c9de5f": {
     "n": 1,
@@ -1645,8 +1645,58 @@
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/0/42234_ca_object_representations_media_161022_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_bd260a25a7f8bbb6": {
+    "n": 2,
+    "at": "2026-12-15T21:32:08+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c2930>"
+  },
+  "eu_02d8b6bbf34f5ccd": {
     "n": 1,
-    "at": "2026-12-14T03:34:06+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x129be2980>"
+    "at": "2026-12-15T21:33:45+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x165a80450>"
+  },
+  "eu_118eea9d3612e26a": {
+    "n": 1,
+    "at": "2026-12-15T21:33:45+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x165aaf6f0>"
+  },
+  "eu_50f7c2c000a4b45b": {
+    "n": 1,
+    "at": "2026-12-15T21:33:45+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x165aaf8d0>"
+  },
+  "eu_d70dd409c6e4d7fb": {
+    "n": 1,
+    "at": "2026-12-15T21:33:45+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x165aae890>"
+  },
+  "eu_c6afce1bc2025fba": {
+    "n": 1,
+    "at": "2026-12-15T21:33:45+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x165aad710>"
+  },
+  "eu_43fae389ab3ded0d": {
+    "n": 1,
+    "at": "2026-12-15T21:34:13+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x165aafce0>"
+  },
+  "eu_9033da62fb7b2e2b": {
+    "n": 1,
+    "at": "2026-12-15T21:34:14+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x165aac130>"
+  },
+  "eu_b5f662107fe60480": {
+    "n": 1,
+    "at": "2026-12-15T21:34:14+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x165aaed40>"
+  },
+  "eu_50198b0c42d6fb67": {
+    "n": 1,
+    "at": "2026-12-15T21:34:24+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x165abc090>"
+  },
+  "eu_255e87a055f9104b": {
+    "n": 1,
+    "at": "2026-12-15T21:35:55+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1659c2700>"
   }
 }
