@@ -208,15 +208,42 @@ def _wiki_original(url: str) -> str | None:
     return f"https://upload.wikimedia.org/wikipedia/{m.group(1)}/{m.group(2)}/{m.group(3)}/{m.group(4)}"
 
 
+_AIC_INFO: dict[str, tuple[int, int]] = {}
+
+
+def _aic_fit(url: str) -> str:
+    """AIC IIIF 는 원본 폭보다 큰 크기를 요청하면 403('scales in excess of 100%')이다.
+    info.json 의 실제 폭·높이를 읽어 요청 폭을 원본 이하로 줄인다 (809px 그림에 843px 을 요청해 403)."""
+    import re as _re
+    m = _re.search(r"(https?://[^/]*artic[.]edu/iiif/2/[^/]+)/full/([0-9]+),", url)
+    if not m:
+        return url
+    base, want = m.group(1), int(m.group(2))
+    size = _AIC_INFO.get(base)
+    if size is None:
+        try:
+            req = urllib.request.Request(base + "/info.json", headers={
+                "User-Agent": "LetsArt-Node/2.0",
+                "AIC-User-Agent": "LetsArt-Node (+https://github.com/pyw31337/art)"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                info = json.loads(r.read(20000).decode("utf-8", "replace"))
+            size = (int(info.get("width") or 0), int(info.get("height") or 0))
+        except Exception:  # noqa: BLE001
+            size = (0, 0)
+        _AIC_INFO[base] = size
+    w, _h = size
+    if not w:
+        return url
+    return url.replace(f"/full/{want},", f"/full/{min(want, w)},")
+
+
 def fetch(url: str) -> bytes:
     import re as _re
     import socket
     # 원본 주소에 공백이 그대로 들어 있는 경우가 있다(메트로폴리탄 'SF 11.126.2.jpg') → urllib 은 InvalidURL 로 거부한다
     url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
-    # 시카고 미술관(AIC) IIIF 는 공개 이미지 폭이 843px 까지 — 예전 기록의 1686px 주소는 403 이 난다
-    m = _re.search(r"(artic\.edu/iiif/2/[^/]+/full/)(\d+),", url)
-    if m and int(m.group(2)) > 843:
-        url = url.replace(m.group(0), m.group(1) + "843,")
+    # 시카고 미술관(AIC) IIIF 는 원본보다 큰 폭을 요청하면 403 — 원본 폭을 읽어 그 이하로 요청한다
+    url = _aic_fit(url)
     host = urllib.parse.urlparse(url).netloc
     if _HOST_DOWN.get(host):
         raise RuntimeError(f"다운로드 건너뜀 {url}: 원본 호스트 {host} 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다")
