@@ -400,29 +400,29 @@
     "why": "다운로드 실패 https://www.esbirky.cz/img.php?id=5062770: HTTP Error 404: Not Found"
   },
   "eu_662b52706913cfb0": {
-    "n": 1,
-    "at": "2026-12-15T09:21:39+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:11+00:00",
     "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/7/1/23778_ca_object_representations_media_177163_original.jpg: <urlopen error timed out>"
   },
   "eu_e4bc36c8b86f77dc": {
-    "n": 1,
-    "at": "2026-12-15T09:21:39+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:11+00:00",
     "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/2/4/53305_ca_object_representations_media_182407_original.jpg: <urlopen error timed out>"
   },
   "eu_d81c5ed65e3c4340": {
-    "n": 1,
-    "at": "2026-12-15T09:21:39+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:11+00:00",
     "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/4/7/12007_ca_object_representations_media_174758_original.jpg: <urlopen error timed out>"
   },
   "eu_a053a26cfd7606fe": {
-    "n": 1,
-    "at": "2026-12-15T09:21:46+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:11+00:00",
     "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/3/2/33764_ca_object_representations_media_173212_original.jpg: <urlopen error timed out>"
   },
   "eu_e0f9e6203ad3cd1e": {
-    "n": 1,
-    "at": "2026-12-15T09:21:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/0/7/13815_ca_object_representations_media_180752_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
+    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/0/7/13815_ca_object_representations_media_180752_original.jpg: <urlopen error timed out>"
   },
   "eu_9fa6b9fc5a166f69": {
     "n": 2,
@@ -515,8 +515,8 @@
     "why": "cannot identify image file <_io.BytesIO object at 0x12367e610>"
   },
   "eu_47dca4e9abddc860": {
-    "n": 1,
-    "at": "2026-12-15T09:22:06+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/2/56317_ca_object_representations_media_184238_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_870f65b175e0c91f": {
@@ -625,38 +625,38 @@
     "why": "cannot identify image file <_io.BytesIO object at 0x12367f830>"
   },
   "eu_908899fcdea2091e": {
-    "n": 1,
-    "at": "2026-12-15T09:22:06+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/68532_ca_object_representations_media_171110_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_2f728a6108a3a6cf": {
-    "n": 1,
-    "at": "2026-12-15T09:22:06+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/47028_ca_object_representations_media_171112_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_4b43e36dd29df709": {
-    "n": 1,
-    "at": "2026-12-15T09:22:06+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/9812_ca_object_representations_media_171105_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_b5b00df507586993": {
-    "n": 1,
-    "at": "2026-12-15T09:22:06+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/4265_ca_object_representations_media_171091_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_0116b44cb134af8e": {
-    "n": 1,
-    "at": "2026-12-15T09:22:06+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/25042_ca_object_representations_media_171090_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_a2553f4191b31792": {
-    "n": 1,
-    "at": "2026-12-15T09:22:06+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/87391_ca_object_representations_media_171075_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_e69f60b37813c542": {
-    "n": 1,
-    "at": "2026-12-15T09:22:06+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/2/0/92115_ca_object_representations_media_182058_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_187751fbec56270c": {
@@ -800,119 +800,119 @@
     "why": "cannot identify image file <_io.BytesIO object at 0x12375cef0>"
   },
   "eu_a80b349c02a0480e": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/6/5/6/9878_ca_object_representations_media_65685_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_9c43f6f5af01320b": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/0/8/31987_ca_object_representations_media_160861_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_19a59d4150664312": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/4/19670_ca_object_representations_media_168422_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_25ef14a1789177d0": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/3/76150_ca_object_representations_media_168392_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_862152484997612b": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/4/7/51007_ca_object_representations_media_174703_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_31bab0edea2370a6": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/8711_ca_object_representations_media_170767_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_4b09d7cd35d9c7bc": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/97645_ca_object_representations_media_170768_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_3da42e86bb5b9370": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/32805_ca_object_representations_media_170770_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_0fb0409c81deae58": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/92054_ca_object_representations_media_170771_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_daeb8e66c98c1cae": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/6/20602_ca_object_representations_media_164692_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_0544c53b34cac9e5": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/6/43117_ca_object_representations_media_164672_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_ac2eaf9616c8efc2": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/3/28289_ca_object_representations_media_165377_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_2c875abbf0af4127": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/7/19998_ca_object_representations_media_165799_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_eb67f854f4bfef04": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/3/95595_ca_object_representations_media_165376_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_af3de404729d413d": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/9/36711_ca_object_representations_media_165975_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_135c0ed7b16c1b12": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/5/6487_ca_object_representations_media_170512_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_1456128af3f60f9b": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/35541_ca_object_representations_media_161564_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_0c8141b5d0506db0": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/59261_ca_object_representations_media_161567_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_743eaf4e55299d71": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/2/0/43368_ca_object_representations_media_162096_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_9f031f169e143f7e": {
-    "n": 1,
-    "at": "2026-12-15T09:24:43+00:00",
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/1730_ca_object_representations_media_161568_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_37d9836b3a3b91d0": {
-    "n": 1,
-    "at": "2026-12-15T11:25:07+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x122ec2570>"
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x11cbb0130>"
   },
   "eu_3364f2d415eacc8f": {
-    "n": 1,
-    "at": "2026-12-15T11:25:07+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x122f48720>"
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123a9a9d0>"
   },
   "eu_ccfdec409790962e": {
-    "n": 1,
-    "at": "2026-12-15T11:25:11+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x122f48d60>"
+    "n": 2,
+    "at": "2026-12-15T17:50:31+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x12329b470>"
   },
   "eu_e71ef23f223e45a0": {
     "n": 1,
@@ -1083,5 +1083,45 @@
     "n": 1,
     "at": "2026-12-15T13:36:25+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/0/9/44063_ca_object_representations_media_180905_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_f1a7e0a055f6821c": {
+    "n": 1,
+    "at": "2026-12-15T17:50:45+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/1/3/29883_ca_object_representations_media_181326_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_c0e581fbd4b68e5a": {
+    "n": 1,
+    "at": "2026-12-15T17:50:45+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1233e83b0>"
+  },
+  "eu_03bf890f66fe29cd": {
+    "n": 1,
+    "at": "2026-12-15T17:50:45+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123bea110>"
+  },
+  "eu_f8c0423983f6db00": {
+    "n": 1,
+    "at": "2026-12-15T17:50:48+00:00",
+    "why": "다운로드 실패 https://api.smk.dk/api/v1/thumbnail/72e80cc5-7739-4d6b-9f6a-04b9966913b8.jpg: <urlopen error timed out>"
+  },
+  "eu_e09a661492c3b06f": {
+    "n": 1,
+    "at": "2026-12-15T17:50:48+00:00",
+    "why": "다운로드 실패 https://api.smk.dk/api/v1/thumbnail/3aa944e4-6e67-45cf-81f3-09e7fc447a0d.jpg: <urlopen error timed out>"
+  },
+  "eu_2c4017f7799a23d2": {
+    "n": 1,
+    "at": "2026-12-15T17:50:51+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123d0a750>"
+  },
+  "eu_43ee06508e0f96d5": {
+    "n": 1,
+    "at": "2026-12-15T17:50:51+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123d0af20>"
+  },
+  "eu_abe0d2576f202a4c": {
+    "n": 1,
+    "at": "2026-12-15T17:50:51+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123d0ad40>"
   }
 }
