@@ -5,14 +5,14 @@
   },
   "cma": {
     "skip": 0,
-    "updated_at": "2026-12-15T21:26:18+00:00"
+    "updated_at": "2026-12-15T23:24:55+00:00"
   },
   "met": {
-    "next": 15,
+    "next": 17,
     "streams": {
       "topics": {
-        "word": 43,
-        "got": 2905
+        "word": 75,
+        "got": 2953
       },
       "paintings:11": {
         "offset": 2200,
@@ -242,8 +242,8 @@
         "got": 0
       }
     },
-    "works": 2935,
+    "works": 2983,
     "done_streams": 34,
-    "updated_at": "2026-12-15T21:31:21+00:00"
+    "updated_at": "2026-12-15T23:29:58+00:00"
   }
 }
