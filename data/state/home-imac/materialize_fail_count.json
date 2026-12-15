@@ -365,5 +365,137 @@
     "tries": 1,
     "at": "2026-12-15T23:11:55+00:00",
     "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KMS6220_crop.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
+  },
+  "eu_68fcbad751e5506c": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:20:49+00:00",
+    "why": "다운로드 실패 https://ttp.jhn.ngo/assets/6e797053-83dd-4aa2-9a45-4984bf4e6c97: HTTP Error 502: Bad Gateway"
+  },
+  "eu_bb6c43829437b70b": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:21:08+00:00",
+    "why": "다운로드 실패 https://blm.kulturhotell.se/files/original/615aceae92bb98ba381ef9944783f9ad.jpg: <urlopen error timed out>"
+  },
+  "eu_aa8c86651c5825c7": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:01+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=114257: HTTP Error 500: Internal Server Error"
+  },
+  "eu_a43dcaf11fd3cf31": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:03+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=49314: HTTP Error 500: Internal Server Error"
+  },
+  "eu_2a985c0ca7ca77dd": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:03+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=50249: HTTP Error 500: Internal Server Error"
+  },
+  "eu_bf7d2f45199eb73d": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:03+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=50251: HTTP Error 500: Internal Server Error"
+  },
+  "eu_75fa4125e9ffbdfa": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:17+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=44889: HTTP Error 500: Internal Server Error"
+  },
+  "eu_7768e9dd0ecbbfd5": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:19+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=46890: HTTP Error 500: Internal Server Error"
+  },
+  "eu_9183bd9b7fa422c3": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:19+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=46919: HTTP Error 500: Internal Server Error"
+  },
+  "eu_2fb1105c05aa6788": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:20+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=45750: HTTP Error 500: Internal Server Error"
+  },
+  "eu_c76e578543fbd979": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:33+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=57677: HTTP Error 500: Internal Server Error"
+  },
+  "eu_a450b4758a6e2e27": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:35+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=57686: HTTP Error 500: Internal Server Error"
+  },
+  "eu_e997c89b47b0fd53": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:35+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=57769: HTTP Error 500: Internal Server Error"
+  },
+  "eu_6942f39ba664074d": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:36+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65786: HTTP Error 500: Internal Server Error"
+  },
+  "eu_7d67797f1b4ba6f9": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:49+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65818: HTTP Error 500: Internal Server Error"
+  },
+  "eu_48215bfec2ec0560": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:51+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65645: HTTP Error 500: Internal Server Error"
+  },
+  "eu_4e2d7731871e6be4": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:51+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65772: HTTP Error 500: Internal Server Error"
+  },
+  "eu_8d2277cf502e09a2": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:22:51+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65776: HTTP Error 500: Internal Server Error"
+  },
+  "eu_726b019d4a3c3852": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:23:05+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=94595: HTTP Error 500: Internal Server Error"
+  },
+  "eu_53e000dd6ec90f90": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:23:06+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=104477: HTTP Error 500: Internal Server Error"
+  },
+  "eu_8fcf6d4f940144ff": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:23:06+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113524: HTTP Error 500: Internal Server Error"
+  },
+  "eu_90034c9008ca04b0": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-15T23:23:07+00:00",
+    "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=115628: HTTP Error 500: Internal Server Error"
   }
 }
