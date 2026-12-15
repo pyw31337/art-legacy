@@ -330,128 +330,128 @@
     "why": "[Errno 2] No such file or directory: '/Volumes/LETS-Developer/LETS_DATA_VAULT/services/art/originals/sources/emu_PS0100304400101003800000.emu_PS0100304400101003800000.jpg.part' -> '/Volumes/LETS-Devel"
   },
   "aic_24545": {
-    "n": 1,
-    "at": "2026-12-14T01:29:27+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:24:57+00:00",
     "why": "다운로드 실패 https://www.artic.edu/iiif/2/c1f48d6b-4afa-1b1d-e78c-c53b3e7bb32f/full/843,/0/default.jpg: HTTP Error 403: Forbidden"
   },
   "wd_Q2528177": {
-    "n": 1,
-    "at": "2026-12-14T01:29:28+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:24:57+00:00",
     "why": "다운로드 실패 https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Diana_and_Actaeon_by_Titian.jpg/1920px-Diana_and_Actaeon_by_Titian.jpg: HTTP Error 404: Not Found"
   },
   "wd_Q1759759": {
-    "n": 1,
-    "at": "2026-12-14T01:29:28+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:24:58+00:00",
     "why": "다운로드 실패 https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Doge_Leonardo_Loredan_by_Giovanni_Bellini.jpg/1920px-Doge_Leonardo_Loredan_by_Giovanni_Bellini.jpg: HTTP Error 404: Not Found"
   },
   "wd_Q3937551": {
-    "n": 1,
-    "at": "2026-12-14T01:29:30+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:24:59+00:00",
     "why": "다운로드 실패 https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Portrait_of_Girolamo_Fracastoro_by_Titian.jpg/1920px-Portrait_of_Girolamo_Fracastoro_by_Titian.jpg: HTTP Error 404: Not Found"
   },
   "met_42560": {
-    "n": 1,
-    "at": "2026-12-14T01:29:31+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:24:59+00:00",
     "why": "다운로드 실패 https://images.metmuseum.org/CRDImages/as/original/1970_2_1a.jpg: HTTP Error 404: Not Found"
   },
   "met_45663": {
-    "n": 1,
-    "at": "2026-12-14T01:29:31+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:24:59+00:00",
     "why": "다운로드 실패 https://images.metmuseum.org/CRDImages/as/original/DP153535.jpg: HTTP Error 404: Not Found"
   },
   "eu_5bcad6c7f0c2dc76": {
-    "n": 1,
-    "at": "2026-12-14T03:31:29+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:24:59+00:00",
     "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/REPERAGE/2007/ARTU02/gml-5760-001_1043%202000.jpg: HTTP Error 404: Not Found"
   },
   "eu_9ed6fdc6d69ac577": {
-    "n": 1,
-    "at": "2026-12-14T03:31:29+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:24:59+00:00",
     "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/CINQPEYRES/2022/01/gml-5760-003_2022.jpg: HTTP Error 404: Not Found"
   },
   "eu_d2c69fe514f323d1": {
-    "n": 1,
-    "at": "2026-12-14T03:31:37+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x123711c60>"
+    "n": 2,
+    "at": "2026-12-15T21:25:10+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1490e7470>"
   },
   "eu_98499251fac1adce": {
-    "n": 1,
-    "at": "2026-12-14T03:31:45+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:18+00:00",
     "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/kms1363.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   },
   "eu_b299acea89eb11e1": {
-    "n": 1,
-    "at": "2026-12-14T03:31:46+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:18+00:00",
     "why": "다운로드 실패 https://api.smk.dk/api/v1/thumbnail/08fd1ad2-6331-4919-a91e-56bb40edf59a.jpg: <urlopen error timed out>"
   },
   "eu_67e8d9393d4a5403": {
-    "n": 1,
-    "at": "2026-12-14T03:31:46+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:18+00:00",
     "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2451032&size=extra_large&org=88101: HTTP Error 401: "
   },
   "eu_5adae943ee2f0c7e": {
-    "n": 1,
-    "at": "2026-12-14T03:31:46+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:18+00:00",
     "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=320058&size=extra_large&org=39091: HTTP Error 401: "
   },
   "eu_20aa997ea2a0b7ef": {
-    "n": 1,
-    "at": "2026-12-14T03:31:46+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:18+00:00",
     "why": "다운로드 실패 https://mediaphoto.mnhn.fr/media/1441367745927zoDOV6VSVhd5A8Ve: HTTP Error 403: Forbidden"
   },
   "eu_34fb261eb07b6f1e": {
-    "n": 1,
-    "at": "2026-12-14T03:31:46+00:00",
-    "why": "cannot identify image file <_io.BytesIO object at 0x123710180>"
+    "n": 2,
+    "at": "2026-12-15T21:25:18+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1490e7e70>"
   },
   "eu_69923fcba96e01b5": {
-    "n": 1,
-    "at": "2026-12-14T03:31:51+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:23+00:00",
     "why": "다운로드 실패 https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756923: <urlopen error timed out>"
   },
   "eu_6d2ba8acfd578ada": {
-    "n": 1,
-    "at": "2026-12-14T03:31:57+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:31+00:00",
     "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/kks16351.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   },
   "eu_4acbec41fb642a21": {
-    "n": 1,
-    "at": "2026-12-14T03:32:05+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:38+00:00",
     "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/kksgb12973.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   },
   "eu_cb92dceb8a6153fe": {
-    "n": 1,
-    "at": "2026-12-14T03:32:06+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:38+00:00",
     "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KMS1116.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   },
   "eu_ab00d5756949a591": {
-    "n": 1,
-    "at": "2026-12-14T03:32:11+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:43+00:00",
     "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS1119.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   },
   "eu_2ff0cee98f1a080b": {
-    "n": 1,
-    "at": "2026-12-14T03:32:11+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:43+00:00",
     "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/Kms137.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_cf8e74aa80a5efa6": {
-    "n": 1,
-    "at": "2026-12-14T03:32:11+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:43+00:00",
     "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS229.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_cec580bd05d181bb": {
-    "n": 1,
-    "at": "2026-12-14T03:32:11+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:43+00:00",
     "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS3692.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_cb364fd56a47a1fe": {
-    "n": 1,
-    "at": "2026-12-14T03:32:11+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:43+00:00",
     "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS522.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_86ff22da7131adf3": {
-    "n": 1,
-    "at": "2026-12-14T03:32:11+00:00",
+    "n": 2,
+    "at": "2026-12-15T21:25:43+00:00",
     "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS585.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_06f2fda1a3f59b25": {
