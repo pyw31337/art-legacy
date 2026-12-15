@@ -1,0 +1,902 @@
+{
+  "wd_Q26713676": {
+    "n": 1,
+    "at": "2026-12-15T09:20:01+00:00",
+    "why": "다운로드 실패 https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/The_Annunciation_by_Nicolas_Poussin.jpg/1920px-The_Annunciation_by_Nicolas_Poussin.jpg: HTTP Error 404: Not Found"
+  },
+  "wd_Q45585": {
+    "n": 1,
+    "at": "2026-12-15T09:20:01+00:00",
+    "why": "다운로드 실패 https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1920px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg: HTTP Error 422: Unprocessabl"
+  },
+  "wd_Q19883986": {
+    "n": 1,
+    "at": "2026-12-15T09:20:03+00:00",
+    "why": "image file is truncated (5 bytes not processed)"
+  },
+  "eu_228b98f4eb252407": {
+    "n": 1,
+    "at": "2026-12-15T09:20:03+00:00",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/BIDEAU/2008/01/GML-5760-002_9%202008.jpg: HTTP Error 404: Not Found"
+  },
+  "eu_feb9c33971f67800": {
+    "n": 1,
+    "at": "2026-12-15T09:20:03+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1263757b0>"
+  },
+  "eu_d0ebcbf42fb96ad5": {
+    "n": 1,
+    "at": "2026-12-15T09:20:03+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126375cb0>"
+  },
+  "eu_6efed15a1029e759": {
+    "n": 1,
+    "at": "2026-12-15T09:20:04+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126aa2340>"
+  },
+  "eu_0a72014e695f297e": {
+    "n": 1,
+    "at": "2026-12-15T09:20:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126bdf470>"
+  },
+  "eu_41678b30117782bb": {
+    "n": 1,
+    "at": "2026-12-15T09:20:23+00:00",
+    "why": "다운로드 실패 https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756873: <urlopen error timed out>"
+  },
+  "eu_40667d596faaf962": {
+    "n": 1,
+    "at": "2026-12-15T09:20:23+00:00",
+    "why": "다운로드 실패 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_4434_TIFF/123456789_5330_00001.tif/full/full/0/default.jpg: <urlopen error timed out>"
+  },
+  "eu_a9cd061083929ea9": {
+    "n": 1,
+    "at": "2026-12-15T09:20:23+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=306607&size=extra_large&org=39091: HTTP Error 401: "
+  },
+  "eu_7dfedec22691a20e": {
+    "n": 1,
+    "at": "2026-12-15T09:20:23+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=236288&size=extra_large&org=39091: HTTP Error 401: "
+  },
+  "eu_09e6f89e53ba4780": {
+    "n": 1,
+    "at": "2026-12-15T09:20:23+00:00",
+    "why": "다운로드 실패 https://iiif.rbge.org.uk/herb/iiif/E00820964/full/1200,/0/default.jpg: HTTP Error 400: Bad Request"
+  },
+  "eu_c6ee1b747f46d71c": {
+    "n": 1,
+    "at": "2026-12-15T09:20:26+00:00",
+    "why": "다운로드 실패 https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756912: <urlopen error timed out>"
+  },
+  "eu_6c67879f0f1d51b8": {
+    "n": 1,
+    "at": "2026-12-15T09:20:29+00:00",
+    "why": "다운로드 실패 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5908_TIFF/5908_00001.tif/full/full/0/default.jpg: <urlopen error timed out>"
+  },
+  "eu_ce78c13b666e4ece": {
+    "n": 1,
+    "at": "2026-12-15T09:20:29+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126bdfce0>"
+  },
+  "eu_776d79bb9aa15ec4": {
+    "n": 1,
+    "at": "2026-12-15T09:20:29+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126bdfba0>"
+  },
+  "eu_e9eb2b5aabccc860": {
+    "n": 1,
+    "at": "2026-12-15T09:20:29+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126bdfd80>"
+  },
+  "eu_ae95921cf4581699": {
+    "n": 1,
+    "at": "2026-12-15T09:20:29+00:00",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/LAZAJ/2011/05/gmmp-414-000_2011-1.jpg: HTTP Error 404: Not Found"
+  },
+  "eu_26b18bba359d0524": {
+    "n": 1,
+    "at": "2026-12-15T09:20:29+00:00",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/BOON/2004/2004-02/GMTT-69-006_2616.jpg: HTTP Error 404: Not Found"
+  },
+  "eu_9e1f46a163a6ac61": {
+    "n": 1,
+    "at": "2026-12-15T09:20:29+00:00",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/SARASA/2006/SCAN03/gmtt-73-000_29380%202006.jpg: HTTP Error 404: Not Found"
+  },
+  "eu_9a9da4eadb5a3a55": {
+    "n": 1,
+    "at": "2026-12-15T09:20:29+00:00",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/CINQPEYRES/2012/gob-146-000_2012.jpg: HTTP Error 404: Not Found"
+  },
+  "eu_ccf606ae8498ad93": {
+    "n": 1,
+    "at": "2026-12-15T09:20:29+00:00",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/BIDEAU/2018/05/GOB-147-001_9-2018.jpg: HTTP Error 404: Not Found"
+  },
+  "eu_b7b6a310d73553de": {
+    "n": 1,
+    "at": "2026-12-15T09:20:29+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0cb30>"
+  },
+  "eu_b3217a2d9618a793": {
+    "n": 1,
+    "at": "2026-12-15T09:20:43+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0d530>"
+  },
+  "eu_48acadacaa5c0141": {
+    "n": 1,
+    "at": "2026-12-15T09:20:43+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0d350>"
+  },
+  "eu_3a2e92dbf882494a": {
+    "n": 1,
+    "at": "2026-12-15T09:20:43+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0d440>"
+  },
+  "eu_c28f07f5f2a6e385": {
+    "n": 1,
+    "at": "2026-12-15T09:20:43+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_9265_TIFF/9265_001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_ea792b89c6abdd61": {
+    "n": 1,
+    "at": "2026-12-15T09:20:43+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0d7b0>"
+  },
+  "eu_7eafcec528a07897": {
+    "n": 1,
+    "at": "2026-12-15T09:20:43+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0da30>"
+  },
+  "eu_9fde4e6399e0fe8c": {
+    "n": 1,
+    "at": "2026-12-15T09:20:52+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0dc60>"
+  },
+  "eu_1717ae2b6dc6a2f3": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0d8f0>"
+  },
+  "eu_8f8a7da60624c2cc": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0e4d0>"
+  },
+  "eu_562b7f1b21ccbcb8": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10416_TIFF/17-07.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_b664d05fdd98f851": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10446_TIFF/17-39.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_9d01c9405b8be26d": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10656_TIFF/0010.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_7946c73071769c2a": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5239_TIFF/05-02.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_008b6986637654cc": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10568_TIFF/1.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_54da5a7886255972": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10690_TIFF/09-03.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_899e9d5bfa98f5bf": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_1762_TIFF/002-KOUKOUDIS_THE_VLACHS_METROPOLIS_AND_DIASPORA-002.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 "
+  },
+  "eu_85adda857114f37a": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_9297_TIFF/9297_001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "si_ld1-1643399756728-1643399759359-0": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_42Jackson-000002&max=1920: HTTP Error 404: Not Found"
+  },
+  "si_ld1-1643399756728-1643399795696-0": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_55Davis-000001&max=1920: HTTP Error 404: Not Found"
+  },
+  "si_ld1-1643399756728-1643399782250-0": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-NPG_81_159Longworth-000001&max=1920: HTTP Error 404: Not Found"
+  },
+  "si_ld1-1643399756728-1643399768328-1": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_51Kalama-000002&max=1920: HTTP Error 404: Not Found"
+  },
+  "si_ld1-1643399756728-1643399768328-0": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_46VanBuren-000001&max=1920: HTTP Error 404: Not Found"
+  },
+  "si_ld1-1643399756728-1643399777277-0": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-NPG_76_55_ext&max=1920: HTTP Error 404: Not Found"
+  },
+  "si_ld1-1643399887910-1643399906953-0": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=CHSDM-E2D2A62AFFED2-000001&max=1920: HTTP Error 404: Not Found"
+  },
+  "si_ld1-1643399887910-1643399899592-0": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=CHSDM-AF3BBD61CB782-000001&max=1920: HTTP Error 404: Not Found"
+  },
+  "si_ld1-1643399887910-1643399906976-1": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=CHSDM-AF8097A603582-000001&max=1920: HTTP Error 404: Not Found"
+  },
+  "si_ld1-1643399887910-1643399965398-1": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=CHSDM-C6F392BE61552_02-000001&max=1920: HTTP Error 404: Not Found"
+  },
+  "si_ld1-1643399887910-1643399940758-1": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=CHSDM-424D443A2DD02-000001&max=1920: HTTP Error 404: Not Found"
+  },
+  "eu_8abe792c9d0a999f": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0efc0>"
+  },
+  "eu_e0206ff4006f0368": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0e250>"
+  },
+  "eu_08099f7ad52ccbd2": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0d490>"
+  },
+  "eu_abb6c5130df027f2": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x1262f3d80>"
+  },
+  "eu_43183dea8723a83b": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0e7f0>"
+  },
+  "eu_53bb3ebdbced4903": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c0f470>"
+  },
+  "eu_853c4c6d67eaf2e0": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10508_TIFF/01.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_fe9138d6061a4fb3": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5775_TIFF/5775_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_70f51c516f0814bc": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=3851192&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_6308323c9458d6b0": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2328903&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_7456cef12c164211": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2880304&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_df847f74d519d015": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2916272&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_2bf48f29ad7b04cc": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2912175&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_f4aba398688d5111": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2912132&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_cf6664452e585ab9": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=3267511&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_18d62c7f30f6e853": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2333104&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_47c4a3481f9459ea": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2856537&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_81d12b19f12eb2e3": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940588&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_d3ea186554ed6069": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940400&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_1ac93d7c2df58efb": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940208&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_3439985e438305c6": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940150&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_014a9b39cc4d8950": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940520&size=extra_extra_large&org=92115: HTTP Error 401: "
+  },
+  "eu_14f91a31da3010c6": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2119901&size=extra_large&org=43094: HTTP Error 401: "
+  },
+  "eu_5838fdad3d978010": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=1103745&size=extra_large&org=43094: HTTP Error 401: "
+  },
+  "eu_e748099a2da48de7": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2119905&size=extra_large&org=43094: HTTP Error 401: "
+  },
+  "eu_142692d82a0a03ad": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c69bc0>"
+  },
+  "eu_b7c4c8a20703e95b": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://lib.is/IE4870695/stream?quality=LOW: HTTP Error 401: Unauthorized"
+  },
+  "eu_1b99381a204ac0a4": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://www.esbirky.cz/img.php?id=5062770: HTTP Error 404: Not Found"
+  },
+  "eu_662b52706913cfb0": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/7/1/23778_ca_object_representations_media_177163_original.jpg: <urlopen error timed out>"
+  },
+  "eu_e4bc36c8b86f77dc": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/2/4/53305_ca_object_representations_media_182407_original.jpg: <urlopen error timed out>"
+  },
+  "eu_d81c5ed65e3c4340": {
+    "n": 1,
+    "at": "2026-12-15T09:21:39+00:00",
+    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/4/7/12007_ca_object_representations_media_174758_original.jpg: <urlopen error timed out>"
+  },
+  "eu_a053a26cfd7606fe": {
+    "n": 1,
+    "at": "2026-12-15T09:21:46+00:00",
+    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/3/2/33764_ca_object_representations_media_173212_original.jpg: <urlopen error timed out>"
+  },
+  "eu_e0f9e6203ad3cd1e": {
+    "n": 1,
+    "at": "2026-12-15T09:21:46+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/0/7/13815_ca_object_representations_media_180752_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_9fa6b9fc5a166f69": {
+    "n": 1,
+    "at": "2026-12-15T09:21:46+00:00",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/BIDEAU/2012/11/GMT-9018-006_9%202012.jpg: HTTP Error 404: Not Found"
+  },
+  "eu_1ceaf2f4ee1d42a9": {
+    "n": 1,
+    "at": "2026-12-15T09:21:46+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c6a1b0>"
+  },
+  "eu_1ad851a9098d61e9": {
+    "n": 1,
+    "at": "2026-12-15T09:21:59+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c6a3e0>"
+  },
+  "eu_260f8b7b44764740": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c6bf60>"
+  },
+  "eu_6cf95e6a6506197d": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10362_TIFF/013_a.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_87ac485bcde45d5d": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_3561_TIFF/123456789_5524_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_6c99a4f0033aac3a": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_3838_TIFF/123_7577_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_275c2f1d0c98720e": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_3839_TIFF/123_9813_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_726b0e069d408a86": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_4239_TIFF/123_8513_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_cf67b0a561f6162c": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_4923_TIFF/123456789_5574_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_cc4a5c3d88653361": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5327_TIFF/123456789_5770_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_2cfc7e0e615f0407": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5330_TIFF/123_8223_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_ef91704ec5704951": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5331_TIFF/123456789_6319_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_9e15b67edb0a5633": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5904_TIFF/5904_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_7d32f954e071977d": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_8018_TIFF/3-043.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_cafcc2d665b66d5b": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5608_TIFF/123456789_6420_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_b1663026d3399f71": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5903_TIFF/5903_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_aa09b499f8db8a46": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c6a200>"
+  },
+  "eu_47dca4e9abddc860": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/2/56317_ca_object_representations_media_184238_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_870f65b175e0c91f": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c6a160>"
+  },
+  "eu_c590c6da4dd6b26d": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c69620>"
+  },
+  "eu_c8ccb3eed0230ed4": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca4130>"
+  },
+  "eu_05ebd16022082e68": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c6a340>"
+  },
+  "eu_138c6b1af505471b": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c69df0>"
+  },
+  "eu_f3121252ac4818fb": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126c6bfb0>"
+  },
+  "eu_5fd719b8b9658a29": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca4400>"
+  },
+  "eu_ab7d4993f4b9b220": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca4720>"
+  },
+  "eu_a5927ecd75d69eb7": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca4090>"
+  },
+  "eu_a48f350fa76e8ed1": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca46d0>"
+  },
+  "eu_b06ea641c2c25594": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca4450>"
+  },
+  "eu_42f8d04a3df3cf99": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca4db0>"
+  },
+  "eu_b3e60d3c7cbf8883": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/REPERAGE/2011/LAURIEUX/gmtb-409-000_13507%20sd.jpg: HTTP Error 404: Not Found"
+  },
+  "eu_539051363c2a5e82": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/ORKYS/gmtt-59-002_17371.jpg: HTTP Error 404: Not Found"
+  },
+  "eu_e0fcd26207c9b054": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5617_TIFF/5617_00001.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_8f8453dcc0b5b9ef": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca4f90>"
+  },
+  "si_ld1-1643399756728-1643399814036-1": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_2007_338Hughes-000001&max=1920: HTTP Error 404: Not Found"
+  },
+  "eu_2f2a38109045f9a1": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca4c20>"
+  },
+  "eu_e85efa79c486bac0": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca4810>"
+  },
+  "eu_48617a16c1a574fa": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca51c0>"
+  },
+  "eu_f7808f1242a0e2b3": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca5170>"
+  },
+  "eu_908899fcdea2091e": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/68532_ca_object_representations_media_171110_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_2f728a6108a3a6cf": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/47028_ca_object_representations_media_171112_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_4b43e36dd29df709": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/9812_ca_object_representations_media_171105_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_b5b00df507586993": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/4265_ca_object_representations_media_171091_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_0116b44cb134af8e": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/25042_ca_object_representations_media_171090_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_a2553f4191b31792": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/87391_ca_object_representations_media_171075_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_e69f60b37813c542": {
+    "n": 1,
+    "at": "2026-12-15T09:22:06+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/2/0/92115_ca_object_representations_media_182058_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_187751fbec56270c": {
+    "n": 1,
+    "at": "2026-12-15T09:22:18+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KKSgb5100_34.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
+  },
+  "eu_1c180dec1ed3b4ba": {
+    "n": 1,
+    "at": "2026-12-15T09:22:18+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KKSgb5100-72.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
+  },
+  "eu_caf04833a093bc8d": {
+    "n": 1,
+    "at": "2026-12-15T09:22:19+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KMSKMSsp798.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
+  },
+  "eu_3aedf8016ef8279a": {
+    "n": 1,
+    "at": "2026-12-15T09:22:19+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca69d0>"
+  },
+  "eu_fb3161e7742b6f9e": {
+    "n": 1,
+    "at": "2026-12-15T09:22:30+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca6d40>"
+  },
+  "eu_c16189e75821caa4": {
+    "n": 1,
+    "at": "2026-12-15T09:22:35+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca7150>"
+  },
+  "eu_b6d7e4c0799cdb7d": {
+    "n": 1,
+    "at": "2026-12-15T09:22:46+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca7330>"
+  },
+  "eu_4ba59ddc1088a40d": {
+    "n": 1,
+    "at": "2026-12-15T09:22:46+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca76f0>"
+  },
+  "eu_51e590177f1a29c3": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca68e0>"
+  },
+  "eu_f375f6c92b1d04dc": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126ca6ed0>"
+  },
+  "eu_7ee22d81b89d12a3": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=695835&size=extra_large&org=43094: HTTP Error 401: "
+  },
+  "eu_affc0a7c779d40c6": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=1139862&size=extra_large&org=43094: HTTP Error 401: "
+  },
+  "eu_58a8b95eb93b6039": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=299592&size=extra_large&org=39091: HTTP Error 401: "
+  },
+  "eu_f804bf5b22858a3d": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1117-cropped.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_57e68f8a02d53ef1": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS3198-crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_c0d617e9738c42c0": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "다운로드 건너뜀 https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_9889_TIFF/09.tif/full/full/0/default.jpg: 원본 호스트 medusa.libver.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_ac042c2d380c23cd": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1075.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_449a05ddc5f04c0c": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1477_crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_84b15a4098f6bff0": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms4288.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_cd7b42809d2ca7e6": {
+    "n": 1,
+    "at": "2026-12-15T09:22:52+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS6990.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_3bed9a30428e6450": {
+    "n": 1,
+    "at": "2026-12-15T09:23:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms1019.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_5cfb37f9851e232f": {
+    "n": 1,
+    "at": "2026-12-15T09:23:16+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS3483.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_09e9a0ec538e6958": {
+    "n": 1,
+    "at": "2026-12-15T09:23:17+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms4105-crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_b6b36f68e1bb974d": {
+    "n": 1,
+    "at": "2026-12-15T09:23:17+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms4552.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_e58fd1503d20bc7e": {
+    "n": 1,
+    "at": "2026-12-15T09:23:27+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126cfaac0>"
+  },
+  "eu_57d2e22ef70d433d": {
+    "n": 1,
+    "at": "2026-12-15T09:23:27+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126cfa8e0>"
+  },
+  "eu_372ac3476e1843bc": {
+    "n": 1,
+    "at": "2026-12-15T09:23:27+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126cfa980>"
+  },
+  "eu_aa85cafa80144155": {
+    "n": 1,
+    "at": "2026-12-15T09:23:27+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x126cfab10>"
+  },
+  "eu_a80b349c02a0480e": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/6/5/6/9878_ca_object_representations_media_65685_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_9c43f6f5af01320b": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/0/8/31987_ca_object_representations_media_160861_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_19a59d4150664312": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/4/19670_ca_object_representations_media_168422_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_25ef14a1789177d0": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/3/76150_ca_object_representations_media_168392_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_862152484997612b": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/4/7/51007_ca_object_representations_media_174703_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_31bab0edea2370a6": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/8711_ca_object_representations_media_170767_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_4b09d7cd35d9c7bc": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/97645_ca_object_representations_media_170768_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_3da42e86bb5b9370": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/32805_ca_object_representations_media_170770_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_0fb0409c81deae58": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/92054_ca_object_representations_media_170771_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_daeb8e66c98c1cae": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/6/20602_ca_object_representations_media_164692_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_0544c53b34cac9e5": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/6/43117_ca_object_representations_media_164672_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_ac2eaf9616c8efc2": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/3/28289_ca_object_representations_media_165377_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_2c875abbf0af4127": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/7/19998_ca_object_representations_media_165799_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_eb67f854f4bfef04": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/3/95595_ca_object_representations_media_165376_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_af3de404729d413d": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/9/36711_ca_object_representations_media_165975_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_135c0ed7b16c1b12": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/5/6487_ca_object_representations_media_170512_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_1456128af3f60f9b": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/35541_ca_object_representations_media_161564_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_0c8141b5d0506db0": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/59261_ca_object_representations_media_161567_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_743eaf4e55299d71": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/2/0/43368_ca_object_representations_media_162096_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_9f031f169e143f7e": {
+    "n": 1,
+    "at": "2026-12-15T09:24:43+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/1730_ca_object_representations_media_161568_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  }
+}
