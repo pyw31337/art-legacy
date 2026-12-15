@@ -898,5 +898,20 @@
     "n": 1,
     "at": "2026-12-15T09:24:43+00:00",
     "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/1730_ca_object_representations_media_161568_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_37d9836b3a3b91d0": {
+    "n": 1,
+    "at": "2026-12-15T11:25:07+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x122ec2570>"
+  },
+  "eu_3364f2d415eacc8f": {
+    "n": 1,
+    "at": "2026-12-15T11:25:07+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x122f48720>"
+  },
+  "eu_ccfdec409790962e": {
+    "n": 1,
+    "at": "2026-12-15T11:25:11+00:00",
+    "why": "cannot identify image file <_io.BytesIO object at 0x122f48d60>"
   }
 }
