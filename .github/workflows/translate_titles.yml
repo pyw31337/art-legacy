@@ -41,7 +41,7 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action Bot"
-          git add data/ w/ sitemap.xml
+          git add data/ sitemap.xml
           if ! git diff --staged --quiet; then
             git commit -q -m "data(titles): 작품 제목 한국어 번역 $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M')"
             for i in 1 2 3 4; do

@@ -41,7 +41,7 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action Bot"
-          git add data/ w/ sitemap.xml README.md
+          git add data/ sitemap.xml README.md
           if ! git diff --staged --quiet; then
             git commit -q -m "chore(build): rebuild after node upload"
             for i in 1 2 3 4; do
