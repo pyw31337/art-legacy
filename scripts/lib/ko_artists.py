@@ -108,3 +108,13 @@ def strip_bio(name: str) -> str:
                     break
             return ", ".join(keep)
     return n
+
+
+# 같은 사람인데 풀네임(중간 이름 포함)으로 적힌 영문 표기 → 이미 있는 작가 표기로 모은다.
+ALIAS = {
+    "thomas cowperthwaite eakins": ("토마스 에이킨스", "Thomas Eakins"),
+}
+
+
+def alias(artist: str):
+    return ALIAS.get(re.sub(r"\s+", " ", (artist or "").strip()).lower())
