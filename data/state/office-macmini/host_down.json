@@ -3,5 +3,15 @@
     "why": "<urlopen error timed out>",
     "at": "2026-12-15T13:43:59+00:00",
     "until": "2026-12-15T16:43:59.891349+00:00"
+  },
+  "bvpb.mcu.es": {
+    "why": "<urlopen error timed out>",
+    "at": "2026-12-15T15:49:29+00:00",
+    "until": "2026-12-15T18:49:29.541911+00:00"
+  },
+  "iip-thumb.smk.dk": {
+    "why": "<urlopen error timed out>",
+    "at": "2026-12-15T15:49:29+00:00",
+    "until": "2026-12-15T18:49:29.541911+00:00"
   }
 }
