@@ -18,5 +18,10 @@
     "why": "<urlopen error timed out>",
     "at": "2026-12-15T21:30:59+00:00",
     "until": "2026-12-16T00:30:59.708299+00:00"
+  },
+  "www.inspai.cat": {
+    "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:992)>",
+    "at": "2026-12-15T23:39:14+00:00",
+    "until": "2026-12-16T02:39:14.147167+00:00"
   }
 }
