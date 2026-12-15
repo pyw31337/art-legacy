@@ -302,7 +302,7 @@
         "done": true
       },
       "earth from space": {
-        "page": 135,
+        "page": 136,
         "done": false
       },
       "star cluster": {
@@ -312,7 +312,7 @@
     }
   },
   "nps": {
-    "fetched": "2026-12-14",
+    "fetched": "2026-12-15",
     "left": 0,
     "seen": [
       "nps_0042923eb57c186c",
@@ -889,6 +889,7 @@
       "nps_360c51575c65f950",
       "nps_36127b985729a737",
       "nps_36139835a248bc30",
+      "nps_3635b27a7041b668",
       "nps_363b9dbdb2b91f79",
       "nps_3648f0acbd577855",
       "nps_365df78c06323c6b",
@@ -1325,6 +1326,7 @@
       "nps_5fb85703b6f9b12b",
       "nps_5fcee85139ccac03",
       "nps_5fd9c3f4a5131bb4",
+      "nps_6001f164a190182b",
       "nps_60266a61f9920c18",
       "nps_60529c638cf80de8",
       "nps_605ae16c1e967a26",
@@ -1379,6 +1381,7 @@
       "nps_6600fefe7df9a84f",
       "nps_66181abe1415b705",
       "nps_662b79d8c7268f1d",
+      "nps_6632ae896c6ece00",
       "nps_665f0287198a428c",
       "nps_66788c4db343b029",
       "nps_6689f7ff52b4b11a",
@@ -2224,6 +2227,7 @@
       "nps_b7991aaf19fa81e4",
       "nps_b7afdce6abe3e2e6",
       "nps_b7faa5491eb05d2c",
+      "nps_b8012bd580f00c91",
       "nps_b8670bb3513373d6",
       "nps_b872fde28384ac67",
       "nps_b8a188549f6d53e2",
@@ -2537,6 +2541,7 @@
       "nps_d6eea8c82deeb83b",
       "nps_d6eeb520025f4f28",
       "nps_d6f74a6218aad36f",
+      "nps_d70648b324351506",
       "nps_d70b9c74409efaa5",
       "nps_d71532e08b79a1d1",
       "nps_d73bdcfaf57feab9",
@@ -2752,6 +2757,7 @@
       "nps_ecfe1ee658f37ef5",
       "nps_ed05c9ef79866603",
       "nps_ed0c01a3cadb010e",
+      "nps_ed275a08e3e5b18e",
       "nps_ed428a46b228497a",
       "nps_ed577c48c9fc8ed7",
       "nps_ed7d5e6dce534644",
@@ -2864,6 +2870,7 @@
       "nps_f8ef23e35aec72ce",
       "nps_f94a1a3f82626dd3",
       "nps_f967642eb899b201",
+      "nps_f97be93921069441",
       "nps_f9961edda349eed4",
       "nps_f9d5b3ca4f675637",
       "nps_f9e37deaaad797ff",
