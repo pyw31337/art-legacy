@@ -1123,5 +1123,20 @@
     "n": 1,
     "at": "2026-12-15T17:50:51+00:00",
     "why": "cannot identify image file <_io.BytesIO object at 0x123d0ad40>"
+  },
+  "eu_db48298193b4a2f2": {
+    "n": 1,
+    "at": "2026-12-15T19:57:40+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KMS529.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
+  },
+  "eu_ae4ffba0d6d54496": {
+    "n": 1,
+    "at": "2026-12-15T19:57:40+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/kms7003.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
+  },
+  "eu_47e365ab4bbc3b0b": {
+    "n": 1,
+    "at": "2026-12-15T19:57:41+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KMSsp215.tif.jp2/full/full/0/native.jpg: The read operation timed out"
   }
 }
