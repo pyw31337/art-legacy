@@ -1,1 +1,800 @@
-{}
+{
+  "wd_Q26713676": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/The_Annunciation_by_Nicolas_Poussin.jpg/1920px-The_Annunciation_by_Nicolas_Poussin.jpg",
+    "why": "다운로드 실패 https://upload.wikimedia.org/wikipedia/commons/4/42/The_Annunciation_by_Nicolas_Poussin.jpg: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:02:16+00:00",
+    "n": 3
+  },
+  "wd_Q19883986": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/S%C3%A9raphine_Louis_-_Tree_of_Paradise_-_MoMA.jpg",
+    "why": "image file is truncated (5 bytes not processed)",
+    "at": "2026-12-15T22:02:18+00:00",
+    "n": 3
+  },
+  "eu_228b98f4eb252407": {
+    "url": "https://collection.mobilier-national.fr/media/xl/BIDEAU/2008/01/GML-5760-002_9%202008.jpg",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/BIDEAU/2008/01/GML-5760-002_9%202008.jpg: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:02:18+00:00",
+    "n": 3
+  },
+  "eu_feb9c33971f67800": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_6109_TIFF/123_7705_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x12361c7c0>",
+    "at": "2026-12-15T22:02:18+00:00",
+    "n": 3
+  },
+  "eu_d0ebcbf42fb96ad5": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_6286_TIFF/123_7704_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x12361c9a0>",
+    "at": "2026-12-15T22:02:18+00:00",
+    "n": 3
+  },
+  "eu_6efed15a1029e759": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5056_TIFF/123_9137_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123da0810>",
+    "at": "2026-12-15T22:02:18+00:00",
+    "n": 3
+  },
+  "eu_0a72014e695f297e": {
+    "url": "https://yksa.disec.fi/Yksa4/download/168146678242200/file/d5315cbe-fdbc-42ad-9c7a-7b4cd5f7882f",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123dc7dd0>",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_41678b30117782bb": {
+    "url": "https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756873",
+    "why": "다운로드 실패 https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756873: <urlopen error timed out>",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_40667d596faaf962": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_4434_TIFF/123456789_5330_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123613ce0>",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_a9cd061083929ea9": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=306607&size=extra_large&org=39091",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=306607&size=extra_large&org=39091: HTTP Error 401: ",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_7dfedec22691a20e": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=236288&size=extra_large&org=39091",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=236288&size=extra_large&org=39091: HTTP Error 401: ",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_09e6f89e53ba4780": {
+    "url": "https://iiif.rbge.org.uk/herb/iiif/E00820964/full/1200,/0/default.jpg",
+    "why": "다운로드 실패 https://iiif.rbge.org.uk/herb/iiif/E00820964/full/1200,/0/default.jpg: HTTP Error 400: Bad Request",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_c6ee1b747f46d71c": {
+    "url": "https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756912",
+    "why": "다운로드 실패 https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756912: <urlopen error timed out>",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_6c67879f0f1d51b8": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5908_TIFF/5908_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123dc7b50>",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_ce78c13b666e4ece": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=11736",
+    "why": "cannot identify image file <_io.BytesIO object at 0x122c27c90>",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_776d79bb9aa15ec4": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=7250",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123dc79c0>",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_e9eb2b5aabccc860": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=12485",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123dc7bf0>",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_ae95921cf4581699": {
+    "url": "https://collection.mobilier-national.fr/media/xl/LAZAJ/2011/05/gmmp-414-000_2011-1.jpg",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/LAZAJ/2011/05/gmmp-414-000_2011-1.jpg: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_26b18bba359d0524": {
+    "url": "https://collection.mobilier-national.fr/media/xl/BOON/2004/2004-02/GMTT-69-006_2616.jpg",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/BOON/2004/2004-02/GMTT-69-006_2616.jpg: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_9e1f46a163a6ac61": {
+    "url": "https://collection.mobilier-national.fr/media/xl/SARASA/2006/SCAN03/gmtt-73-000_29380%202006.jpg",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/SARASA/2006/SCAN03/gmtt-73-000_29380%202006.jpg: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_9a9da4eadb5a3a55": {
+    "url": "https://collection.mobilier-national.fr/media/xl/CINQPEYRES/2012/gob-146-000_2012.jpg",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/CINQPEYRES/2012/gob-146-000_2012.jpg: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_ccf606ae8498ad93": {
+    "url": "https://collection.mobilier-national.fr/media/xl/BIDEAU/2018/05/GOB-147-001_9-2018.jpg",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/BIDEAU/2018/05/GOB-147-001_9-2018.jpg: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_b7b6a310d73553de": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=21650",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df8ae0>",
+    "at": "2026-12-15T22:02:39+00:00",
+    "n": 3
+  },
+  "eu_b3217a2d9618a793": {
+    "url": "https://yksa.disec.fi/Yksa4/download/168145832192300/file/2462f06e-bcf4-4651-b080-7d441b5038b4",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df8ef0>",
+    "at": "2026-12-15T22:02:54+00:00",
+    "n": 3
+  },
+  "eu_48acadacaa5c0141": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10608_TIFF/elv02-064.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123bc98a0>",
+    "at": "2026-12-15T22:02:54+00:00",
+    "n": 3
+  },
+  "eu_3a2e92dbf882494a": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_4074_TIFF/123456789_5625_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df8a40>",
+    "at": "2026-12-15T22:02:54+00:00",
+    "n": 3
+  },
+  "eu_c28f07f5f2a6e385": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_9265_TIFF/9265_001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df89f0>",
+    "at": "2026-12-15T22:02:54+00:00",
+    "n": 3
+  },
+  "eu_ea792b89c6abdd61": {
+    "url": "https://yksa.disec.fi/Yksa4/download/173028618406600/file/16c9fa2c-767d-4ce1-a96e-9bf3beb37cb1",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df97b0>",
+    "at": "2026-12-15T22:02:54+00:00",
+    "n": 3
+  },
+  "eu_7eafcec528a07897": {
+    "url": "https://yksa.disec.fi/Yksa4/download/173028618467500/file/cfcd5ffb-6a6a-426f-b40d-93599a0c4f64",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9760>",
+    "at": "2026-12-15T22:02:57+00:00",
+    "n": 3
+  },
+  "eu_9fde4e6399e0fe8c": {
+    "url": "https://yksa.disec.fi/Yksa4/download/173028618598400/file/7265e933-6e74-469d-ac1b-01c5fe67aaa3",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df95d0>",
+    "at": "2026-12-15T22:02:57+00:00",
+    "n": 3
+  },
+  "eu_1717ae2b6dc6a2f3": {
+    "url": "https://yksa.disec.fi/Yksa4/download/173028618650700/file/be28f6ee-39b8-49ad-aa0b-a70d2b14557a",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9120>",
+    "at": "2026-12-15T22:02:57+00:00",
+    "n": 3
+  },
+  "eu_8f8a7da60624c2cc": {
+    "url": "https://yksa.disec.fi/Yksa4/download/173028618721200/file/b48ea920-ec77-4800-bb1c-bf689edecd21",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9300>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_562b7f1b21ccbcb8": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10416_TIFF/17-07.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df8d10>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_b664d05fdd98f851": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10446_TIFF/17-39.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9850>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_9d01c9405b8be26d": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10656_TIFF/0010.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df8f90>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_7946c73071769c2a": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5239_TIFF/05-02.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9440>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_008b6986637654cc": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10568_TIFF/1.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9710>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_54da5a7886255972": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10690_TIFF/09-03.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9620>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_899e9d5bfa98f5bf": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_1762_TIFF/002-KOUKOUDIS_THE_VLACHS_METROPOLIS_AND_DIASPORA-002.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9490>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_85adda857114f37a": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_9297_TIFF/9297_001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df92b0>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399756728-1643399759359-0": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_42Jackson-000002&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_42Jackson-000002&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399756728-1643399795696-0": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_55Davis-000001&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_55Davis-000001&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399756728-1643399782250-0": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=NPG-NPG_81_159Longworth-000001&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-NPG_81_159Longworth-000001&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399756728-1643399768328-1": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_51Kalama-000002&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_51Kalama-000002&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399756728-1643399768328-0": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_46VanBuren-000001&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_80_46VanBuren-000001&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399756728-1643399777277-0": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=NPG-NPG_76_55_ext&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-NPG_76_55_ext&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399887910-1643399906953-0": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-E2D2A62AFFED2-000001&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=CHSDM-E2D2A62AFFED2-000001&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399887910-1643399899592-0": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-AF3BBD61CB782-000001&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=CHSDM-AF3BBD61CB782-000001&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399887910-1643399906976-1": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-AF8097A603582-000001&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=CHSDM-AF8097A603582-000001&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399887910-1643399965398-1": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-C6F392BE61552_02-000001&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=CHSDM-C6F392BE61552_02-000001&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399887910-1643399940758-1": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-424D443A2DD02-000001&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=CHSDM-424D443A2DD02-000001&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_8abe792c9d0a999f": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=10211",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123dfa7f0>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_e0206ff4006f0368": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=7520",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123dfa200>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_08099f7ad52ccbd2": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=7513",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9cb0>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_abb6c5130df027f2": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=7467",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123dfaa70>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_43183dea8723a83b": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=7555",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9c60>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_53bb3ebdbced4903": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=10217",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123dfab10>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_853c4c6d67eaf2e0": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10508_TIFF/01.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123dfad90>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_fe9138d6061a4fb3": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5775_TIFF/5775_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123dfad40>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_70f51c516f0814bc": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=3851192&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=3851192&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_6308323c9458d6b0": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2328903&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2328903&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_7456cef12c164211": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2880304&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2880304&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_df847f74d519d015": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2916272&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2916272&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_2bf48f29ad7b04cc": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2912175&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2912175&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_f4aba398688d5111": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2912132&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2912132&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_cf6664452e585ab9": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=3267511&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=3267511&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_18d62c7f30f6e853": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2333104&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2333104&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_47c4a3481f9459ea": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2856537&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2856537&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_81d12b19f12eb2e3": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940588&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940588&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_d3ea186554ed6069": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940400&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940400&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_1ac93d7c2df58efb": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940208&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940208&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_3439985e438305c6": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940150&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940150&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_014a9b39cc4d8950": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940520&size=extra_extra_large&org=92115",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2940520&size=extra_extra_large&org=92115: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_14f91a31da3010c6": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2119901&size=extra_large&org=43094",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2119901&size=extra_large&org=43094: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_5838fdad3d978010": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=1103745&size=extra_large&org=43094",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=1103745&size=extra_large&org=43094: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_e748099a2da48de7": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2119905&size=extra_large&org=43094",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=2119905&size=extra_large&org=43094: HTTP Error 401: ",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_142692d82a0a03ad": {
+    "url": "https://www.dropbox.com/s/az9vgpav3aag4s8/Sweden_HA0045-1970-1.jpg?raw=1",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55350>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_b7c4c8a20703e95b": {
+    "url": "https://lib.is/IE4870695/stream?quality=LOW",
+    "why": "다운로드 실패 https://lib.is/IE4870695/stream?quality=LOW: HTTP Error 401: Unauthorized",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_1b99381a204ac0a4": {
+    "url": "https://www.esbirky.cz/img.php?id=5062770",
+    "why": "다운로드 실패 https://www.esbirky.cz/img.php?id=5062770: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_9fa6b9fc5a166f69": {
+    "url": "https://collection.mobilier-national.fr/media/xl/BIDEAU/2012/11/GMT-9018-006_9%202012.jpg",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/BIDEAU/2012/11/GMT-9018-006_9%202012.jpg: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_1ceaf2f4ee1d42a9": {
+    "url": "https://yksa.disec.fi/Yksa4/download/168146678655100/file/c7ae4f8c-af36-4f62-9b96-c65aa23824bb",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55b70>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_1ad851a9098d61e9": {
+    "url": "https://yksa.disec.fi/Yksa4/download/168146389679300/file/cc89d53c-b555-4d3b-afbf-6260414dec13",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55d50>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_260f8b7b44764740": {
+    "url": "https://yksa.disec.fi/Yksa4/download/168145832820700/file/38dedd65-9fac-4884-a4cc-dd02aed7958f",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55fd0>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_6cf95e6a6506197d": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_10362_TIFF/013_a.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55c60>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_87ac485bcde45d5d": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_3561_TIFF/123456789_5524_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55b20>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_6c99a4f0033aac3a": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_3838_TIFF/123_7577_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55260>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_275c2f1d0c98720e": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_3839_TIFF/123_9813_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55710>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_726b0e069d408a86": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_4239_TIFF/123_8513_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e54e00>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_cf67b0a561f6162c": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_4923_TIFF/123456789_5574_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55f80>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_cc4a5c3d88653361": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5327_TIFF/123456789_5770_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e56020>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_2cfc7e0e615f0407": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5330_TIFF/123_8223_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55da0>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_ef91704ec5704951": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5331_TIFF/123456789_6319_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e553a0>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_9e15b67edb0a5633": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5904_TIFF/5904_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55ee0>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_7d32f954e071977d": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_8018_TIFF/3-043.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55df0>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_cafcc2d665b66d5b": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5608_TIFF/123456789_6420_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e560c0>",
+    "at": "2026-12-15T22:03:19+00:00",
+    "n": 3
+  },
+  "eu_b1663026d3399f71": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5903_TIFF/5903_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9990>",
+    "at": "2026-12-15T22:03:20+00:00",
+    "n": 3
+  },
+  "eu_aa09b499f8db8a46": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=19651",
+    "why": "cannot identify image file <_io.BytesIO object at 0x11ca9a480>",
+    "at": "2026-12-15T22:03:20+00:00",
+    "n": 3
+  },
+  "eu_870f65b175e0c91f": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=20570",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9670>",
+    "at": "2026-12-15T22:03:20+00:00",
+    "n": 3
+  },
+  "eu_c590c6da4dd6b26d": {
+    "url": "https://tudigit.ulb.tu-darmstadt.de/image/Sozi-SUB/3/0448.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df94e0>",
+    "at": "2026-12-15T22:03:23+00:00",
+    "n": 3
+  },
+  "eu_c8ccb3eed0230ed4": {
+    "url": "https://tudigit.ulb.tu-darmstadt.de/image/Sozi-SUB/3/0100.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x11ca9a2a0>",
+    "at": "2026-12-15T22:03:23+00:00",
+    "n": 3
+  },
+  "eu_05ebd16022082e68": {
+    "url": "https://tudigit.ulb.tu-darmstadt.de/image/Sozi-SUB/3/0310.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df98f0>",
+    "at": "2026-12-15T22:03:23+00:00",
+    "n": 3
+  },
+  "eu_138c6b1af505471b": {
+    "url": "https://tudigit.ulb.tu-darmstadt.de/image/Sozi-SUB/3/0256.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123df9260>",
+    "at": "2026-12-15T22:03:23+00:00",
+    "n": 3
+  },
+  "eu_f3121252ac4818fb": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=15551",
+    "why": "cannot identify image file <_io.BytesIO object at 0x11ca9a200>",
+    "at": "2026-12-15T22:03:24+00:00",
+    "n": 3
+  },
+  "eu_5fd719b8b9658a29": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=21062",
+    "why": "cannot identify image file <_io.BytesIO object at 0x11ca9a5c0>",
+    "at": "2026-12-15T22:03:24+00:00",
+    "n": 3
+  },
+  "eu_ab7d4993f4b9b220": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=17937",
+    "why": "cannot identify image file <_io.BytesIO object at 0x11ca9a340>",
+    "at": "2026-12-15T22:03:24+00:00",
+    "n": 3
+  },
+  "eu_a5927ecd75d69eb7": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=15291",
+    "why": "cannot identify image file <_io.BytesIO object at 0x11ca9a7a0>",
+    "at": "2026-12-15T22:03:25+00:00",
+    "n": 3
+  },
+  "eu_a48f350fa76e8ed1": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=14741",
+    "why": "cannot identify image file <_io.BytesIO object at 0x11ca9a840>",
+    "at": "2026-12-15T22:03:26+00:00",
+    "n": 3
+  },
+  "eu_b06ea641c2c25594": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=1983",
+    "why": "cannot identify image file <_io.BytesIO object at 0x11ca9b970>",
+    "at": "2026-12-15T22:03:26+00:00",
+    "n": 3
+  },
+  "eu_42f8d04a3df3cf99": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=15197",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e561b0>",
+    "at": "2026-12-15T22:03:26+00:00",
+    "n": 3
+  },
+  "eu_b3e60d3c7cbf8883": {
+    "url": "https://collection.mobilier-national.fr/media/xl/REPERAGE/2011/LAURIEUX/gmtb-409-000_13507%20sd.jpg",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/REPERAGE/2011/LAURIEUX/gmtb-409-000_13507%20sd.jpg: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:26+00:00",
+    "n": 3
+  },
+  "eu_539051363c2a5e82": {
+    "url": "https://collection.mobilier-national.fr/media/xl/ORKYS/gmtt-59-002_17371.jpg",
+    "why": "다운로드 실패 https://collection.mobilier-national.fr/media/xl/ORKYS/gmtt-59-002_17371.jpg: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:26+00:00",
+    "n": 3
+  },
+  "eu_e0fcd26207c9b054": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_5617_TIFF/5617_00001.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e562f0>",
+    "at": "2026-12-15T22:03:27+00:00",
+    "n": 3
+  },
+  "eu_8f8453dcc0b5b9ef": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=12460",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55a30>",
+    "at": "2026-12-15T22:03:27+00:00",
+    "n": 3
+  },
+  "si_ld1-1643399756728-1643399814036-1": {
+    "url": "https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_2007_338Hughes-000001&max=1920",
+    "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-S_NPG_2007_338Hughes-000001&max=1920: HTTP Error 404: Not Found",
+    "at": "2026-12-15T22:03:27+00:00",
+    "n": 3
+  },
+  "eu_2f2a38109045f9a1": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=1692",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55120>",
+    "at": "2026-12-15T22:03:28+00:00",
+    "n": 3
+  },
+  "eu_e85efa79c486bac0": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=1479",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55bc0>",
+    "at": "2026-12-15T22:03:28+00:00",
+    "n": 3
+  },
+  "eu_48617a16c1a574fa": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=1469",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e558a0>",
+    "at": "2026-12-15T22:03:28+00:00",
+    "n": 3
+  },
+  "eu_f7808f1242a0e2b3": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=1477",
+    "why": "cannot identify image file <_io.BytesIO object at 0x11ca9be20>",
+    "at": "2026-12-15T22:03:29+00:00",
+    "n": 3
+  },
+  "eu_3aedf8016ef8279a": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=1691",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e55d00>",
+    "at": "2026-12-15T22:03:29+00:00",
+    "n": 3
+  },
+  "eu_fb3161e7742b6f9e": {
+    "url": "https://yksa.disec.fi/Yksa4/download/168146678626200/file/b861dfa9-58fe-45fd-80be-ad821b018d7a",
+    "why": "cannot identify image file <_io.BytesIO object at 0x121b0ee30>",
+    "at": "2026-12-15T22:03:30+00:00",
+    "n": 3
+  },
+  "eu_c16189e75821caa4": {
+    "url": "https://yksa.disec.fi/Yksa4/download/168146678645800/file/6a9d448b-e91d-42f0-ba06-dc40c4452cea",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e56ac0>",
+    "at": "2026-12-15T22:03:30+00:00",
+    "n": 3
+  },
+  "eu_b6d7e4c0799cdb7d": {
+    "url": "https://yksa.disec.fi/Yksa4/download/168146678271400/file/ad9be37d-6db5-4f5e-8331-d8bd5706dac7",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e56cf0>",
+    "at": "2026-12-15T22:03:31+00:00",
+    "n": 3
+  },
+  "eu_4ba59ddc1088a40d": {
+    "url": "https://yksa.disec.fi/Yksa4/download/168146678397200/file/d08fe448-105b-4614-9384-ac415aa6785c",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e56ed0>",
+    "at": "2026-12-15T22:03:31+00:00",
+    "n": 3
+  },
+  "eu_51e590177f1a29c3": {
+    "url": "https://yksa.disec.fi/Yksa4/download/168146389957500/file/ff88d0c0-37e2-4774-8b0f-5710c6ad5408",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e56c00>",
+    "at": "2026-12-15T22:04:08+00:00",
+    "n": 3
+  },
+  "eu_f375f6c92b1d04dc": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=20882",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e56b60>",
+    "at": "2026-12-15T22:04:08+00:00",
+    "n": 3
+  },
+  "eu_7ee22d81b89d12a3": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=695835&size=extra_large&org=43094",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=695835&size=extra_large&org=43094: HTTP Error 401: ",
+    "at": "2026-12-15T22:04:08+00:00",
+    "n": 3
+  },
+  "eu_affc0a7c779d40c6": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=1139862&size=extra_large&org=43094",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=1139862&size=extra_large&org=43094: HTTP Error 401: ",
+    "at": "2026-12-15T22:04:08+00:00",
+    "n": 3
+  },
+  "eu_58a8b95eb93b6039": {
+    "url": "https://mpfinlandrepox.zetcom.app/imagehelper/download?id=299592&size=extra_large&org=39091",
+    "why": "다운로드 실패 https://mpfinlandrepox.zetcom.app/imagehelper/download?id=299592&size=extra_large&org=39091: HTTP Error 401: ",
+    "at": "2026-12-15T22:04:08+00:00",
+    "n": 3
+  },
+  "eu_c0d617e9738c42c0": {
+    "url": "https://medusa.libver.gr/iguana/iiif/image/mnt/vsmart_srv/assets_rw/3_9889_TIFF/09.tif/full/full/0/default.jpg",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e56750>",
+    "at": "2026-12-15T22:04:08+00:00",
+    "n": 3
+  },
+  "eu_e58fd1503d20bc7e": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=20767",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e559e0>",
+    "at": "2026-12-15T22:04:08+00:00",
+    "n": 3
+  },
+  "eu_57d2e22ef70d433d": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=12444",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e56340>",
+    "at": "2026-12-15T22:04:08+00:00",
+    "n": 3
+  },
+  "eu_372ac3476e1843bc": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=12463",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e56980>",
+    "at": "2026-12-15T22:04:08+00:00",
+    "n": 3
+  },
+  "eu_aa85cafa80144155": {
+    "url": "https://rs.cms.hu-berlin.de/ikb_mediathek/pages/download.php?ref=12939",
+    "why": "cannot identify image file <_io.BytesIO object at 0x123e56660>",
+    "at": "2026-12-15T22:04:08+00:00",
+    "n": 3
+  }
+}
