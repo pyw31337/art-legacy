@@ -1,22 +1,7 @@
 {
-  "bvpb.mcu.es": {
-    "why": "<urlopen error timed out>",
-    "at": "2026-12-15T09:24:43+00:00",
-    "until": "2026-12-15T12:24:43.529733+00:00"
-  },
-  "medusa.libver.gr": {
-    "why": "<urlopen error timed out>",
-    "at": "2026-12-15T09:24:43+00:00",
-    "until": "2026-12-15T12:24:43.529733+00:00"
-  },
   "ft.codingplus.gr": {
     "why": "<urlopen error timed out>",
-    "at": "2026-12-15T09:24:43+00:00",
-    "until": "2026-12-15T12:24:43.529733+00:00"
-  },
-  "iip-thumb.smk.dk": {
-    "why": "<urlopen error timed out>",
-    "at": "2026-12-15T09:24:43+00:00",
-    "until": "2026-12-15T12:24:43.529733+00:00"
+    "at": "2026-12-15T13:43:59+00:00",
+    "until": "2026-12-15T16:43:59.891349+00:00"
   }
 }
