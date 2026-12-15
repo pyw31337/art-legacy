@@ -3,9 +3,9 @@
   "host": "bag-yeong-uui-iMac.local",
   "macos": "27.2.1",
   "python": "3.11.1",
-  "code": "dc0f1e306a",
-  "started": "2026-12-15T06:23:05+00:00",
-  "finished": "2026-12-15T06:23:34+00:00",
+  "code": "825907a418",
+  "started": "2026-12-15T08:23:05+00:00",
+  "finished": "2026-12-15T08:23:38+00:00",
   "roles": [
     "audio",
     "discover",
@@ -20,7 +20,7 @@
     "free_gb": 339.9,
     "total_gb": 536.7
   },
-  "local_free_gb": 233.4,
+  "local_free_gb": 231.1,
   "r2": true,
   "voice_engine": "chatterbox",
   "local_ai": "apple",
