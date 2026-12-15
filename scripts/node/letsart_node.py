@@ -652,7 +652,7 @@ def plan_queue(node: str, cat: dict, done: dict, missing: dict | None = None) ->
 
 
 def materialize(node: str, vault: Vault | None, limit: int, upload: bool, ephemeral: bool = False,
-                only: list[str] | None = None) -> dict:
+                only: list[str] | None = None, source: str | None = None) -> dict:
     cfg = budget_cfg()
     cat = catalog.load_catalog()
     done = catalog.load_media()
@@ -667,6 +667,10 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
         print(f"[materialize] 30일 지난 '원본 없음' 기록 {len(missing) - len(released):,}점을 풀어 다시 시도합니다")
         missing = released
     queue, n_own, n_steal = plan_queue(node, cat, done, missing)
+    if source:  # 한 수집처만 집중해서 처리(예: 유럽아나 eu_ 복구 회차)
+        before = len(queue)
+        queue = [w for w in queue if w.startswith(f"{source}_")]
+        print(f"[materialize] {source}_ 작품만 처리합니다 — 대기 {before}점 중 {len(queue)}점")
     failed = catalog.load_json(fail_path, {}) or {}
     cut = (datetime.now(timezone.utc) - timedelta(hours=6)).isoformat()
     failed = {k: v for k, v in failed.items() if v > cut}  # 6시간 지난 실패 기록은 지운다
@@ -1165,6 +1169,7 @@ def main():
     ap.add_argument("--apply", action="store_true", help="retry-missing 을 실제로 적용 (없으면 미리보기)")
     ap.add_argument("--max", dest="retry_max", type=int, default=0, help="retry-missing 에서 한 번에 풀 최대 건수 (0 = 전부)")
     ap.add_argument("--work", action="append", default=None, help="materialize 에서 대기열 대신 이 작품 ID 만 처리 (여러 번 쓸 수 있음 — 주소 재해석·복구 확인용)")
+    ap.add_argument("--queue-source", default=None, help="materialize 에서 이 수집처(met·eu·emu·aic …) 작품만 대기열에서 골라 처리")
     a = ap.parse_args()
     node = catalog.current_node(a.node)
 
@@ -1217,7 +1222,7 @@ def main():
     vault = Vault(vault_path) if vault_path else None
     try:
         if a.command == "materialize":
-            materialize(node, vault, a.limit, not a.no_upload, ephemeral, a.work)
+            materialize(node, vault, a.limit, not a.no_upload, ephemeral, a.work, a.queue_source)
             return
         run_steps(a, node, roles, ephemeral, vault, vault_path)
     finally:
