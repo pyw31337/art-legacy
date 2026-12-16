@@ -120,13 +120,15 @@ def t_transient_keeps_origin() -> None:
 
 
 def t_third_try_uses_preview() -> None:
-    print("4) 세 번째 시도면 일시 장애라도 보관본으로 살린다")
+    print("4) 세 번째 시도·닫힌 호스트면 일시 장애라도 보관본으로 살린다")
     old = patch(fetch=FakeFetch({}, exc=node.TransientDownload("timed out")), fetch_eu_preview=FakePreview())
     try:
         data, used, marks = node.download_for_work("eu_aa533301b88565ac", ORIGIN, REC, tries=2)
+        check("세 번째 시도 — 보관본으로 성공", used == THUMB and marks.get("lowres") is True)
+        data, used, marks = node.download_for_work("eu_aa533301b88565ac", ORIGIN, REC, tries=0, host_dead=True)
+        check("지난 회차에도 죽어 있던 호스트 — 보관본으로 성공", used == THUMB and marks.get("lowres") is True)
     finally:
         restore(old)
-    check("보관본으로 성공", used == THUMB and marks.get("lowres") is True)
 
 
 def t_preview_missing() -> None:

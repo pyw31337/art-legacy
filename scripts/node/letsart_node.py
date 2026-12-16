@@ -590,12 +590,13 @@ def fetch_eu_preview(preview_url: str) -> bytes:
     raise TransientDownload(f"유럽아나 보관 미리보기도 받지 못했습니다 {preview_url[:120]}: {last}")
 
 
-def download_for_work(work_id: str, url: str, rec: dict, tries: int = 0) -> tuple[bytes, str, dict]:
+def download_for_work(work_id: str, url: str, rec: dict, tries: int = 0, host_dead: bool = False) -> tuple[bytes, str, dict]:
     """이 작품의 이미지를 받는다: ① 기록된 주소 ② 기관별 대체 경로(Met API 재해석)
     ③ 유럽아나(eu_)이면 보관 미리보기. 돌려주는 값: (이미지 바이트, 실제로 받은 주소, 원장에 남길 표시).
 
     보관 미리보기는 '원본이 영구히 불가'일 때만 쓴다 — 일시 장애(회선·기관 다운)이면 다음 회차에
-    고화질 원본을 다시 시도할 수 있게 그대로 실패로 남긴다(3번째 시도부터는 보관본으로 살린다).
+    고화질 원본을 다시 시도할 수 있게 그대로 실패로 남긴다. 단 ①세 번째 시도이거나 ②지난 회차에도
+    같은 호스트가 응답하지 않았으면(host_dead) 호스트가 닫힌 것으로 보고 보관본으로 살린다.
     """
     try:
         data, used = download_with_met_fallback(work_id, url)
@@ -606,7 +607,7 @@ def download_for_work(work_id: str, url: str, rec: dict, tries: int = 0) -> tupl
         if not work_id.startswith("eu_"):
             raise
         permanent = getattr(first, "permanent", False) or isinstance(first, MetNoImage)
-        if not (permanent or tries >= 2):
+        if not (permanent or host_dead or tries >= 2):
             raise  # 일시 장애 — 원본이 돌아올 수 있으니 보관본으로 대신하지 않는다
         preview = eu_preview_url(rec.get("remote_image_url") or url, rec.get("remote_thumb_url"))
         try:
@@ -666,6 +667,7 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
     fail_path = catalog.state_dir(node) / "materialize_failed.json"
     miss_path = catalog.state_dir(node) / "image_missing.json"
     cnt_path = catalog.state_dir(node) / "materialize_fail_count.json"
+    down_before = _down_hosts(node)  # 지난 회차(3시간 기억)에도 응답이 없던 호스트 → 이번에도 막하면 닫힌 것으로 본다
     missing = catalog.load_json(miss_path, {}) or {}
     counts = catalog.load_json(cnt_path, {}) or {}
     cut30 = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
@@ -736,7 +738,9 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
             # 예전에 다시 찾아 둔 주소가 있으면 그것부터 (죽은 주소를 다시 밟지 않는다)
             src_url = (met_over.get(wid) or {}).get("url") or rec["remote_image_url"]
             # Met API 재해석 → (유럽아나) 보관 미리보기. tries 는 지금까지 실패한 횟수
-            raw, src_url, marks = download_for_work(wid, src_url, rec, tries=int((counts.get(wid) or {}).get("tries") or 0))
+            raw, src_url, marks = download_for_work(wid, src_url, rec,
+                                                    tries=int((counts.get(wid) or {}).get("tries") or 0),
+                                                    host_dead=_url_host(rec["remote_image_url"]) in down_before)
             ext = "webp" if media.is_webp(raw) else ("png" if raw[:8] == b"\x89PNG\r\n\x1a\n" else "jpg")
             orig_dst = vault.root / "originals" / "sources" / f"{wid}.{ext}"
             if marks.get("lowres"):
