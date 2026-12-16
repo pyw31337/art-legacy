@@ -679,15 +679,6 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
         print(f"[materialize] 30일 지난 '원본 없음' 기록 {len(missing) - len(released):,}점을 풀어 다시 시도합니다")
         missing = released
     queue, n_own, n_steal = plan_queue(node, cat, done, missing)
-    if down_before:
-        # 닫힌 호스트라 대기열에서 빠진 작품 중 이미 한 번 실패한 것 — 다시 20초씩 기다리지 않고 보관본으로 살린다
-        dead = [wid for wid, rec in cat.items()
-                if wid not in done and wid not in missing and rec.get("remote_image_url")
-                and _url_host(rec["remote_image_url"]) in down_before
-                and int((counts.get(wid) or {}).get("tries") or 0) >= 1]
-        if dead:
-            queue = dead + queue
-            print(f"[materialize] 닫힌 원본 호스트의 작품 {len(dead)}점은 보관 미리보기로 먼저 처리합니다")
     if source:  # 한 수집처만 집중해서 처리(예: 유럽아나 eu_ 복구 회차)
         before = len(queue)
         queue = [w for w in queue if w.startswith(f"{source}_")]
@@ -699,6 +690,18 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
         before = len(queue)
         queue = [w for w in queue if w not in failed]
         print(f"[materialize] 최근 6시간 안에 실패한 {before - len(queue)}점은 이번에 건너뜁니다(같은 실패를 반복하지 않게)")
+    if down_before:
+        # 닫힌 호스트라 대기열·쿨다운에서 빠진 작품 중 이미 한 번 실패한 것 — 다시 20초씩 기다리지 않고
+        # 보관 미리보기로 살린다(지난·이번 회차에 호스트가 응답 없음 = 일시 장애가 아니라 기관이 닫힌 것으로 본다)
+        dead = [wid for wid, rec in cat.items()
+                if wid not in done and wid not in missing and rec.get("remote_image_url")
+                and _url_host(rec["remote_image_url"]) in down_before
+                and int((counts.get(wid) or {}).get("tries") or 0) >= 1
+                and (not source or wid.startswith(f"{source}_"))]
+        if dead:
+            dead_set = set(dead)
+            queue = dead + [w for w in queue if w not in dead_set]
+            print(f"[materialize] 닫힌 원본 호스트의 작품 {len(dead)}점은 보관 미리보기로 먼저 처리합니다")
     print(f"[materialize] 대기 {len(queue)}점 (내 담당 {n_own}, 다른 노드 밀린 작업 {n_steal}) → 이번 실행 최대 {limit}점")
     if not vault:
         print("[materialize] 외장하드 볼트를 찾지 못해 건너뜁니다 (LETSART_VAULT_ROOT 또는 ~/.letsart_vault_path 확인)")
