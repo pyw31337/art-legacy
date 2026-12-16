@@ -23,5 +23,20 @@
     "why": "<urlopen error timed out>",
     "at": "2026-12-16T00:35:40+00:00",
     "until": "2026-12-16T03:35:40.144352+00:00"
+  },
+  "api.smk.dk": {
+    "why": "<urlopen error timed out>",
+    "at": "2026-12-16T00:47:26+00:00",
+    "until": "2026-12-16T03:47:26.018825+00:00"
+  },
+  "bvpb.mcu.es": {
+    "why": "<urlopen error timed out>",
+    "at": "2026-12-16T00:47:26+00:00",
+    "until": "2026-12-16T03:47:26.018825+00:00"
+  },
+  "ft.codingplus.gr": {
+    "why": "<urlopen error timed out>",
+    "at": "2026-12-16T00:47:26+00:00",
+    "until": "2026-12-16T03:47:26.018825+00:00"
   }
 }
