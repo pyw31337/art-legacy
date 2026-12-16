@@ -1187,5 +1187,89 @@
     "tries": 1,
     "at": "2026-12-16T00:05:15+00:00",
     "why": "다운로드 실패 https://ttp.jhn.ngo/assets/471f5661-a2a9-42c3-8430-554eb57e1c78: HTTP Error 502: Bad Gateway"
+  },
+  "eu_51e590177f1a29c3": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:14:53+00:00",
+    "why": "다운로드 실패 https://yksa.disec.fi/Yksa4/download/168146389957500/file/ff88d0c0-37e2-4774-8b0f-5710c6ad5408: The read operation timed out"
+  },
+  "eu_4ba59ddc1088a40d": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:14:53+00:00",
+    "why": "다운로드 실패 https://yksa.disec.fi/Yksa4/download/168146678397200/file/d08fe448-105b-4614-9384-ac415aa6785c: The read operation timed out"
+  },
+  "eu_b6d7e4c0799cdb7d": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:14:53+00:00",
+    "why": "다운로드 실패 https://yksa.disec.fi/Yksa4/download/168146678271400/file/ad9be37d-6db5-4f5e-8331-d8bd5706dac7: <urlopen error _ssl.c:975: The handshake operation timed out>"
+  },
+  "eu_c16189e75821caa4": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:14:54+00:00",
+    "why": "다운로드 실패 https://yksa.disec.fi/Yksa4/download/168146678645800/file/6a9d448b-e91d-42f0-ba06-dc40c4452cea: <urlopen error timed out>"
+  },
+  "eu_260f8b7b44764740": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:15:22+00:00",
+    "why": "다운로드 건너뜀 https://yksa.disec.fi/Yksa4/download/168145832820700/file/38dedd65-9fac-4884-a4cc-dd02aed7958f: 원본 호스트 yksa.disec.fi 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_1ad851a9098d61e9": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:15:22+00:00",
+    "why": "다운로드 건너뜀 https://yksa.disec.fi/Yksa4/download/168146389679300/file/cc89d53c-b555-4d3b-afbf-6260414dec13: 원본 호스트 yksa.disec.fi 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_1ceaf2f4ee1d42a9": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:15:22+00:00",
+    "why": "다운로드 건너뜀 https://yksa.disec.fi/Yksa4/download/168146678655100/file/c7ae4f8c-af36-4f62-9b96-c65aa23824bb: 원본 호스트 yksa.disec.fi 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_8f8a7da60624c2cc": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:16:11+00:00",
+    "why": "다운로드 건너뜀 https://yksa.disec.fi/Yksa4/download/173028618721200/file/b48ea920-ec77-4800-bb1c-bf689edecd21: 원본 호스트 yksa.disec.fi 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_1717ae2b6dc6a2f3": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:16:11+00:00",
+    "why": "다운로드 건너뜀 https://yksa.disec.fi/Yksa4/download/173028618650700/file/be28f6ee-39b8-49ad-aa0b-a70d2b14557a: 원본 호스트 yksa.disec.fi 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_9fde4e6399e0fe8c": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:16:11+00:00",
+    "why": "다운로드 건너뜀 https://yksa.disec.fi/Yksa4/download/173028618598400/file/7265e933-6e74-469d-ac1b-01c5fe67aaa3: 원본 호스트 yksa.disec.fi 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_7eafcec528a07897": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:16:11+00:00",
+    "why": "다운로드 건너뜀 https://yksa.disec.fi/Yksa4/download/173028618467500/file/cfcd5ffb-6a6a-426f-b40d-93599a0c4f64: 원본 호스트 yksa.disec.fi 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_ea792b89c6abdd61": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:16:11+00:00",
+    "why": "다운로드 건너뜀 https://yksa.disec.fi/Yksa4/download/173028618406600/file/16c9fa2c-767d-4ce1-a96e-9bf3beb37cb1: 원본 호스트 yksa.disec.fi 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_b3217a2d9618a793": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:16:12+00:00",
+    "why": "다운로드 건너뜀 https://yksa.disec.fi/Yksa4/download/168145832192300/file/2462f06e-bcf4-4651-b080-7d441b5038b4: 원본 호스트 yksa.disec.fi 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_0a72014e695f297e": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T00:16:15+00:00",
+    "why": "다운로드 건너뜀 https://yksa.disec.fi/Yksa4/download/168146678242200/file/d5315cbe-fdbc-42ad-9c7a-7b4cd5f7882f: 원본 호스트 yksa.disec.fi 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   }
 }
