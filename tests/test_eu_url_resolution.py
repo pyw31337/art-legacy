@@ -127,6 +127,16 @@ def t_third_try_uses_preview() -> None:
         check("세 번째 시도 — 보관본으로 성공", used == THUMB and marks.get("lowres") is True)
         data, used, marks = node.download_for_work("eu_aa533301b88565ac", ORIGIN, REC, tries=0, host_dead=True)
         check("지난 회차에도 죽어 있던 호스트 — 보관본으로 성공", used == THUMB and marks.get("lowres") is True)
+        skip = node.TransientDownload("다운로드 건너뜀 x")
+        skip.host_down = True
+        node.fetch = FakeFetch({}, exc=skip)
+        data, used, marks = node.download_for_work("eu_aa533301b88565ac", ORIGIN, REC, tries=1)
+        check("이번 회차에 닫힌 호스트 + 한 번 실패한 작품 — 바로 보관본", used == THUMB and marks.get("lowres") is True)
+        try:
+            node.download_for_work("eu_aa533301b88565ac", ORIGIN, REC, tries=0)
+            check("첫 시도는 그대로 실패", False)
+        except node.DownloadError as e:
+            check("닫힌 호스트라도 첫 시도는 원본 재시도로 남긴다", not e.permanent)
     finally:
         restore(old)
 

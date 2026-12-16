@@ -309,7 +309,9 @@ def fetch(url: str) -> bytes:
     url = _aic_fit(url)
     host = urllib.parse.urlparse(url).netloc
     if _HOST_DOWN.get(host):
-        raise TransientDownload(f"다운로드 건너뜀 {url}: 원본 호스트 {host} 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다")
+        err = TransientDownload(f"다운로드 건너뜀 {url}: 원본 호스트 {host} 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다")
+        err.host_down = True  # 이번·지난 회차에 이미 닫힌 호스트 — 부르는 쪽이 보관본으로 갈지 정한다
+        raise err
     headers = {"User-Agent": UA}
     if "artic.edu" in url:
         # AIC 는 User-Agent 에 주소(+https://…)가 든 요청을 403 으로 막는다 → 권장 헤더 AIC-User-Agent 로 출처를 밝힌다
@@ -607,7 +609,8 @@ def download_for_work(work_id: str, url: str, rec: dict, tries: int = 0, host_de
         if not work_id.startswith("eu_"):
             raise
         permanent = getattr(first, "permanent", False) or isinstance(first, MetNoImage)
-        if not (permanent or host_dead or tries >= 2):
+        host_closed = host_dead or getattr(first, "host_down", False)
+        if not (permanent or (host_closed and tries >= 1) or host_dead or tries >= 2):
             raise  # 일시 장애 — 원본이 돌아올 수 있으니 보관본으로 대신하지 않는다
         preview = eu_preview_url(rec.get("remote_image_url") or url, rec.get("remote_thumb_url"))
         try:
@@ -676,6 +679,15 @@ def materialize(node: str, vault: Vault | None, limit: int, upload: bool, epheme
         print(f"[materialize] 30일 지난 '원본 없음' 기록 {len(missing) - len(released):,}점을 풀어 다시 시도합니다")
         missing = released
     queue, n_own, n_steal = plan_queue(node, cat, done, missing)
+    if down_before:
+        # 닫힌 호스트라 대기열에서 빠진 작품 중 이미 한 번 실패한 것 — 다시 20초씩 기다리지 않고 보관본으로 살린다
+        dead = [wid for wid, rec in cat.items()
+                if wid not in done and wid not in missing and rec.get("remote_image_url")
+                and _url_host(rec["remote_image_url"]) in down_before
+                and int((counts.get(wid) or {}).get("tries") or 0) >= 1]
+        if dead:
+            queue = dead + queue
+            print(f"[materialize] 닫힌 원본 호스트의 작품 {len(dead)}점은 보관 미리보기로 먼저 처리합니다")
     if source:  # 한 수집처만 집중해서 처리(예: 유럽아나 eu_ 복구 회차)
         before = len(queue)
         queue = [w for w in queue if w.startswith(f"{source}_")]
