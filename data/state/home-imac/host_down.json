@@ -1,42 +1,32 @@
 {
+  "iip-thumb.smk.dk": {
+    "why": "<urlopen error timed out>",
+    "at": "2026-12-16T01:11:12+00:00",
+    "until": "2026-12-16T04:11:12.900418+00:00"
+  },
   "www.inspai.cat": {
     "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:992)>",
-    "at": "2026-12-15T23:39:14+00:00",
-    "until": "2026-12-16T02:39:14.147167+00:00"
+    "at": "2026-12-16T01:11:12+00:00",
+    "until": "2026-12-16T04:11:12.900418+00:00"
   },
   "www2.landesarchiv-bw.de": {
     "why": "<urlopen error [Errno 61] Connection refused>",
-    "at": "2026-12-15T23:54:25+00:00",
-    "until": "2026-12-16T02:54:25.362322+00:00"
-  },
-  "yksa.disec.fi": {
-    "why": "The read operation timed out",
-    "at": "2026-12-16T00:16:15+00:00",
-    "until": "2026-12-16T03:16:15.890536+00:00"
-  },
-  "iip-thumb.smk.dk": {
-    "why": "<urlopen error timed out>",
-    "at": "2026-12-16T00:35:40+00:00",
-    "until": "2026-12-16T03:35:40.144352+00:00"
+    "at": "2026-12-16T01:11:12+00:00",
+    "until": "2026-12-16T04:11:12.900418+00:00"
   },
   "opendigi.ub.uni-tuebingen.de": {
     "why": "<urlopen error timed out>",
-    "at": "2026-12-16T00:35:40+00:00",
-    "until": "2026-12-16T03:35:40.144352+00:00"
-  },
-  "api.smk.dk": {
-    "why": "<urlopen error timed out>",
-    "at": "2026-12-16T00:53:38+00:00",
-    "until": "2026-12-16T03:53:38.866428+00:00"
-  },
-  "bvpb.mcu.es": {
-    "why": "<urlopen error timed out>",
-    "at": "2026-12-16T00:53:38+00:00",
-    "until": "2026-12-16T03:53:38.866428+00:00"
+    "at": "2026-12-16T01:11:12+00:00",
+    "until": "2026-12-16T04:11:12.900418+00:00"
   },
   "ft.codingplus.gr": {
     "why": "<urlopen error timed out>",
-    "at": "2026-12-16T00:53:38+00:00",
-    "until": "2026-12-16T03:53:38.866428+00:00"
+    "at": "2026-12-16T01:11:12+00:00",
+    "until": "2026-12-16T04:11:12.900418+00:00"
+  },
+  "bvpb.mcu.es": {
+    "why": "<urlopen error timed out>",
+    "at": "2026-12-16T01:11:12+00:00",
+    "until": "2026-12-16T04:11:12.900418+00:00"
   }
 }

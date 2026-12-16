@@ -354,2404 +354,1474 @@
     "at": "2026-12-15T21:31:44+00:00",
     "why": "다운로드 실패 https://ids.si.edu/ids/deliveryService?id=NPG-NPG_75_28Lincolns-000002&max=1920: HTTP Error 404: Not Found"
   },
-  "eu_b299acea89eb11e1": {
+  "eu_98499251fac1adce": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:37:58+00:00",
-    "why": "다운로드 실패 https://api.smk.dk/api/v1/thumbnail/08fd1ad2-6331-4919-a91e-56bb40edf59a.jpg: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:20+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/kms1363.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   },
-  "eu_69923fcba96e01b5": {
+  "eu_6d2ba8acfd578ada": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:37:58+00:00",
-    "why": "다운로드 실패 https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756923: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:20+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/kks16351.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   },
-  "eu_06f2fda1a3f59b25": {
+  "eu_4acbec41fb642a21": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:37:58+00:00",
-    "why": "다운로드 실패 https://api.smk.dk/api/v1/thumbnail/2867926d-f9b2-43c2-812a-bbd4842d3213.jpg: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:20+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/kksgb12973.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   },
-  "eu_9c5ade785c363da9": {
+  "eu_cb92dceb8a6153fe": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:37:58+00:00",
-    "why": "다운로드 실패 https://api.smk.dk/api/v1/thumbnail/bdef7419-0355-450a-b958-9cdee0031525.jpg: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:20+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KMS1116.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   },
-  "eu_8eae1f9363faafa1": {
+  "eu_ab00d5756949a591": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:18+00:00",
-    "why": "다운로드 실패 https://api.smk.dk/api/v1/thumbnail/507436f6-3ac4-4d90-8707-813656f72c95.jpg: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 실패 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS1119.tif.jp2/full/full/0/native.jpg: <urlopen error timed out>"
   },
-  "eu_0718fccf016347f7": {
+  "eu_2ff0cee98f1a080b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:18+00:00",
-    "why": "다운로드 실패 https://api.smk.dk/api/v1/thumbnail/4483041b-68e9-4ea8-9fb4-6169d5bdf215.jpg: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/Kms137.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_19c2e36c44d77dd1": {
+  "eu_cf8e74aa80a5efa6": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:18+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/c162d983-e682-4e42-96e1-21ee2cf33f46.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS229.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_d2edd55a68dc7f85": {
+  "eu_cec580bd05d181bb": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:18+00:00",
-    "why": "다운로드 실패 https://bvpb.mcu.es/i18n/catalogo_imagenes/imagen_id.do?idImagen=1336186: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS3692.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_9589694e0826d80e": {
+  "eu_cb364fd56a47a1fe": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:18+00:00",
-    "why": "다운로드 실패 https://bvpb.mcu.es/i18n/catalogo_imagenes/imagen_id.do?idImagen=8629727&formato=jpg&anchoMaximo=2400: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS522.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_3ef8c5cd7a286aba": {
+  "eu_86ff22da7131adf3": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 실패 https://bvpb.mcu.es/i18n/catalogo_imagenes/imagen_id.do?idImagen=2757011: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS585.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_e7a2314bc2965ee5": {
+  "eu_6d79870040ddfbca": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 실패 https://bvpb.mcu.es/i18n/catalogo_imagenes/imagen_id.do?idImagen=2759072: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kks18014.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_cd609ebcb23247ab": {
+  "eu_3977a8eb0c67ddc5": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/4911bebd-1ca7-4904-b535-a358269d63e2.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS213.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_9d13ad013a73639a": {
+  "eu_4d5a0d130ec19836": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/6008ebc9-8974-4e06-86e9-c9e1bdf1b250.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS550.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_7facbe0441e92bac": {
+  "eu_1f7f6f53ff67ff0d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/abba196e-d829-4a57-993a-13be170352a4.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb4311.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_8156ce343d50dea8": {
+  "eu_1c7180a08e587836": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/e08efbb1-0e7e-4a31-99c4-c102b423f879.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS3468.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_0947b5d696c390da": {
+  "eu_c63fe5fd46644575": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/97f29ebd-b5f7-4d97-a0d5-7c25ed4477ea.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms3923.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_8712ed53ed431afa": {
+  "eu_9f495620060821c3": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/6d6c0180-d0ec-419a-9100-2b64f51e5517.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS722.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_6ff598f52abf401b": {
+  "eu_89ae403251a699a9": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/0/14682_ca_object_representations_media_164053_original.jpg: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSsp446_crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_2ce0ccefbf863fb4": {
+  "eu_d3ced7faf649e13d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/0/96446_ca_object_representations_media_164055_original.jpg: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kmssp448.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_00f065e7a7771af5": {
+  "eu_85ede22a9b9bfb7c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/7ef9d7fd-f6cd-4d14-8489-a7e2b727ab64.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMSsp810-cropped.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_b48adabe61a32aab": {
+  "eu_13b50cff2f8b92fc": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 건너뜀 https://bvpb.mcu.es/i18n/catalogo_imagenes/imagen_id.do?idImagen=2937730: 원본 호스트 bvpb.mcu.es 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS3382.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_03c4c41e42c73936": {
+  "eu_cb0fd9787527506b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/cdd51b93-2a65-418c-89c5-f10dc7b8dae3.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb2943.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_2ed79b607cb7c69b": {
+  "eu_f71c31e02f2e22ca": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:38+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/3f5b0f6d-7134-4f75-9820-4242421ba9bf.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb9965_1.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_707019ac03425681": {
+  "eu_ed20ec700af94097": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/3/1988_ca_object_representations_media_184316_original.jpg: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1531.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_2b2eda1008b12e75": {
+  "eu_13095dee531f2f54": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/3/8/50993_ca_object_representations_media_183811_original.jpg: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms227.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_59b6e355ddf50632": {
+  "eu_fa45b5d18f8ef776": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/1/45053_ca_object_representations_media_184103_original.jpg: <urlopen error timed out>"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kmssp207-cropped.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_7d8db9156923f727": {
+  "eu_de56d59b67d9d201": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/3/5/46379_ca_object_representations_media_183539_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kmssp271.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_7ca620a300090241": {
+  "eu_5969ff53e9ad25a6": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/0/5/31474_ca_object_representations_media_180547_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb5475.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_8ae687f5e2d06fbc": {
+  "eu_06b7e185878d31ce": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/1/5/66971_ca_object_representations_media_181507_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb11875-165.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_f0600a755d8c99a6": {
+  "eu_3a9a0f9f2e6baffc": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/2/8/14722_ca_object_representations_media_182832_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb9874_83.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_f119c4cdfe11659a": {
+  "eu_cbea73cb4902003e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/2/9/99724_ca_object_representations_media_172926_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS321.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_d569de2319860215": {
+  "eu_a07f2071f2c10468": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/0/75920_ca_object_representations_media_168090_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS1950.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_fb1cc5eb988ba2d8": {
+  "eu_54b7cd69512a4a0c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/3/5/76044_ca_object_representations_media_183515_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms7625.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_5e86e20d722cd265": {
+  "eu_9d653333dba39009": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/5/2/39340_ca_object_representations_media_175238_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1630_crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_e04720a46b1931df": {
+  "eu_c0188986e5551e2f": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/5/62503_ca_object_representations_media_185522_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1667-cropped.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_4e0024457f331530": {
+  "eu_6c51f023041c1f16": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/7/0/61596_ca_object_representations_media_177064_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1808.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_9f46b17f997fd01a": {
+  "eu_aa533301b88565ac": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/3/2/58267_ca_object_representations_media_183225_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS6220_crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_83d1abfafe422b34": {
+  "eu_db8f57e854b1ac53": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/5/6/44964_ca_object_representations_media_175650_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS6888.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_b75981c0acb20254": {
+  "eu_6018af172f66020c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/b5c8d3b9-c72f-42b4-9f27-0884ca0ba88c.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS7385.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_67d1d0bfe237ba3c": {
+  "eu_b9c9cb0a7ee29b88": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/30754fcc-fc56-49f2-92f8-20133486ebea.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSkmssp882.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_07fb654f962e7b83": {
+  "eu_7b458809da38059d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/abdfaaf8-091c-4ef2-9c24-c68b9a086a32.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS4043.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_d18882b1dd64c68d": {
+  "eu_599ca3f6b5a48dd4": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/477e0bc1-f0f2-42de-8bfe-4e67bd34b429.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms4950.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_c301e34d3a4650f8": {
+  "eu_1c3f15a6c78f4d44": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/0e90c072-2b65-4d47-94b7-31b390ac2e5c.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms6449.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_9075065932db456c": {
+  "eu_9a78ff7578228135": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/930af88c-3053-4ed1-a099-4f9989fdacdb.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kmssp513.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_235d928810fdd485": {
+  "eu_ee58297228d1c153": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/34e2122c-7044-41a7-963e-dac90713aad7.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMSsp570.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_9944b084e0a465ca": {
+  "eu_86b714fd57092791": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/42b48021-bb3f-4b2e-8775-87607f6abeed.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSsp865.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_13ce2abd72a78a1b": {
+  "eu_85ead5f012ba0259": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/f4a5ac5c-0963-4739-bcc9-ea35f870e8ee.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_bd44f04e42017a20": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/fa24439d-509f-4f31-aff0-75597e04066c.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_461636ecf4d439dd": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/1675_ca_object_representations_media_171111_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a3ebea0d8cc25844": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/21117_ca_object_representations_media_171082_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a1bbf02b146c0718": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/84762_ca_object_representations_media_171076_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_ef0f608347d2999f": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/52111_ca_object_representations_media_171104_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_43d15ab311a27a16": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/5/8/1/72773_ca_object_representations_media_158143_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_bef6824abbb32ead": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/1/0/53746_ca_object_representations_media_181060_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_fb1534f2dbfbe6c8": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/423a924c-8395-4275-90e2-dbaeb1e863f3.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_f44277dcf71a0f0c": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/0066c9b2-bc7d-4a4a-a0ca-c89e2ebef667.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_e0fa9220629cdddd": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/74146712-7ec4-47c4-9ca2-e81c79229fd7.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_ff340786b0cbc2e4": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/5/8/96373_ca_object_representations_media_175814_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_983649f15d0ae337": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/f7581bb5-4b7c-4b45-8208-593151228592.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_61387a232853db21": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/60be0fff-2874-4e2f-847c-5763a174d4af.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_02ae2c602d2e0cbb": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/58e18d37-5daa-4333-9259-0bdeeb235574.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_06cb3719047da89e": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/50826832-81dc-4948-94b5-9abc5aa93c9a.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_2ef6b8c540631e61": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/d6ab9957-7f18-4fab-b05e-8f5b0e726738.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_89e2426d55c9de5f": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/6/5/6/19692_ca_object_representations_media_65670_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_272a7a9dcfec810d": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/0/17407_ca_object_representations_media_167051_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_c7e76b8777b41685": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/4/6/47650_ca_object_representations_media_174673_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_92e18e502d39c8e9": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/33168_ca_object_representations_media_170766_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_c6a8797ff29fecce": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/40530_ca_object_representations_media_170769_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_0ae99c9318efe3c9": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/98805_ca_object_representations_media_170772_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_c54c4051787950a0": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/4/17231_ca_object_representations_media_164471_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_30b019ef17be3eb4": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/8/99553_ca_object_representations_media_165837_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_81a94b287040d5eb": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/5/9122_ca_object_representations_media_165513_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_ac30e00d65d339da": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/6/48777_ca_object_representations_media_164608_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_ae49c72e847c6a71": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/6/51361_ca_object_representations_media_165621_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_07bd7bff5a278326": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/4/25039_ca_object_representations_media_165444_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_9a954866d5410bf9": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/6/36962_ca_object_representations_media_168623_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_caa220af4f0103ae": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/60489_ca_object_representations_media_161563_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_b8415a5f33e13f6f": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/2/1/38957_ca_object_representations_media_162133_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_c9ef91faa3006ea3": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/2/1/19657_ca_object_representations_media_162130_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_7425b5ab3107b3eb": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/5/38673_ca_object_representations_media_184556_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_7aa3df49d6bde24f": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/1/94972_ca_object_representations_media_185132_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a3f4f4f1de317039": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/9/178_ca_object_representations_media_184930_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_605c8ae7e152c45b": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/2/25028_ca_object_representations_media_185297_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_ba44d7411d659ce5": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/5/42074_ca_object_representations_media_184574_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_8eba70647fd4c15a": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/6/15972_ca_object_representations_media_185695_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_9eaa10953ae3fbd7": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/6/86285_ca_object_representations_media_185635_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_d724514a72d2cf7a": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/9/236_ca_object_representations_media_178978_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_891457d04b1e51bd": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/0/76528_ca_object_representations_media_178096_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_5bec10e29e7e2982": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/9/0/67159_ca_object_representations_media_179099_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_3d3f7072ef5e9008": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/5/8/9/49163_ca_object_representations_media_158922_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_b150b0914ae90742": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/4/80166_ca_object_representations_media_178451_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_c80792703a579261": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/4/67480_ca_object_representations_media_170409_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_6ebfac7da56733a4": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/5/8/7/23154_ca_object_representations_media_158754_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_07efd2f741410342": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/0/42234_ca_object_representations_media_161022_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_7470776505258fdc": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/0/6/44116_ca_object_representations_media_180600_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_7dd7f0f42acddccd": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/6abd2113-4cc3-46e7-8ff8-4ca899ac6cd6.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_91c77e7c1c8ce80a": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/2c699820-b259-4a5e-88cf-0421db826821.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_6b6eea27bfb5d955": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/8addd441-b4aa-4051-a4ad-aed9aceea73a.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_1efc55922e81f91d": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/d88efd0f-2628-4aa6-a81f-e4bc3fbf0ccc.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_3846671d5736ba9b": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/b59a27b0-8fd8-4b7b-8da5-8c08f97699ba.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_248340d3be4b81cc": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/bbff2ea3-a6c7-4958-aada-1e5d03530644.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_58afb13926d89f26": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/ff0ef807-d3f1-4ce3-9e59-4461730a1ab2.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_011f6b283ed380c6": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/133a1377-9108-4dd9-a71b-bd78d9ff2248.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_57ad18c5d03e4ffe": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/810f0b81-f484-4bca-b583-ea91ef806c3e.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_9ad601ae201230e0": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/49393_ca_object_representations_media_171054_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_c66ef97256b7fd67": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/19674_ca_object_representations_media_171055_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_f78fec65008c3571": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/18928_ca_object_representations_media_171046_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_3020aac9c192b473": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/2/1/66863_ca_object_representations_media_172106_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_5e932fff5b26bdeb": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/2/1/15657_ca_object_representations_media_172111_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_faf87a5114c52474": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/85f55f23-62de-4bb3-8cb8-0376501cea38.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_c0013fea4e13ccf8": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/9cd3e522-1f7a-45bc-8460-39451d6d40ad.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_b461f8147dfd96d6": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/d7d4e3cb-00c1-4a4f-a611-fcbd88bec3f5.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_169ecdd7843e82ac": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/7f820da0-9b13-429e-a0d9-85b864ad2b2d.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_fa212465feeea74c": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/7b8d7eaa-7d8d-460f-9bca-9e5283d6ad5a.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_feddd09ec0df85d3": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/dd76b484-e691-4043-b35b-82016828a56c.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_df1717938d0dc514": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/3c12e90a-aa80-4c6a-bf31-f72e68b0d3b7.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_6064e8563c6ab221": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/3/36805_ca_object_representations_media_171305_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T00:59:40+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSdep535.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_68fcbad751e5506c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:38:58+00:00",
+    "at": "2026-12-16T00:59:40+00:00",
     "why": "다운로드 실패 https://ttp.jhn.ngo/assets/6e797053-83dd-4aa2-9a45-4984bf4e6c97: HTTP Error 502: Bad Gateway"
   },
   "eu_bb6c43829437b70b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:13+00:00",
+    "at": "2026-12-16T00:59:40+00:00",
     "why": "다운로드 실패 https://blm.kulturhotell.se/files/original/615aceae92bb98ba381ef9944783f9ad.jpg: <urlopen error timed out>"
   },
   "eu_31900dff1498a2bd": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:16+00:00",
+    "at": "2026-12-16T00:59:40+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=82155: HTTP Error 500: Internal Server Error"
   },
   "eu_aa8c86651c5825c7": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:16+00:00",
+    "at": "2026-12-16T00:59:50+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=114257: HTTP Error 500: Internal Server Error"
   },
   "eu_a43dcaf11fd3cf31": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:17+00:00",
+    "at": "2026-12-16T00:59:51+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=49314: HTTP Error 500: Internal Server Error"
   },
   "eu_2a985c0ca7ca77dd": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:32+00:00",
+    "at": "2026-12-16T00:59:55+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=50249: HTTP Error 500: Internal Server Error"
   },
   "eu_bf7d2f45199eb73d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:34+00:00",
+    "at": "2026-12-16T00:59:55+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=50251: HTTP Error 500: Internal Server Error"
   },
   "eu_75fa4125e9ffbdfa": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:35+00:00",
+    "at": "2026-12-16T01:00:06+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=44889: HTTP Error 500: Internal Server Error"
   },
   "eu_7768e9dd0ecbbfd5": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:35+00:00",
+    "at": "2026-12-16T01:00:07+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=46890: HTTP Error 500: Internal Server Error"
   },
   "eu_9183bd9b7fa422c3": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:49+00:00",
+    "at": "2026-12-16T01:00:11+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=46919: HTTP Error 500: Internal Server Error"
   },
   "eu_2fb1105c05aa6788": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:51+00:00",
+    "at": "2026-12-16T01:00:11+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=45750: HTTP Error 500: Internal Server Error"
   },
   "eu_c76e578543fbd979": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:51+00:00",
+    "at": "2026-12-16T01:00:22+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=57677: HTTP Error 500: Internal Server Error"
   },
   "eu_a450b4758a6e2e27": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:39:51+00:00",
+    "at": "2026-12-16T01:00:23+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=57686: HTTP Error 500: Internal Server Error"
   },
   "eu_e997c89b47b0fd53": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:05+00:00",
+    "at": "2026-12-16T01:00:27+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=57769: HTTP Error 500: Internal Server Error"
   },
   "eu_6942f39ba664074d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:07+00:00",
+    "at": "2026-12-16T01:00:27+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65786: HTTP Error 500: Internal Server Error"
   },
   "eu_7d67797f1b4ba6f9": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:07+00:00",
+    "at": "2026-12-16T01:00:38+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65818: HTTP Error 500: Internal Server Error"
   },
   "eu_48215bfec2ec0560": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:07+00:00",
+    "at": "2026-12-16T01:00:39+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65645: HTTP Error 500: Internal Server Error"
   },
   "eu_4e2d7731871e6be4": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:21+00:00",
+    "at": "2026-12-16T01:00:43+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65772: HTTP Error 500: Internal Server Error"
   },
   "eu_8d2277cf502e09a2": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:22+00:00",
+    "at": "2026-12-16T01:00:43+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65776: HTTP Error 500: Internal Server Error"
   },
   "eu_726b019d4a3c3852": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:23+00:00",
+    "at": "2026-12-16T01:00:54+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=94595: HTTP Error 500: Internal Server Error"
   },
   "eu_53e000dd6ec90f90": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:23+00:00",
+    "at": "2026-12-16T01:00:54+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=104477: HTTP Error 500: Internal Server Error"
   },
   "eu_8fcf6d4f940144ff": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:37+00:00",
+    "at": "2026-12-16T01:00:59+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113524: HTTP Error 500: Internal Server Error"
   },
   "eu_90034c9008ca04b0": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
+    "at": "2026-12-16T01:00:59+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=115628: HTTP Error 500: Internal Server Error"
   },
-  "eu_cc8bbe86f3ceb8b8": {
+  "eu_0c372fdaad8526c6": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
-    "why": "다운로드 건너뜀 https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756324: 원본 호스트 bvpb.mcu.es 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:00:59+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS502.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_e029f1ee316f52f3": {
+  "eu_c2ff4279f9152c5f": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/3485bc6e-620d-4590-b15f-82dc133386ae.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:00:59+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSkmssp299.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_d09116894af2586f": {
+  "eu_5cef06ad3b67d4f1": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/85b933b1-e4c3-4091-afda-33cd46089461.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:00:59+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb10005_1.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_22703e7356fbbc29": {
+  "eu_f2ed6c6545c45c2f": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/9429fc59-990c-43e1-830e-d1011433bfc6.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:00:59+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSkms1691.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_f05306fb4f761127": {
+  "eu_bdb9952119845359": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/9c07dcd2-0f10-4f52-9bfb-6e29684aed61.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:00:59+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS7100_crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_3152f4a83f4c67b4": {
+  "eu_585ddcaa87385453": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/32a313e7-cf94-4c6f-86a9-bfc97fb58ca0.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:00:59+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kmssp419.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_612584cae51cbd2d": {
+  "eu_7d6ae933c8cf4368": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/0699df14-fb41-4012-92c4-f5fa766dc8c4.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:00:59+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS13.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_f5c56f065e5f48de": {
+  "eu_83ff9d1fa6be5118": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/dc6ea4c7-d5c6-4a4c-9854-52ce9d0e43c6.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:00:59+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS1521.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_351c3d9aaedd67f4": {
+  "eu_968a41b8b0df6ab4": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/2fe389d4-d4e3-4c60-94a9-1f3fe11bc19e.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:00:59+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms1871.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_7f556ad1a9a38007": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:01:09+00:00",
+    "why": "다운로드 실패 https://www.inspai.cat/Inspai/serveix-imatge/imatge-fixa/756344/3600/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c"
+  },
+  "eu_f62de361b7216ff2": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:01:09+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kks18340.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_79006987d4833b44": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:01:09+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1658.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_6c9c8ff438d3e773": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
+    "at": "2026-12-16T01:01:10+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=107355: HTTP Error 500: Internal Server Error"
   },
   "eu_92968d5b4e9e588b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:39+00:00",
+    "at": "2026-12-16T01:01:15+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=107357: HTTP Error 500: Internal Server Error"
   },
   "eu_769f05e72551302b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:53+00:00",
+    "at": "2026-12-16T01:01:15+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=44138: HTTP Error 500: Internal Server Error"
   },
   "eu_99eb2e46376a2224": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:56+00:00",
+    "at": "2026-12-16T01:01:25+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=117953: HTTP Error 500: Internal Server Error"
   },
   "eu_a620c7404f458a73": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:56+00:00",
+    "at": "2026-12-16T01:01:26+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=45298: HTTP Error 500: Internal Server Error"
   },
   "eu_ef7649c1e5172e1d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:40:56+00:00",
+    "at": "2026-12-16T01:01:30+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=45309: HTTP Error 500: Internal Server Error"
   },
   "eu_efd57c21b731b0b3": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:09+00:00",
+    "at": "2026-12-16T01:01:31+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=45310: HTTP Error 500: Internal Server Error"
   },
   "eu_7fd8be6694762510": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:12+00:00",
+    "at": "2026-12-16T01:01:41+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=45312: HTTP Error 500: Internal Server Error"
   },
   "eu_80fddc431a912a08": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:12+00:00",
+    "at": "2026-12-16T01:01:42+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=98653: HTTP Error 500: Internal Server Error"
   },
   "eu_f4fcd19669062d3f": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:12+00:00",
+    "at": "2026-12-16T01:01:46+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=111337: HTTP Error 500: Internal Server Error"
   },
   "eu_26ae15a7d497041e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:24+00:00",
+    "at": "2026-12-16T01:01:47+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65788: HTTP Error 500: Internal Server Error"
   },
   "eu_baec4ebde20eb8ee": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:27+00:00",
+    "at": "2026-12-16T01:01:57+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=116568: HTTP Error 500: Internal Server Error"
   },
   "eu_e97809a959b57fdf": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:28+00:00",
+    "at": "2026-12-16T01:01:58+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65779: HTTP Error 500: Internal Server Error"
   },
   "eu_1f6314ce713bec09": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:28+00:00",
+    "at": "2026-12-16T01:02:02+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=94418: HTTP Error 500: Internal Server Error"
   },
   "eu_5015ce6b578fc5db": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:40+00:00",
+    "at": "2026-12-16T01:02:02+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=102929: HTTP Error 500: Internal Server Error"
   },
   "eu_4b23ac6cb74e93fd": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:43+00:00",
+    "at": "2026-12-16T01:02:12+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=104467: HTTP Error 500: Internal Server Error"
   },
   "eu_89b2a7d33502819b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:44+00:00",
+    "at": "2026-12-16T01:02:13+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=104471: HTTP Error 500: Internal Server Error"
   },
   "eu_b050d2383e4335e6": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:44+00:00",
+    "at": "2026-12-16T01:02:18+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=104478: HTTP Error 500: Internal Server Error"
   },
   "eu_7e734ee45e255438": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:56+00:00",
+    "at": "2026-12-16T01:02:18+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=104535: HTTP Error 500: Internal Server Error"
   },
   "eu_c2da667c82fead85": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:59+00:00",
+    "at": "2026-12-16T01:02:28+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=105439: HTTP Error 500: Internal Server Error"
   },
   "eu_f903b8c0159d2126": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:59+00:00",
+    "at": "2026-12-16T01:02:29+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=106908: HTTP Error 500: Internal Server Error"
   },
   "eu_e6bfcee8045282e4": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:41:59+00:00",
+    "at": "2026-12-16T01:02:34+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=107205: HTTP Error 500: Internal Server Error"
   },
   "eu_0bd009987a0f3aca": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:12+00:00",
+    "at": "2026-12-16T01:02:34+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=111061: HTTP Error 500: Internal Server Error"
   },
   "eu_755f75f7d6a1625b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:14+00:00",
+    "at": "2026-12-16T01:02:44+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113572: HTTP Error 500: Internal Server Error"
   },
   "eu_65de7e4d69345a54": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:15+00:00",
+    "at": "2026-12-16T01:02:45+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113686: HTTP Error 500: Internal Server Error"
   },
   "eu_cec71b00843d7f08": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:15+00:00",
+    "at": "2026-12-16T01:02:49+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=114160: HTTP Error 500: Internal Server Error"
   },
   "eu_8f20a4f9b93d340f": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:27+00:00",
+    "at": "2026-12-16T01:02:49+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=114159: HTTP Error 500: Internal Server Error"
   },
   "eu_62384ff1fa9d068f": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:30+00:00",
+    "at": "2026-12-16T01:02:59+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=114158: HTTP Error 500: Internal Server Error"
   },
   "eu_dad7969200b5d025": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:31+00:00",
+    "at": "2026-12-16T01:03:01+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=114157: HTTP Error 500: Internal Server Error"
   },
   "eu_9afa2531346533df": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:31+00:00",
+    "at": "2026-12-16T01:03:05+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113690: HTTP Error 500: Internal Server Error"
   },
   "eu_f9ab9d4bcc8589e4": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:43+00:00",
+    "at": "2026-12-16T01:03:05+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113691: HTTP Error 500: Internal Server Error"
   },
   "eu_dc85e8a346fff723": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:46+00:00",
+    "at": "2026-12-16T01:03:15+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113696: HTTP Error 500: Internal Server Error"
   },
   "eu_d2c6eedcaded97d4": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:47+00:00",
+    "at": "2026-12-16T01:03:16+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113698: HTTP Error 500: Internal Server Error"
   },
   "eu_e6da048a1ba39e3b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:47+00:00",
+    "at": "2026-12-16T01:03:21+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113701: HTTP Error 500: Internal Server Error"
   },
   "eu_f9f5643b210f17ea": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:42:59+00:00",
+    "at": "2026-12-16T01:03:21+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113702: HTTP Error 500: Internal Server Error"
   },
   "eu_811d5176b4f46c25": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
+    "at": "2026-12-16T01:03:31+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113704: HTTP Error 500: Internal Server Error"
   },
   "eu_1be5e7172a4f9613": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
+    "at": "2026-12-16T01:03:32+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=115602: HTTP Error 500: Internal Server Error"
   },
   "eu_8be6338735992f61": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
+    "at": "2026-12-16T01:03:37+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=116755: HTTP Error 500: Internal Server Error"
-  },
-  "eu_ec3d691d17918fed": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/6/5/6/14037_ca_object_representations_media_65669_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_9dd9c4c70d35a9af": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/6/5/6/41118_ca_object_representations_media_65683_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_3b52c0452d697a37": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/6/5/6/9520_ca_object_representations_media_65688_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a35df9e8f50c7ff8": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/5/65718_ca_object_representations_media_165588_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_bb53d315e5b5deb2": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/6/1/42637_ca_object_representations_media_166154_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_166fd1a20c40d23f": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/6/1/92110_ca_object_representations_media_166136_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_31c356957325e14e": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/5/76855_ca_object_representations_media_164596_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_50950e57d7671f3b": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/6/1/286_ca_object_representations_media_186152_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_006c8c41ae761a23": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/5/33614_ca_object_representations_media_171504_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_b1a05e026c07d018": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/6/1/81876_ca_object_representations_media_186150_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_9cc6080c4085c269": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/4/89307_ca_object_representations_media_164463_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_0cf486780eb65292": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/7/75561_ca_object_representations_media_165713_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_79493ddf96e9ed22": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:02+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/2/43587_ca_object_representations_media_165222_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_53d6a85148fdf829": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:15+00:00",
+    "at": "2026-12-16T01:03:37+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=56621: HTTP Error 500: Internal Server Error"
   },
   "eu_2ae7c8b0cdca39dc": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
+    "at": "2026-12-16T01:03:47+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=44154: HTTP Error 500: Internal Server Error"
   },
-  "eu_3c51acb4d5ffda13": {
+  "eu_406d15a9dec28f5b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://bvpb.mcu.es/i18n/catalogo_imagenes/imagen_id.do?idImagen=206502266: 원본 호스트 bvpb.mcu.es 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:03:47+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb9977_9.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_67f49e47877532df": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:03:47+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb9978_2.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_f39b066dd3514dc9": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:03:47+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS1700.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+  },
+  "eu_9c15f4c24960313c": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:03:52+00:00",
+    "why": "다운로드 실패 https://opendigi.ub.uni-tuebingen.de/opendigi/image/UAT_005_29b/UAT_005_29b_001.jp2/full/full/0/default.jpg: <urlopen error timed out>"
+  },
+  "eu_504ea0e431d7bf62": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:03:52+00:00",
+    "why": "다운로드 실패 https://www2.landesarchiv-bw.de/exporte/digitalisate/archiv_2/olf/bestand_0003143214/titlaufn_0005306240/02_0005306240_0001_2-5306240-1.jpg: <urlopen error [Errno 61] Connection refused>"
+  },
+  "eu_141df12bc17e203e": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:03:52+00:00",
+    "why": "다운로드 실패 https://www2.landesarchiv-bw.de/exporte/digitalisate/archiv_2/olf/bestand_0003143214/titlaufn_0005301414/02_0005301414_0001_2-5301414-1.jpg: <urlopen error [Errno 61] Connection refused>"
+  },
+  "eu_887ba98757e6d0e3": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:03:52+00:00",
+    "why": "다운로드 실패 https://www2.landesarchiv-bw.de/exporte/digitalisate/archiv_2/olf/bestand_0003143214/titlaufn_0005301412/02_0005301412_0001_2-5301412-1.jpg: <urlopen error [Errno 61] Connection refused>"
+  },
+  "eu_6ec6c6b27f19b931": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:03:52+00:00",
+    "why": "다운로드 건너뜀 https://www2.landesarchiv-bw.de/exporte/digitalisate/archiv_2/olf/bestand_0003143214/titlaufn_0005301592/02_0005301592_0001_2-5301592-1.jpg: 원본 호스트 www2.landesarchiv-bw.de 가 이번 실행에서 응답하지 않아 더"
+  },
+  "eu_c6acf5f57db618b5": {
+    "n": 0,
+    "tries": 1,
+    "at": "2026-12-16T01:03:52+00:00",
+    "why": "다운로드 건너뜀 https://www2.landesarchiv-bw.de/exporte/digitalisate/archiv_2/olf/bestand_0003143214/titlaufn_0005301594/02_0005301594_0001_2-5301594-1.jpg: 원본 호스트 www2.landesarchiv-bw.de 가 이번 실행에서 응답하지 않아 더"
   },
   "eu_059650097793ce1e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
+    "at": "2026-12-16T01:03:53+00:00",
     "why": "다운로드 실패 https://beeldbank.ede.nl/HttpHandler//icoon.ico?file=111786252: HTTP Error 500: Internal Server Error"
   },
-  "eu_fbc9f07b7f2e58de": {
+  "eu_2490932b275fc94a": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/2/3/75911_ca_object_representations_media_182393_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:03:53+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb10010_1.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_c12b7e25d656503e": {
+  "eu_1734a2e26166c8d7": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/1/5/14215_ca_object_representations_media_181596_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:03:53+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS501.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_0bb137486889d8c3": {
+  "eu_9ec7a7e1286409e2": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/012dfd56-6c0e-465f-b29c-dba838a826c2.JPG: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:03:53+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kksgb10010_3.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_b63a07374e7307f7": {
+  "eu_79c93a1db2296e35": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/46753477-4058-4315-a143-bcd5da0c87f5.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_bbd6af1cb0eebe67": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/d18477f9-ccf2-42e5-a347-5deb1eadd11a.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_990c0e99a99f6a4e": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/ec8a44e1-a077-45b6-9dfb-c8fa35928e0f.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_27dca646a658dd43": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/60849bab-507b-4252-bacf-efa390b90945.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_9a6ec98e7ca58dfe": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/dd530d2d-e604-4ab3-ba8d-0cf46515c15c.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_8d1912ab6a7b69aa": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/7/7/38384_ca_object_representations_media_177787_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_d0a12c8258e1530b": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/0/21067_ca_object_representations_media_178016_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_3e59622ec0f205a6": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/7/8/77507_ca_object_representations_media_177805_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_63475c4877f5804c": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/7/8/76141_ca_object_representations_media_177826_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_5cca23521c93d5ee": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/2/82344_ca_object_representations_media_178282_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_c1a8175cd63c8b6b": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/2/0/20046_ca_object_representations_media_182027_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a2f0816e75311768": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/0/5/82853_ca_object_representations_media_180512_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_c8b630276570b21f": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/1/8/18708_ca_object_representations_media_181841_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:03:53+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS6750.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_5ec41346c855d823": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:18+00:00",
+    "at": "2026-12-16T01:03:53+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=92299: HTTP Error 500: Internal Server Error"
   },
   "eu_d8595a2ca7ae75cc": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:30+00:00",
+    "at": "2026-12-16T01:04:03+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=95212: HTTP Error 500: Internal Server Error"
   },
   "eu_7631c92372f5cc4c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:33+00:00",
+    "at": "2026-12-16T01:04:08+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=95214: HTTP Error 500: Internal Server Error"
   },
   "eu_dc444cf68b51c701": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:34+00:00",
+    "at": "2026-12-16T01:04:09+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=95221: HTTP Error 500: Internal Server Error"
   },
   "eu_52e4f1e878af4b3e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:34+00:00",
+    "at": "2026-12-16T01:04:09+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=88132: HTTP Error 500: Internal Server Error"
   },
   "eu_73f0cdadea2f8b3f": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
+    "at": "2026-12-16T01:04:19+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=88134: HTTP Error 500: Internal Server Error"
   },
-  "eu_a431cad545bb0aec": {
+  "eu_d96dab1e58c53164": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/0/11931_ca_object_representations_media_167093_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:04:19+00:00",
+    "why": "다운로드 건너뜀 https://www2.landesarchiv-bw.de/exporte/digitalisate/archiv_2/olf/bestand_0003143214/titlaufn_0005306860/02_0005306860_0001_2-5306860-1.jpg: 원본 호스트 www2.landesarchiv-bw.de 가 이번 실행에서 응답하지 않아 더"
   },
-  "eu_ece4128dbf6d32fb": {
+  "eu_1009f51716a2051a": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/0/26476_ca_object_representations_media_167064_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:04:19+00:00",
+    "why": "다운로드 건너뜀 https://www2.landesarchiv-bw.de/exporte/digitalisate/archiv_2/olf/bestand_0003143214/titlaufn_0005301455/02_0005301455_0001_2-5301455-1.jpg: 원본 호스트 www2.landesarchiv-bw.de 가 이번 실행에서 응답하지 않아 더"
   },
-  "eu_9658369fba240293": {
+  "eu_d8debab5eb1a96ac": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/0/40529_ca_object_representations_media_167066_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:04:19+00:00",
+    "why": "다운로드 건너뜀 https://www2.landesarchiv-bw.de/exporte/digitalisate/archiv_2/olf/bestand_0003143214/titlaufn_0005300005/02_0005300005_0001_2-5300005-1.jpg: 원본 호스트 www2.landesarchiv-bw.de 가 이번 실행에서 응답하지 않아 더"
   },
-  "eu_87737c7df53ca11f": {
+  "eu_35ffc8bba2619c07": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/1/33133_ca_object_representations_media_167144_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:04:19+00:00",
+    "why": "다운로드 건너뜀 https://www2.landesarchiv-bw.de/exporte/digitalisate/archiv_2/olf/bestand_0003143214/titlaufn_0005300081/02_0005300081_0001_2-5300081-1.jpg: 원본 호스트 www2.landesarchiv-bw.de 가 이번 실행에서 응답하지 않아 더"
   },
-  "eu_81ef2101795efc58": {
+  "eu_3a5e23307f448011": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/1/88733_ca_object_representations_media_167145_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:04:28+00:00",
+    "why": "다운로드 실패 https://opendigi.ub.uni-tuebingen.de/opendigi/image/UAT_006_18b/UAT_006_18b_001.jp2/full/full/0/default.jpg: <urlopen error timed out>"
   },
-  "eu_7cbc778fe6fc0018": {
+  "eu_d97d99860a5b0a7a": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/3/54489_ca_object_representations_media_167337_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_dfe25174a821a0a3": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/3/37037_ca_object_representations_media_167306_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_decb9459a6e9219f": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/3/45926_ca_object_representations_media_167307_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a1909b6403bc2193": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/3/98891_ca_object_representations_media_167309_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_5dd0473f94e57e59": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/3/53749_ca_object_representations_media_167339_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_3149cb31862c0ae3": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/3/81218_ca_object_representations_media_167376_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a3072a21f59ea133": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/3/48947_ca_object_representations_media_167370_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_3975d69d85db48d1": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/3/27246_ca_object_representations_media_167343_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_14e0fb1886e55225": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/3/53690_ca_object_representations_media_167347_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a970c6e12b60af88": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/3/15085_ca_object_representations_media_167348_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_b10ef01c2f746aba": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/2/73638_ca_object_representations_media_167239_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_6377b61db7d10f4b": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/2/65081_ca_object_representations_media_167241_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_433b505feedf3437": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/2/78993_ca_object_representations_media_167242_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_d7a3289d7e706333": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/7/2/52708_ca_object_representations_media_167234_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a6f5fffef7509ad1": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/4/26686_ca_object_representations_media_168400_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_03cfffcc8a333ed2": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/9/6/68493_ca_object_representations_media_169643_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_c3dc4d0b3753b024": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/9/6/65593_ca_object_representations_media_169644_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_082256ab25485372": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/9/6/47058_ca_object_representations_media_169645_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_798bbe2f4b7829d0": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:46+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/9/6/62552_ca_object_representations_media_169647_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:04:28+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS5806.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_de82815963c5fd6e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
+    "at": "2026-12-16T01:04:28+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=102067: HTTP Error 500: Internal Server Error"
   },
   "eu_e2339838fbfead3d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
+    "at": "2026-12-16T01:04:28+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=57639: HTTP Error 500: Internal Server Error"
   },
   "eu_792ad98ea45cce2b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
+    "at": "2026-12-16T01:04:34+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=46522: HTTP Error 500: Internal Server Error"
-  },
-  "eu_c4aa62210a5bfefd": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/3/16109_ca_object_representations_media_168326_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_abd53117d3ef4736": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/4/53538_ca_object_representations_media_168477_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_ddaaab6b319a40c3": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/8/44185_ca_object_representations_media_164890_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a20c1e43266c4f51": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/8/70283_ca_object_representations_media_165897_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_44fffefd4d10d262": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/8/59587_ca_object_representations_media_165843_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_0100611de9fedb52": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/7/87974_ca_object_representations_media_165758_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_46d5600e832582a2": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/6/1839_ca_object_representations_media_165655_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_b4140126322037f5": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/7/29001_ca_object_representations_media_165777_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_ba6761799cef94dd": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/6/1978_ca_object_representations_media_165676_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_14de394a982ae03e": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:43:49+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/6/5/6/63993_ca_object_representations_media_65681_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_e520d50df6da8d3c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:02+00:00",
+    "at": "2026-12-16T01:04:40+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=116759: HTTP Error 500: Internal Server Error"
   },
   "eu_cb1a41df257c0685": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:04+00:00",
+    "at": "2026-12-16T01:04:40+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113705: HTTP Error 500: Internal Server Error"
   },
   "eu_ada2083f012b5f28": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:05+00:00",
+    "at": "2026-12-16T01:04:44+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113703: HTTP Error 500: Internal Server Error"
   },
   "eu_e638d5bb42d5febe": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:05+00:00",
+    "at": "2026-12-16T01:04:50+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113699: HTTP Error 500: Internal Server Error"
   },
   "eu_c4f2d051bf4d601e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:18+00:00",
+    "at": "2026-12-16T01:04:56+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113692: HTTP Error 500: Internal Server Error"
   },
   "eu_c10d742c1ae9370e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:20+00:00",
+    "at": "2026-12-16T01:04:56+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=113689: HTTP Error 500: Internal Server Error"
   },
   "eu_bd349d65fb45d391": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:21+00:00",
+    "at": "2026-12-16T01:05:00+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=114155: HTTP Error 500: Internal Server Error"
   },
   "eu_34185644e6e82f8d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:21+00:00",
+    "at": "2026-12-16T01:05:05+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=114156: HTTP Error 500: Internal Server Error"
   },
   "eu_52e8b3aa3d69b92a": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:34+00:00",
+    "at": "2026-12-16T01:05:11+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=105971: HTTP Error 500: Internal Server Error"
   },
   "eu_10a8d866500fc2de": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:36+00:00",
+    "at": "2026-12-16T01:05:12+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=105474: HTTP Error 500: Internal Server Error"
   },
   "eu_c7bfa5a7a5711874": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:36+00:00",
+    "at": "2026-12-16T01:05:15+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=104514: HTTP Error 500: Internal Server Error"
   },
   "eu_55b1c11888b04316": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:36+00:00",
+    "at": "2026-12-16T01:05:21+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=104476: HTTP Error 500: Internal Server Error"
   },
   "eu_c17b8abb98cb3ef8": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:49+00:00",
+    "at": "2026-12-16T01:05:28+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=79053: HTTP Error 500: Internal Server Error"
   },
   "eu_12897d5cdcdbebf1": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:52+00:00",
+    "at": "2026-12-16T01:05:28+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=69555: HTTP Error 500: Internal Server Error"
   },
   "eu_f51751b85e01c35b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:52+00:00",
+    "at": "2026-12-16T01:05:31+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65815: HTTP Error 500: Internal Server Error"
   },
   "eu_99e43ac7fe5bd484": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:44:52+00:00",
+    "at": "2026-12-16T01:05:37+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=65784: HTTP Error 500: Internal Server Error"
   },
   "eu_1daea5b575cec65d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:05+00:00",
+    "at": "2026-12-16T01:05:44+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=66467: HTTP Error 500: Internal Server Error"
   },
   "eu_efbc834c68a5575e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:07+00:00",
+    "at": "2026-12-16T01:05:44+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=111338: HTTP Error 500: Internal Server Error"
   },
   "eu_ceb7df1fe7bdcea1": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:08+00:00",
+    "at": "2026-12-16T01:05:47+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=111327: HTTP Error 500: Internal Server Error"
   },
   "eu_963a77db05c7fda2": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:08+00:00",
+    "at": "2026-12-16T01:05:53+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=45305: HTTP Error 500: Internal Server Error"
   },
   "eu_150f23389e89c9cb": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:21+00:00",
+    "at": "2026-12-16T01:06:00+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=45302: HTTP Error 500: Internal Server Error"
   },
   "eu_5851dddeeeb994ad": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:23+00:00",
+    "at": "2026-12-16T01:06:00+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=45301: HTTP Error 500: Internal Server Error"
   },
   "eu_3520db5dfcc7a95d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:24+00:00",
+    "at": "2026-12-16T01:06:02+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=103536: HTTP Error 500: Internal Server Error"
   },
   "eu_39be9b314608e6ed": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:24+00:00",
+    "at": "2026-12-16T01:06:08+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=46532: HTTP Error 500: Internal Server Error"
   },
   "eu_ad82977d25290cc3": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:36+00:00",
+    "at": "2026-12-16T01:06:15+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=117954: HTTP Error 500: Internal Server Error"
   },
   "eu_75e7c0ac5b652607": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:39+00:00",
+    "at": "2026-12-16T01:06:15+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=54347: HTTP Error 500: Internal Server Error"
   },
   "eu_71e29ef2151e3c03": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:40+00:00",
+    "at": "2026-12-16T01:06:18+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=48506: HTTP Error 500: Internal Server Error"
   },
   "eu_7f1936ad92dd000b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:40+00:00",
+    "at": "2026-12-16T01:06:24+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=47926: HTTP Error 500: Internal Server Error"
   },
-  "eu_9f5d26d2ffb29178": {
+  "eu_e328999b0066edb0": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:40+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/9e37832b-4173-41f9-8ab7-e5392879287d.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:06:24+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS641.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_d2a69a3471a7ab68": {
+  "eu_0cf3ce6281db9a4f": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:40+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/50577cd0-46cb-4f04-bc10-99b41cb286ea.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:06:24+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS4209.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_cfa043ef7e859ab2": {
+  "eu_28f293f310820b33": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:40+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/160fabc9-9d13-46ba-ac80-e1f13170df52.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:06:24+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1863_crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_d405d1cc37ab513b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:52+00:00",
+    "at": "2026-12-16T01:06:31+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=62116: HTTP Error 500: Internal Server Error"
   },
   "eu_bcbf335826af187e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
+    "at": "2026-12-16T01:06:31+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=44007: HTTP Error 500: Internal Server Error"
   },
-  "eu_bf3442736ac4b460": {
+  "eu_9fb087f063fe4b41": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/7163d77b-1aee-44a6-a1d5-56c5c25256be.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:06:31+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSsp461.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_7004c292c2df5e0e": {
+  "eu_a544720b56fd3e1c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/c650953c-9919-4d33-a4b9-e30ea69f0317.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:06:31+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS6715.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_8da42d70d089e9a5": {
+  "eu_689045ee28120fa4": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/fa10e60c-4307-43c1-a736-38dbd3d2c143.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:06:31+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSkms268.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_e958110ec927fe66": {
+  "eu_a67e7d3a8a63988d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/b945c21b-e2e0-4ffe-93ea-ae597789ebe2.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:06:31+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1790_crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_c612f925f2b38760": {
+  "eu_42127951d19a6f19": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/1eeda543-2b01-4378-be09-245cdcd03f59.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:06:31+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/DEP6.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_0ea7bb29cb9f3e50": {
+  "eu_7549454f726be5b7": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/6730f471-e9e5-4990-b9fa-20591ca7b36c.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:06:31+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS364.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_644a7eb95739fe79": {
+  "eu_007c1729002b8edf": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/90e839dd-54f5-405d-83a7-c5ad318bc86e.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_4cfc91697bc635fc": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/2d9b5ab8-24e3-4c63-a472-e4a554b95cb5.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_1d33f738ccd0671d": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/d19a6572-6e79-4dfc-8989-5da3ea98f36f.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_e06b4fb9563e9194": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/54b6141d-94f4-46ad-ba9d-4ce621991a55.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_6a4dc8f96ee2a838": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/79b94e96-49cb-4ddf-8d9b-d5f45b5873f3.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_03c20786200366d2": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:45:54+00:00",
-    "why": "다운로드 건너뜀 https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756306: 원본 호스트 bvpb.mcu.es 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:06:31+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS3381.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
   "eu_e087d203d2e77d93": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:55+00:00",
+    "at": "2026-12-16T01:06:34+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=116720: HTTP Error 500: Internal Server Error"
   },
   "eu_475737104c0c66ed": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:45:55+00:00",
+    "at": "2026-12-16T01:06:40+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=116453: HTTP Error 500: Internal Server Error"
   },
   "eu_61e171ae213fac7a": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:08+00:00",
+    "at": "2026-12-16T01:06:48+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=105549: HTTP Error 500: Internal Server Error"
   },
   "eu_20af8352335428fd": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:10+00:00",
+    "at": "2026-12-16T01:06:48+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=90591: HTTP Error 500: Internal Server Error"
   },
   "eu_45392715bd917b09": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:11+00:00",
+    "at": "2026-12-16T01:06:51+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=68710: HTTP Error 500: Internal Server Error"
   },
   "eu_ed8639a3f671b64a": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:11+00:00",
+    "at": "2026-12-16T01:06:58+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=64141: HTTP Error 500: Internal Server Error"
   },
   "eu_05738a8cd30e192c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:23+00:00",
+    "at": "2026-12-16T01:07:06+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=117603: HTTP Error 500: Internal Server Error"
   },
   "eu_50d1a982132d8d6e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:26+00:00",
+    "at": "2026-12-16T01:07:07+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=61451: HTTP Error 500: Internal Server Error"
   },
   "eu_e772e6c645451a5e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:27+00:00",
+    "at": "2026-12-16T01:07:09+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=57713: HTTP Error 500: Internal Server Error"
   },
   "eu_b2884faa191c4ad5": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:27+00:00",
+    "at": "2026-12-16T01:07:16+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=57692: HTTP Error 500: Internal Server Error"
   },
   "eu_aa6644a025a7e60e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:39+00:00",
+    "at": "2026-12-16T01:07:25+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=45734: HTTP Error 500: Internal Server Error"
   },
   "eu_727d6b8426d51831": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:41+00:00",
+    "at": "2026-12-16T01:07:25+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=46914: HTTP Error 500: Internal Server Error"
   },
   "eu_215c51bafbfd4fcd": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:43+00:00",
+    "at": "2026-12-16T01:07:27+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=50250: HTTP Error 500: Internal Server Error"
   },
   "eu_9c15ffc925df5852": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:43+00:00",
+    "at": "2026-12-16T01:07:35+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=46386: HTTP Error 500: Internal Server Error"
   },
   "eu_b0ca82cd7b9a8dc5": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:55+00:00",
+    "at": "2026-12-16T01:07:43+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=49846: HTTP Error 500: Internal Server Error"
   },
   "eu_35c08ee213b9882b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:57+00:00",
+    "at": "2026-12-16T01:07:43+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=48244: HTTP Error 500: Internal Server Error"
   },
   "eu_443ce7be67bccb99": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:58+00:00",
+    "at": "2026-12-16T01:07:47+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=49617: HTTP Error 500: Internal Server Error"
   },
   "eu_dbb389567c175541": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:46:59+00:00",
+    "at": "2026-12-16T01:07:53+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=49502: HTTP Error 500: Internal Server Error"
   },
   "eu_3f110e995c92e932": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:11+00:00",
+    "at": "2026-12-16T01:08:00+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=49211: HTTP Error 500: Internal Server Error"
   },
   "eu_1d15294e432666ee": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:13+00:00",
+    "at": "2026-12-16T01:08:01+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=40644: HTTP Error 500: Internal Server Error"
   },
   "eu_a7c95f4a3dbe08c0": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:14+00:00",
+    "at": "2026-12-16T01:08:04+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=48008: HTTP Error 500: Internal Server Error"
   },
   "eu_8b2d02715088b319": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:15+00:00",
+    "at": "2026-12-16T01:08:10+00:00",
     "why": "다운로드 실패 https://collectie.museumrotterdam.nl/HttpHandler/icoon.ico?file=86876: HTTP Error 500: Internal Server Error"
   },
   "eu_db949e6e016d0db4": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
+    "at": "2026-12-16T01:08:15+00:00",
     "why": "다운로드 실패 https://ttp.jhn.ngo/assets/471f5661-a2a9-42c3-8430-554eb57e1c78: HTTP Error 502: Bad Gateway"
   },
-  "eu_ba36a2c51df3fbde": {
+  "eu_dfd8658d6253a507": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/2/96020_ca_object_representations_media_171299_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS3202-cropped.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_bef935afc41f792e": {
+  "eu_b513779e0e115a39": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/7/5/60624_ca_object_representations_media_177549_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS43.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_4420aab8d744364d": {
+  "eu_4eb2a9ab26758503": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://api.smk.dk/api/v1/thumbnail/4b3b63d8-59f0-46fd-be66-69f6dcdc3df6.jpg: 원본 호스트 api.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS8567.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_00eaa88b632fab06": {
+  "eu_912379b513a42d8f": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/2/1/77679_ca_object_representations_media_172109_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS4219.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_345dbc6601babf43": {
+  "eu_1379228e6bf10146": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/1/4/22670_ca_object_representations_media_181450_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS3800.cropped.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_ced9c65bcfe5aa61": {
+  "eu_47e365ab4bbc3b0b": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/1/1/85633_ca_object_representations_media_181106_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSsp215.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_c9cd149ab4e11ff6": {
+  "eu_ae4ffba0d6d54496": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/36659_ca_object_representations_media_171056_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms7003.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_fb6f2e6d16c9f847": {
+  "eu_db48298193b4a2f2": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/6/1/63266_ca_object_representations_media_186143_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS529.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_fd17c5b4e0490667": {
+  "eu_b6b36f68e1bb974d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/82533_ca_object_representations_media_171057_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms4552.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_f1a7e0a055f6821c": {
+  "eu_09e9a0ec538e6958": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/1/3/29883_ca_object_representations_media_181326_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms4105-crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_685aea27379738cc": {
+  "eu_5cfb37f9851e232f": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/0/9/44063_ca_object_representations_media_180905_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMS3483.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_dff441d5e5c0826f": {
+  "eu_3bed9a30428e6450": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/2/3/17934_ca_object_representations_media_182355_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms1019.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_4e595a1419a9b688": {
+  "eu_cd7b42809d2ca7e6": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/5/8/5/52917_ca_object_representations_media_158575_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS6990.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_ba57cb87d6a00f63": {
+  "eu_84b15a4098f6bff0": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/0/7/73449_ca_object_representations_media_160754_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/kms4288.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_a6a40f71c07bac31": {
+  "eu_449a05ddc5f04c0c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/5/8/5/81406_ca_object_representations_media_158529_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1477_crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_ec728391cdbb7246": {
+  "eu_ac042c2d380c23cd": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/2/57506_ca_object_representations_media_178269_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1075.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_f2dc4cad2b3d4e2b": {
+  "eu_57e68f8a02d53ef1": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/7/6/99898_ca_object_representations_media_177695_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS3198-crop.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_7dd556d6fae717b1": {
+  "eu_f804bf5b22858a3d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/9/2/63672_ca_object_representations_media_179239_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMS1117-cropped.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_b89841d5b19fb7e8": {
+  "eu_caf04833a093bc8d": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/7/84815_ca_object_representations_media_178714_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KMSKMSsp798.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_c07fae707c406dd7": {
+  "eu_1c180dec1ed3b4ba": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/6/52369_ca_object_representations_media_178604_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KKSgb5100-72.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_16e67500b4f547a0": {
+  "eu_187751fbec56270c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/5/83943_ca_object_representations_media_178520_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:15+00:00",
+    "why": "다운로드 건너뜀 https://iip-thumb.smk.dk/iiif/jp2/KKSgb5100_34.TIF.reconstructed.tif.jp2/full/full/0/native.jpg: 원본 호스트 iip-thumb.smk.dk 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_2d02e11aa7948e4c": {
+  "eu_2f728a6108a3a6cf": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/5/9/4/8953_ca_object_representations_media_159484_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:21+00:00",
+    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/47028_ca_object_representations_media_171112_original.jpg: <urlopen error timed out>"
   },
-  "eu_cc34c7b64f7d2789": {
+  "eu_908899fcdea2091e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/3/93351_ca_object_representations_media_178375_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:24+00:00",
+    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/68532_ca_object_representations_media_171110_original.jpg: <urlopen error timed out>"
   },
-  "eu_9c54c4c29805094a": {
+  "eu_47dca4e9abddc860": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/5/86113_ca_object_representations_media_171502_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:30+00:00",
+    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/2/56317_ca_object_representations_media_184238_original.jpg: <urlopen error timed out>"
   },
-  "eu_f742b58707acf2ec": {
+  "eu_e0f9e6203ad3cd1e": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/5/9/4/46935_ca_object_representations_media_159433_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:35+00:00",
+    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/0/7/13815_ca_object_representations_media_180752_original.jpg: <urlopen error timed out>"
   },
-  "eu_e0a040d05d986d6e": {
+  "eu_a053a26cfd7606fe": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/8/6/38619_ca_object_representations_media_178689_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:41+00:00",
+    "why": "다운로드 실패 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/3/2/33764_ca_object_representations_media_173212_original.jpg: <urlopen error timed out>"
   },
-  "eu_d66f73b003a7af28": {
+  "eu_d81c5ed65e3c4340": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/7/9/7061_ca_object_representations_media_177949_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:41+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/4/7/12007_ca_object_representations_media_174758_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_1b3f3adac5d530c3": {
+  "eu_e4bc36c8b86f77dc": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/7/55073_ca_object_representations_media_185731_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:41+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/2/4/53305_ca_object_representations_media_182407_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_691ddcf81a2f565f": {
+  "eu_662b52706913cfb0": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/4/80493_ca_object_representations_media_185466_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:41+00:00",
+    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/7/1/23778_ca_object_representations_media_177163_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
   },
-  "eu_d392e4f5d2c9ed15": {
+  "eu_c6ee1b747f46d71c": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/7/13319_ca_object_representations_media_184762_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:44+00:00",
+    "why": "다운로드 실패 https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756912: <urlopen error timed out>"
   },
-  "eu_28a91ce76cfbee0f": {
+  "eu_41678b30117782bb": {
     "n": 0,
     "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/6/45670_ca_object_representations_media_184610_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_b42b3bcc3d1ddb2c": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/7/9_ca_object_representations_media_185720_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_d6351f1414ef41a9": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/4/39742_ca_object_representations_media_185460_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_540b96318e35d740": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/6/0/69291_ca_object_representations_media_186059_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_b6abc5b18f9db77a": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/6/26749_ca_object_representations_media_185621_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_1b8ce834b910cb7e": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/5/6432_ca_object_representations_media_185588_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_7064668d037cc2f2": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/5/1/89279_ca_object_representations_media_185109_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_8267a0d8d6bcdd58": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/7/8147_ca_object_representations_media_184791_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_d0b3c665cd424482": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/4/5/64435_ca_object_representations_media_184550_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_d8728490f4ab86f7": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/2/1/5502_ca_object_representations_media_162100_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_fae5b28e6f9d23a1": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/2/1/90140_ca_object_representations_media_162114_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_0b40d55babbe54af": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/2/1/44317_ca_object_representations_media_162145_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_70b2c1765b647245": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/2/1/91267_ca_object_representations_media_162154_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_e71ef23f223e45a0": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/2/1/16778_ca_object_representations_media_162152_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_9f031f169e143f7e": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/1730_ca_object_representations_media_161568_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_743eaf4e55299d71": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/2/0/43368_ca_object_representations_media_162096_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_0c8141b5d0506db0": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/59261_ca_object_representations_media_161567_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_1456128af3f60f9b": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/1/5/35541_ca_object_representations_media_161564_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_135c0ed7b16c1b12": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/5/6487_ca_object_representations_media_170512_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_af3de404729d413d": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/9/36711_ca_object_representations_media_165975_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_eb67f854f4bfef04": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/3/95595_ca_object_representations_media_165376_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_2c875abbf0af4127": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/7/19998_ca_object_representations_media_165799_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_ac2eaf9616c8efc2": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/5/3/28289_ca_object_representations_media_165377_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_0544c53b34cac9e5": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/6/43117_ca_object_representations_media_164672_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_daeb8e66c98c1cae": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/4/6/20602_ca_object_representations_media_164692_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_0fb0409c81deae58": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/92054_ca_object_representations_media_170771_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_3da42e86bb5b9370": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/32805_ca_object_representations_media_170770_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_4b09d7cd35d9c7bc": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/97645_ca_object_representations_media_170768_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_31bab0edea2370a6": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/0/7/8711_ca_object_representations_media_170767_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_862152484997612b": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/4/7/51007_ca_object_representations_media_174703_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_25ef14a1789177d0": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/3/76150_ca_object_representations_media_168392_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_19a59d4150664312": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/8/4/19670_ca_object_representations_media_168422_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_9c43f6f5af01320b": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/6/0/8/31987_ca_object_representations_media_160861_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a80b349c02a0480e": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/6/5/6/9878_ca_object_representations_media_65685_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_e69f60b37813c542": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/8/2/0/92115_ca_object_representations_media_182058_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_a2553f4191b31792": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/87391_ca_object_representations_media_171075_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_0116b44cb134af8e": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/25042_ca_object_representations_media_171090_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_b5b00df507586993": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/0/4265_ca_object_representations_media_171091_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
-  },
-  "eu_4b43e36dd29df709": {
-    "n": 0,
-    "tries": 1,
-    "at": "2026-12-16T00:47:26+00:00",
-    "why": "다운로드 건너뜀 https://ft.codingplus.gr/ft-museum/media/collectiveaccess/images/1/7/1/1/9812_ca_object_representations_media_171105_original.jpg: 원본 호스트 ft.codingplus.gr 가 이번 실행에서 응답하지 않아 더 기다리지 않습니다"
+    "at": "2026-12-16T01:08:50+00:00",
+    "why": "다운로드 실패 https://bvpb.mcu.es/es/catalogo_imagenes/imagen_id.do?idImagen=2756873: <urlopen error timed out>"
   }
 }
